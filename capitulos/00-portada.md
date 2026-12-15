@@ -1,0 +1,15 @@
+---
+title: "Yo, Caín"
+subtitle: "Memorias del primer padre"
+lang: es-ES
+---
+
+*Primera parte*
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+© 2026. Todos los derechos reservados.
+
+Esta es una obra de ficción. Toma como punto de partida los relatos del Génesis, las leyendas hebreas sobre Lilith y el folclore eslavo. Los personajes, linajes y sucesos que no proceden de esas fuentes son invención del autor. Los hechos históricos aparecen tal como los registran los historiadores; lo que el narrador añade sobre ellos es fantasía.

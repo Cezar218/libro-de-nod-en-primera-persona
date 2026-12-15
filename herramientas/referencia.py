@@ -1,0 +1,58 @@
+"""Crea la plantilla de Word para KDP: 6 x 9 pulgadas, márgenes en espejo, EB Garamond."""
+import sys
+from docx import Document
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
+from docx.shared import Inches, Pt
+
+base, salida = sys.argv[1], sys.argv[2]
+doc = Document(base)
+
+for s in doc.sections:
+    s.page_width, s.page_height = Inches(6), Inches(9)
+    # KDP, 301 a 500 páginas: margen interior mínimo 0,75"; exterior 0,5".
+    s.left_margin, s.right_margin = Inches(0.875), Inches(0.6)
+    s.top_margin, s.bottom_margin = Inches(0.75), Inches(0.75)
+    s.header_distance = s.footer_distance = Inches(0.4)
+
+ajustes = doc.settings.element
+if ajustes.find(qn("w:mirrorMargins")) is None:
+    ajustes.insert(0, OxmlElement("w:mirrorMargins"))
+
+FUENTE = "EB Garamond"
+
+def fuente(estilo, tam, negrita=None, cursiva=None):
+    f = estilo.font
+    f.name, f.size = FUENTE, Pt(tam)
+    rpr = estilo.element.get_or_add_rPr()
+    rf = rpr.find(qn("w:rFonts"))
+    if rf is None:
+        rf = OxmlElement("w:rFonts"); rpr.append(rf)
+    for a in ("w:ascii", "w:hAnsi", "w:cs", "w:eastAsia"):
+        rf.set(qn(a), FUENTE)
+    for a in ("w:asciiTheme", "w:hAnsiTheme", "w:cstheme", "w:eastAsiaTheme"):
+        rf.attrib.pop(qn(a), None)
+    if negrita is not None: f.bold = negrita
+    if cursiva is not None: f.italic = cursiva
+    f.color.rgb = None
+
+est = {e.name: e for e in doc.styles}
+for nombre in ("Normal", "Body Text", "First Paragraph", "Compact"):
+    if nombre in est:
+        e = est[nombre]; fuente(e, 11.5)
+        p = e.paragraph_format
+        p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+        p.space_before, p.space_after = Pt(0), Pt(0)
+        p.line_spacing = 1.4
+        p.first_line_indent = Inches(0) if nombre == "First Paragraph" else Inches(0.25)
+
+for nombre, tam in (("Title", 26), ("Subtitle", 14), ("Heading 1", 20), ("Heading 2", 15), ("Figure", 11), ("Captioned Figure", 11)):
+    e = est[nombre]; fuente(e, tam, negrita=False, cursiva=(nombre == "Subtitle"))
+    p = e.paragraph_format
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.space_before = Pt(120 if nombre == "Heading 1" else 72 if nombre == "Heading 2" else 0)
+    p.space_after = Pt(36)
+    p.first_line_indent = Inches(0)
+
+doc.save(salida)

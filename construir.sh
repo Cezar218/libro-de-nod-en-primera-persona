@@ -1,9 +1,46 @@
 #!/usr/bin/env bash
-# Une los capítulos y genera el libro en Word con su índice.
+# Une los capítulos, coloca las ilustraciones y genera:
+#   salida/Yo-Cain.docx  libro impreso para KDP (6 x 9 pulgadas)
+#   salida/Yo-Cain.pdf   el mismo libro en PDF (requiere LibreOffice y la fuente EB Garamond)
+#   salida/Yo-Cain.epub  libro electrónico para Kindle
 set -euo pipefail
 cd "$(dirname "$0")"
 mkdir -p salida
-cat capitulos/*.md > salida/Yo-Cain-libro-completo.md
-pandoc salida/Yo-Cain-libro-completo.md -o salida/Yo-Cain-primera-parte.docx \
-  --toc --toc-depth=2 -M toc-title="Índice"
-echo "Listo: salida/Yo-Cain-primera-parte.docx"
+SALTO=$'\n```{=openxml}\n<w:p><w:r><w:br w:type="page"/></w:r></w:p>\n```\n'
+libro=salida/Yo-Cain.md
+: > "$libro"
+imagen() {  # imagen NN -> ruta de la ilustración, si existe
+  for ext in jpg jpeg png; do [ -f "ilustraciones/$1.$ext" ] && { echo "ilustraciones/$1.$ext"; return; }; done
+}
+lamina() {  # ilustración a página completa, sola en su página
+  local img; img=$(imagen "$1") || true
+  [ -n "${img:-}" ] && printf '%s![](%s){width=4.5in}\n%s' "$SALTO" "$img" "$SALTO" >> "$libro"
+  return 0
+}
+cat capitulos/00-portada.md >> "$libro"
+lamina 00
+for f in capitulos/*.md; do
+  base=$(basename "$f" .md)
+  [ "$base" = "00-portada" ] && continue
+  printf '%s' "$SALTO" >> "$libro"
+  num=${base%%-*}
+  if [[ "$num" =~ ^[0-9]+$ ]] && [ "$num" -ge 1 ] && [ "$num" -le 36 ]; then
+    # Si el capítulo abre un libro, el encabezado del libro va antes de la lámina.
+    if head -1 "$f" | grep -q '^# '; then head -1 "$f" >> "$libro"; printf '%s' "$SALTO" >> "$libro"; tail -n +2 "$f" > salida/.cap; else cp "$f" salida/.cap; fi
+    lamina "$num"
+    cat salida/.cap >> "$libro"
+  else
+    cat "$f" >> "$libro"
+  fi
+  printf '\n' >> "$libro"
+done
+rm -f salida/.cap
+pandoc -o salida/.base.docx --print-default-data-file reference.docx
+python3 herramientas/referencia.py salida/.base.docx salida/.referencia.docx
+pandoc "$libro" -o salida/Yo-Cain.docx --reference-doc=salida/.referencia.docx
+pandoc "$libro" -o salida/Yo-Cain.epub --toc --toc-depth=2 --split-level=2 -M toc-title="Índice"
+if command -v soffice >/dev/null; then
+  soffice --headless --convert-to pdf --outdir salida salida/Yo-Cain.docx >/dev/null 2>&1 || echo "Aviso: no se pudo crear el PDF."
+fi
+palabras=$(cat capitulos/*.md | wc -w)
+echo "Listo: salida/Yo-Cain.docx, salida/Yo-Cain.epub y salida/Yo-Cain.pdf ($palabras palabras)."

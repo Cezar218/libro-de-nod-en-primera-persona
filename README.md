@@ -1,31 +1,36 @@
 # Yo, Caín. Memorias del primer padre
 
-Novela en primera persona, al estilo de unas memorias históricas, narrada por Caín desde su sueño bajo la tierra, poco antes de despertar en 2030.
+Novela en primera persona, al estilo de unas memorias históricas, narrada por Caín desde su sueño bajo la tierra, poco antes de despertar en 2030. Edición propia pensada para publicar en Amazon KDP: unas 350 páginas en formato 6 × 9 pulgadas, con 37 ilustraciones a página completa.
 
-- Capítulos I a X: adaptación libre, con palabras propias, de la leyenda conocida como *El Libro de Nod*.
-- Capítulos XI a XVIII: continuación original que llega hasta hoy; no pertenece al libro.
-- La segunda parte empezará cuando Caín despierte en 2030.
+## Estado
 
-## Contenido
+En redacción. Los capítulos terminados están en `capitulos/`. La estructura completa, los nombres y las reglas de estilo están en [`BIBLIA.md`](BIBLIA.md).
 
-| Archivo | Contenido |
+## Archivos
+
+| Ruta | Contenido |
 |---|---|
-| `capitulos/00-prologo.md` | Nota previa y prólogo |
-| `capitulos/01-04.md` | Libro primero: La tierra de Nod (I a IV) |
-| `capitulos/05-08.md` | Libro segundo: Enoch (V a VIII) |
-| `capitulos/09-12.md` | Libros tercero y cuarto (IX a XII) |
-| `capitulos/13-18.md` | Libros cuarto y quinto (XIII a XVIII) y epílogo |
+| `BIBLIA.md` | Reglas de la versión propia: tabla de nombres rusos, voz, extensión y los 36 capítulos |
+| `ILUSTRACIONES.md` | Las 37 indicaciones para Adobe Firefly y cómo guardar las imágenes |
+| `capitulos/` | El texto del libro, un archivo por capítulo |
+| `ilustraciones/` | Las imágenes generadas (`00.jpg` a `36.jpg`) |
+| `borrador-v1/` | Primera versión, de aficionado, con los nombres originales del Libro de Nod; solo de referencia, no se publica |
+| `construir.sh` | Genera el libro |
+| `herramientas/referencia.py` | Plantilla de Word para KDP (6 × 9, márgenes en espejo, EB Garamond) |
 
-## Generar el libro en Word
+## Generar el libro
 
-Requiere [pandoc](https://pandoc.org).
+Requiere [pandoc](https://pandoc.org), Python con `python-docx`, LibreOffice y la fuente EB Garamond instalada.
 
 ```bash
 ./construir.sh
 ```
 
-El resultado queda en `salida/Yo-Cain-primera-parte.docx` (esa carpeta no se guarda en el repositorio).
+Crea en `salida/` (esa carpeta no se guarda en el repositorio):
+
+- `Yo-Cain.docx` y `Yo-Cain.pdf`: libro impreso para KDP, con las ilustraciones que haya en `ilustraciones/`.
+- `Yo-Cain.epub`: libro electrónico para Kindle.
 
 ## Derechos
 
-*El Libro de Nod*, los nombres de los clanes y el mundo de *Vampire: The Masquerade* pertenecen a Paradox Interactive. Este texto es una adaptación de aficionado; para publicarlo comercialmente hay que cambiar esos elementos o pedir permiso.
+Esta versión solo usa material de dominio público (el Génesis, las leyendas de Lilith, los arcángeles, el folclore eslavo) y nombres y linajes propios. No usa nombres ni términos de *El Libro de Nod* ni de *Vampire: The Masquerade*, que pertenecen a Paradox Interactive. La carpeta `borrador-v1/` sí los usa y no debe publicarse.
