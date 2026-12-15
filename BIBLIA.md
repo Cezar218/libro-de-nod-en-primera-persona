@@ -124,3 +124,11 @@ Texto: unas **85.000 palabras**. Los capítulos 1 a 10 tienen unas 2.000; los ca
 36. La tierra se vuelve delgada
 
 ### Epílogo
+
+## Personajes históricos
+
+### Vlad III de Valaquia (1431-1476)
+
+- **Capítulo 30, El Pacto del Silencio.** Vlad es un príncipe mortal; su crueldad (los empalamientos, el bosque de estacas) es suya y se cuenta según las fuentes. Los vladímirovich lo vigilan con miedo y fascinación. Uno de ellos le da su sangre tres noches y el vínculo falla: Vlad es de los pocos a los que no domina. Su cabeza va a Constantinopla y su tumba no aparece; Caín sintió algo extraño esa noche y no aclara si murió o lo convirtieron. Hilo para la secuela.
+- **Capítulo 33, El siglo sin noche.** Caín comenta con ironía el *Drácula* de Bram Stoker (1897), que confundió a Vlad con los upyr.
+- La casa de Vladímir no tiene relación con Vlad: Caín lo aclara.
