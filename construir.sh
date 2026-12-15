@@ -18,6 +18,7 @@ lamina() {  # ilustración a página completa, sola en su página
   return 0
 }
 cat capitulos/00-portada.md >> "$libro"
+printf '\n<!--INDICE-->\n' >> "$libro"
 lamina 00
 for f in capitulos/*.md; do
   base=$(basename "$f" .md)
@@ -37,10 +38,22 @@ done
 rm -f salida/.cap
 pandoc -o salida/.base.docx --print-default-data-file reference.docx
 python3 herramientas/referencia.py salida/.base.docx salida/.referencia.docx
-pandoc "$libro" -o salida/Yo-Cain.docx --reference-doc=salida/.referencia.docx
-pandoc "$libro" -o salida/Yo-Cain.epub --toc --toc-depth=2 --split-level=2 -M toc-title="Índice"
+# Libro electrónico: sin el índice fijo; el lector de Kindle usa el suyo.
+grep -v '^<!--INDICE-->$' "$libro" > salida/.epub.md
+pandoc salida/.epub.md -o salida/Yo-Cain.epub --toc --toc-depth=2 --split-level=2 -M toc-title="Índice"
+# Libro impreso: índice fijo con números de página, en dos pasadas.
+impreso() {  # impreso [pdf]: pone el índice en el manuscrito y genera el docx
+  python3 herramientas/indice.py "$libro" salida/.indice.md "$@"
+  python3 -c 'import sys; m=open(sys.argv[1]).read(); print(m.replace("<!--INDICE-->", open(sys.argv[2]).read()), end="")' "$libro" salida/.indice.md > salida/.impreso.md
+  pandoc salida/.impreso.md -o salida/Yo-Cain.docx --reference-doc=salida/.referencia.docx
+}
+impreso
 if command -v soffice >/dev/null; then
   soffice --headless --convert-to pdf --outdir salida salida/Yo-Cain.docx >/dev/null 2>&1 || echo "Aviso: no se pudo crear el PDF."
+  impreso salida/Yo-Cain.pdf
+  soffice --headless --convert-to pdf --outdir salida salida/Yo-Cain.docx >/dev/null 2>&1 || echo "Aviso: no se pudo crear el PDF."
+else
+  echo "Aviso: sin LibreOffice, el índice del libro impreso queda sin números de página."
 fi
 palabras=$(cat capitulos/*.md | wc -w)
 echo "Listo: salida/Yo-Cain.docx, salida/Yo-Cain.epub y salida/Yo-Cain.pdf ($palabras palabras)."

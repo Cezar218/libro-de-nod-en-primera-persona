@@ -26,7 +26,7 @@ Pero antes de seguir con la luz, os tengo que hablar de un libro. Os lo prometí
 
 En mayo de 1897, en Londres, un irlandés llamado Abraham Stoker, al que todo el mundo llamaba Bram, que trabajaba como secretario y administrador de un actor famoso, Henry Irving, y que escribía novelas en sus ratos libres, publicó una que se llamaba *Drácula*.
 
-La leí. Os diré cómo, en otro momento. Me reí tanto que los gusanos se apartaron.
+La leí como leo todo desde el Diluvio: por los ojos de uno de mis hijos, que la compró en una librería de Londres el mismo mes en que salió. Me reí tanto que los gusanos se apartaron.
 
 Stoker no estuvo nunca en Transilvania. Lo preparó todo en bibliotecas. En una de ellas, en el puerto de Whitby, en Yorkshire, adonde iba de vacaciones, encontró un libro de un cónsul británico en Valaquia, William Wilkinson, publicado en 1820, en el que se contaba de pasada que había existido un voivoda llamado Drácula, y que *drácula* en la lengua de los valacos quería decir *diablo*. Stoker apuntó el nombre. Le gustó. Su conde, al principio, se llamaba Wampyr. Lo cambió por aquel.
 

@@ -100,7 +100,7 @@ Por aquellos años el gran príncipe Iván III, el que se casó con una sobrina 
 
 En una sala de debajo de la muralla de ladrillo, a la luz de una sola vela, se reunieron los que sueñan. No todos en persona: algunos mandaron a un hijo, con su sangre fresca en la boca para hablar por ellos. Pero estaban las trece casas. Por primera vez desde la isla del Dniéper, quinientos años antes.
 
-No os voy a contar todo lo que se dijo. Discutieron siete noches. Dmitri quería una cosa, Iván la contraria, Natasha amenazó con irse, Olga se fue y volvió, Grigori dijo que todo era inútil porque los hombres acabarían sabiéndolo de todas formas, en unos quinientos años, más o menos, y nadie le creyó. Tatiana no fue; mandó a uno de sus nueve o diez hijos, que no abrió la boca.
+No os voy a contar todo lo que se dijo. Discutieron siete noches. Dmitri quería una cosa, Iván la contraria, Natasha amenazó con irse, Olga se fue y volvió, Grigori dijo que todo era inútil porque los hombres acabarían sabiéndolo de todas formas, en unos quinientos años, más o menos, y nadie le creyó. Tatiana no fue; mandó a uno de los pocos hijos que le quedaban después de la peste, que no abrió la boca.
 
 Al final, llegaron a un acuerdo. Lo llamaron el Pacto del Silencio. Os lo resumo en lo esencial, porque es la ley más importante que tienen mis hijos, mucho más que la losa de la Segunda Ciudad:
 

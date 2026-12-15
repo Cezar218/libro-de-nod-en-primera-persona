@@ -84,7 +84,7 @@ Os aviso ya, porque sé lo que vais a pensar: la casa de Vladímir no tiene nada
 
 Era escultor. Hacía estatuillas para los templos: hombres y mujeres de pie, con las manos juntas y unos ojos enormes, de concha y lapislázuli, para que se quedaran rezando delante del dios en lugar de sus dueños. Vuestros arqueólogos encontraron doce juntas, enterradas bajo el suelo de un templo en Tell Asmar. Una de ellas la hizo él.
 
-El Beso le enseñó que la carne se puede moldear como el barro. No sé cómo lo descubrió. Prefiero no saberlo. Sus hijos son escultores de carne: cambian caras, alargan dedos, hacen cosas con los cuerpos que no os voy a contar porque prometí no contaros horrores. Eligió el nombre de un príncipe guerrero del norte que perdió una batalla y fue cantado en un poema. Vosotros lo conocéis por otro Ígor, el ayudante del doctor que fabricaba hombres en las películas. Eso también le hizo gracia.
+El Beso le enseñó que la carne se puede moldear como el barro. No sé cómo lo descubrió. Prefiero no saberlo. Sus hijos son escultores de carne: cambian caras, alargan dedos, hacen cosas con los cuerpos que no os voy a contar porque prometí no contaros horrores. Eligió el nombre de un príncipe guerrero de la Rus que perdió una batalla contra los nómadas de la estepa y fue cantado en un poema. Vosotros lo conocéis por otro Ígor, el ayudante del doctor que fabricaba hombres en las películas. Eso también le hizo gracia.
 
 \*
 

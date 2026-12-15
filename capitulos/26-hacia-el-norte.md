@@ -32,7 +32,7 @@ Olga llegó por el mar Negro y subió el Dniéper. Llegó a Kiev hacia el año 9
 
 Lo cuenta la *Crónica de los años pasados*, que escribieron los monjes de Kiev a principios del siglo doce. Puede que algo sea leyenda. Pero lo hizo ella. La princesa. Una mujer de carne y hueso que había perdido al marido. Ninguna de mis nietas tuvo que susurrarle nada. Olga, la mía, llegó a Kiev aquel año y se enteró de la historia, y se quedó tan admirada que, cuando tuvo que elegir nombre, eligió aquel.
 
-Ígor, el de los escultores, eligió el del marido. Dice que por hacerle compañía a Olga. Creo que por burlarse de ella.
+Ígor, el de los escultores, eligió el del marido. Dice que por hacerle compañía a Olga. Creo que por burlarse de ella. Dos siglos después, cuando otro Ígor, un príncipe del sur, perdió una batalla contra los nómadas de la estepa y un poeta lo cantó, se quedó también con ese, y es el que prefiere contar.
 
 \*
 
@@ -64,7 +64,7 @@ El nombre se queda. El dueño cambia. Así funcionan las cosas en mi familia.
 
 Dmitri llegó el último a la reunión de la isla. Llegó de Constantinopla, con una carga de libros griegos en un trineo, porque en Constantinopla había descubierto que el pergamino pesa menos que el barro. Venía de pasar siglos en las bibliotecas. No había dormido; Dmitri no duerme casi nunca.
 
-Se sentó en el sitio de Lev. Nadie dijo nada. Y cuando le tocó elegir nombre, dijo que él ya lo tenía: Dmitri, por san Demetrio de Tesalónica, un soldado al que mataron a lanzazos por cristiano. Pero todos supieron que no lo decía por eso. Lo decía porque *Demetrio* quiere decir *el de Deméter*, *el de la madre tierra*. El que viene de la tierra. El que sale de debajo, como salimos todos.
+Se sentó en el sitio de Lev. Nadie dijo nada. Y cuando le tocó elegir nombre, dijo que él ya lo tenía: Dmitri, por san Demetrio de Tesalónica, un soldado al que mataron a lanzazos por cristiano. Pero todos supieron que no lo decía por eso. Lo decía porque *Demetrio* quiere decir *el de Deméter*, *el de la madre tierra*. El que viene de la tierra. El que sale de debajo, como salimos todos. Novecientos años después encontró a otro dueño mejor para su nombre, en una novela rusa, y se quedó con él. Ya os lo conté.
 
 Tatiana, al otro lado del círculo, lo miró por el tercer ojo, el que casi nunca abre. No sé lo que vio.
 

@@ -55,4 +55,21 @@ for nombre, tam in (("Title", 26), ("Subtitle", 14), ("Heading 1", 20), ("Headin
     p.space_after = Pt(36)
     p.first_line_indent = Inches(0)
 
+# Número de página centrado al pie, en todas las páginas.
+for s in doc.sections:
+    pie = s.footer
+    pie.is_linked_to_previous = False
+    par = pie.paragraphs[0] if pie.paragraphs else pie.add_paragraph()
+    par.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    campo = OxmlElement("w:fldSimple")
+    campo.set(qn("w:instr"), "PAGE")
+    r = OxmlElement("w:r"); rpr = OxmlElement("w:rPr")
+    rf = OxmlElement("w:rFonts")
+    for a in ("w:ascii", "w:hAnsi", "w:cs"):
+        rf.set(qn(a), FUENTE)
+    tam = OxmlElement("w:sz"); tam.set(qn("w:val"), "20")
+    rpr.append(rf); rpr.append(tam); r.append(rpr)
+    t = OxmlElement("w:t"); t.text = "1"; r.append(t)
+    campo.append(r); par._p.append(campo)
+
 doc.save(salida)

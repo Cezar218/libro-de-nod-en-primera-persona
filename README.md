@@ -4,9 +4,9 @@ Novela en primera persona, al estilo de unas memorias históricas, narrada por C
 
 ## Estado
 
-Primer borrador completo: prólogo, 36 capítulos y epílogo, unas 83.000 palabras. Sin ilustraciones, el PDF de 6 × 9 tiene 316 páginas; con las 37 láminas y el índice llega a unas 355.
+Primer borrador completo: prólogo, 36 capítulos y epílogo, unas 83.000 palabras. Sin ilustraciones, el PDF de 6 × 9 tiene 318 páginas, con índice y números de página; con las 37 láminas llega a unas 355.
 
-Falta: generar las ilustraciones, añadir un índice a la versión impresa, poner el nombre del autor en la página de créditos y hacer una revisión de estilo. La estructura completa, los nombres y las reglas de estilo están en [`BIBLIA.md`](BIBLIA.md); lo que queda para la segunda parte, en [`SECUELA.md`](SECUELA.md).
+Falta: generar las ilustraciones y poner el nombre del autor en la página de créditos. Ya se hizo una primera revisión de coherencia (nombres, fechas, edades). La estructura completa, los nombres y las reglas de estilo están en [`BIBLIA.md`](BIBLIA.md); lo que queda para la segunda parte, en [`SECUELA.md`](SECUELA.md).
 
 ## Archivos
 
@@ -17,7 +17,8 @@ Falta: generar las ilustraciones, añadir un índice a la versión impresa, pone
 | `capitulos/` | El texto del libro, un archivo por capítulo |
 | `ilustraciones/` | Las imágenes generadas (`00.jpg` a `36.jpg`) |
 | `borrador-v1/` | Primera versión, de aficionado, con los nombres originales del Libro de Nod; solo de referencia, no se publica |
-| `construir.sh` | Genera el libro |
+| `construir.sh` | Genera el libro. El índice impreso se calcula en dos pasadas: la primera mide en qué página cae cada título y la segunda pone los números |
+| `herramientas/indice.py` | Escribe el índice impreso con puntos guía y números de página |
 | `herramientas/referencia.py` | Plantilla de Word para KDP (6 × 9, márgenes en espejo, EB Garamond) |
 
 ## Generar el libro
