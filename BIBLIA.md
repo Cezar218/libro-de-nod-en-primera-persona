@@ -69,7 +69,7 @@ Formato impreso KDP de 6 × 9 pulgadas, EB Garamond de 11,5 puntos, interlineado
 | Texto | 290 |
 | **Total** | **≈ 350** |
 
-Texto: unas **85.000 palabras**, unas **2.350 por capítulo**.
+Texto: unas **85.000 palabras**. Los capítulos 1 a 10 tienen unas 2.000; los capítulos 11 a 36 se escriben de **2.600 a 2.800 palabras** cada uno para llegar al total. No se añaden capítulos: lo que no quepa va a `SECUELA.md`.
 
 ## Estructura (36 capítulos)
 
