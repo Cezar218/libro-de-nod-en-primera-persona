@@ -4,7 +4,9 @@ Novela en primera persona, al estilo de unas memorias históricas, narrada por C
 
 ## Estado
 
-En redacción. Los capítulos terminados están en `capitulos/`. La estructura completa, los nombres y las reglas de estilo están en [`BIBLIA.md`](BIBLIA.md).
+Primer borrador completo: prólogo, 36 capítulos y epílogo, unas 83.000 palabras. Sin ilustraciones, el PDF de 6 × 9 tiene 316 páginas; con las 37 láminas y el índice llega a unas 355.
+
+Falta: generar las ilustraciones, añadir un índice a la versión impresa, poner el nombre del autor en la página de créditos y hacer una revisión de estilo. La estructura completa, los nombres y las reglas de estilo están en [`BIBLIA.md`](BIBLIA.md); lo que queda para la segunda parte, en [`SECUELA.md`](SECUELA.md).
 
 ## Archivos
 
