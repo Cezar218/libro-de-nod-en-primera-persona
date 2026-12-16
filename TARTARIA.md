@@ -39,7 +39,7 @@ Hay que fijarlas antes de escribir para que la magia sea coherente.
 - **Los upyr:** la casa de Iván (quiere el trono del mundo mortal) y la casa de Nikolái (los banqueros) financian a los zares para borrar Tartaria. La casa de Tatiana, la de los sanadores, simpatiza en secreto con los tartarios.
 - **La Rusia imperial:** el instrumento mortal. Cosacos, cartógrafos, academias, ferrocarril. Casi nadie sabe a quién sirve.
 - **Vlad:** el guardián, en medio, que odia a los upyr desde 1476.
-- **El hombre sin hilo de Kítezh:** aparece al final como figura misteriosa (conecta con la secuela).
+- **El hombre sin hilo de Kítezh:** el upyr que recorrió entera la senda de Kítezh y ya no tiene hambre ni hilo que lo ate a Caín. Camina por los caminos que dibuja Yesenia (conecta con la secuela).
 
 ## Estructura (5 partes, 30 capítulos)
 
@@ -48,7 +48,7 @@ Hay que fijarlas antes de escribir para que la magia sea coherente.
 2. **El aire de cobre.** Despierta en una ciudad de luz fría bajo los Urales. No sabe si es el infierno.
 3. **La mujer que dibuja.** Conoce a **Yesenia**, cartógrafa tartaria: será su conciencia, su amor imposible y la otra voz del libro.
 4. **Por qué a él.** El consejo le explica que necesitan a un hombre que los upyr no puedan mandar.
-5. **Kítezh bajo el agua.** Viaje al lago Svetloyar: la ciudad invisible sigue cantando.
+5. **Kítezh bajo el agua.** Viaje al lago Svetloyar: la ciudad invisible sigue cantando. Yesenia le cuenta que en 1238 un upyr entró en Kítezh y salió sin hambre. Desde entonces los cartógrafos tartarios le guardan caminos.
 6. **Kazán, 1552.** Iván el Terrible toma Kazán. Vlad reconoce, detrás del zar, a un ivánovich.
 
 ### Parte II. Los cosacos de Sibir (1552-1689)
@@ -62,7 +62,7 @@ Hay que fijarlas antes de escribir para que la magia sea coherente.
 ### Parte III. El zar que medía el mundo (1689-1771)
 13. **Pedro el Grande.** El nuevo imperio quiere medirlo todo.
 14. **La ciudad sobre el pantano.** San Petersburgo se levanta sobre ruinas tartarias enterradas.
-15. **La Gran Expedición del Norte, 1733-1743.** Bering y el historiador Gerhard Müller recorren Siberia. Los cartógrafos fijan ciudad tras ciudad.
+15. **La Gran Expedición del Norte, 1733-1743.** Bering y el historiador Gerhard Müller recorren Siberia. Los cartógrafos fijan ciudad tras ciudad. En un monasterio del norte, Vlad ve a un monje que no proyecta deseo ni miedo; Yesenia no le explica quién es.
 16. **Yesenia en la Academia.** Se infiltra entre los cartógrafos imperiales para falsear los mapas.
 17. **La traición.** Una tatiánovna avisa a Vlad: la casa de Nikolái ha descubierto a Yesenia. Cuando Vlad llega a la Academia, ella ya no está. Encuentra solo un mapa a medio dibujar de una ciudad que no figura en ningún otro mapa, y la tinta todavía está fresca. Nadie la vio morir.
 18. **La Britannica, 1771.** Tartaria aparece por última vez como "el país más grande del mundo". Es su epitafio.
@@ -76,12 +76,12 @@ Hay que fijarlas antes de escribir para que la magia sea coherente.
 24. **La coronación de Nicolás II, 1896.** La tragedia de Jodynka. Vlad conoce al último zar y lo juzga.
 
 ### Parte V. El último canto (1896-1918)
-25. **El Transiberiano.** El ferrocarril cose el imperio y corta la red: cada vía es una línea de mapa.
+25. **El Transiberiano.** El ferrocarril cose el imperio y corta la red: cada vía es una línea de mapa. En una estación aparece un andén que no está en los planos. Vlad ve bajar de un tren a un hombre sin sombra de hilo, y en su mapa hay una vía nueva.
 26. **La última torre.** Queda una sola aguja viva, en la taiga del Podkámennaya Tunguska.
 27. **Tunguska, 30 de junio de 1908.** Los tartarios eligen destruirla ellos mismos antes que entregarla. Dos mil kilómetros cuadrados de bosque caídos.
 28. **Rasputin.** Un grigórievich (la casa de los videntes) en la corte. Vlad lo reconoce y duda.
-29. **El hombre sin hilo.** Aparece en Petrogrado en 1917. Sabe qué es Vlad.
-30. **Ekaterimburgo, 1918.** La familia imperial muere y se apaga el aire de cobre. Vlad espera morir y no muere: el cobre ya está en su sangre. Es el último tartario de corazón, sin ciudad que proteger. Cierra sus memorias con dos promesas: seguir vivo hasta que despierte Caín y encontrar a Yesenia. En la última página, el mapa de Yesenia que guarda desde 1741 tiene una calle nueva que él no dibujó.
+29. **El hombre sin hilo.** Aparece en Petrogrado en 1917. Sabe qué es Vlad. Le dice que lleva casi dos siglos caminando por calles que dibuja "la mujer de la tinta". No dice si la ha visto, ni si está viva.
+30. **Ekaterimburgo, 1918.** La familia imperial muere y se apaga el aire de cobre. Vlad espera morir y no muere: el cobre ya está en su sangre. Es el último tartario de corazón, sin ciudad que proteger. Cierra sus memorias con dos promesas: seguir vivo hasta que despierte Caín y encontrar a Yesenia. En la última página, el mapa de Yesenia que guarda desde 1741 tiene un trazo nuevo que él no dibujó: una línea de puntos que sale de Rusia, cruza el océano y termina en una ciudad junto al mar del Caribe.
 
 ### Epílogo. Una nota histórica
 Con la voz del autor, separa lo real (los mapas, las fechas, Tunguska, las ferias) de la ficción (Tartaria como civilización, el lodo, el canto del cobre). Así la novela juega con el mito sin presentarlo como verdadero.
@@ -91,13 +91,13 @@ Con la voz del autor, separa lo real (los mapas, las fechas, Tunguska, las feria
 | Personaje | Papel |
 |---|---|
 | **Vlad III** | Narrador y guardián. Arco: de verdugo a protector, sin que el libro lo absuelva |
-| **Yesenia** | Cartógrafa tartaria; la conciencia de Vlad. Desaparece en la Parte III sin que nadie la vea morir. Su destino queda abierto para una idea nueva |
+| **Yesenia** | Cartógrafa tartaria; la conciencia de Vlad. Desaparece en 1741 y desde entonces, sin dejarse ver, traza los caminos del hombre sin hilo. No se sabe si está viva |
 | **El consejo de las cúpulas** | Siete ancianos tartarios, pacifistas hasta el suicidio |
 | **Un ivánovich** | Antagonista que atraviesa los siglos: consejero de zares con distintos nombres |
 | **Una nikoláievna** | La banquera que financia expediciones y ferrocarriles |
 | **Una tatiánovna** | Aliada secreta; liga la novela con la enfermera de Cartagena |
 | **Gerhard Müller** | Historiador real, honesto, que mide sin saber qué destruye |
-| **El hombre sin hilo** | Enlace con la secuela de Caín |
+| **El hombre sin hilo** | Upyr de Kítezh sin hambre ni hilo. Camina por lo que Yesenia dibuja. Enlace con la secuela de Caín |
 
 ## Temas
 
@@ -112,15 +112,24 @@ Con la voz del autor, separa lo real (los mapas, las fechas, Tunguska, las feria
 - **Reglas de estilo:** las mismas de `BIBLIA.md`: detalle histórico verificable, sin gore explícito, poderes descritos pero sin nombre y español neutro.
 - **Decidido:** narra Vlad, y Vlad no muere.
 
-## Yesenia: un final abierto
+## Yesenia y el hombre sin hilo
 
-No se dice si está viva o muerta. El libro solo deja pistas:
+**Decidido:** Yesenia traza los caminos del hombre sin hilo. Si está viva o muerta sigue sin decirse.
 
-- Desaparece en 1741 dejando un mapa con la tinta fresca, de una ciudad que no figura en ningún otro mapa.
-- Si dibujar un lugar con exactitud le quita su energía, una cartógrafa tartaria podría hacer lo contrario: dibujar algo para que exista. O esconderse dentro de un mapa, como Kítezh bajo el lago.
-- El mapa sigue cambiando hasta 1918.
+### Cómo funciona
+- La regla de Tartaria dice que dibujar un lugar con exactitud en un mapa le quita su energía. Yesenia hace lo contrario: dibuja caminos que no están en ningún mapa oficial, y esos caminos existen solo para quien no tiene hilo.
+- Por eso Caín nunca encuentra al hombre sin hilo. Lo siente "como la sombra de un hilo" porque camina por lugares que, para el resto del mundo, no están.
+- Los tres momentos en que Caín lo siente en el primer libro (capítulo 27) ahora tienen explicación:
 
-Ideas posibles para desarrollar después, sin elegir ninguna todavía:
-1. Yesenia vive en una ciudad que ella misma dibujó, fuera de todos los mapas, como Kítezh.
-2. Ella es la que traza los caminos del hombre sin hilo.
-3. Duerme dentro del mapa y Vlad tiene que terminarlo para despertarla.
+| Lo que siente Caín | Lo que pasa en esta novela |
+|---|---|
+| Siglo XVI, un monasterio del norte | Un camino que Yesenia dibuja antes de desaparecer (en la novela, Vlad lo ve durante la Gran Expedición, en el capítulo 15) |
+| Siglo XIX, una estación de tren | El andén que no está en los planos del Transiberiano (capítulo 25) |
+| Hace poco, en un hospital, al otro lado del océano | La línea de puntos hacia el Caribe que aparece en la última página: el hospital de Cartagena de la enfermera |
+
+> Ajuste de canon: Caín sitúa el monasterio en el siglo XVI y en la novela Vlad lo ve en el XVIII. O se mueve la escena del capítulo 15 a una fecha anterior (por ejemplo, con Vlad en el norte en la Parte II), o Vlad ve el mismo monasterio dos siglos después. Hay que decidirlo al escribir.
+
+### Lo que queda abierto
+- **¿Dónde está Yesenia?** Nadie la ve. Solo aparecen sus trazos, con la tinta siempre fresca.
+- **¿Por qué lo hace?** Vlad cree que el hombre sin hilo es la última esperanza de los tartarios: la prueba de que un monstruo puede dejar de serlo. Para Vlad, esa pregunta es personal.
+- **¿Adónde lo lleva?** A Cartagena, donde la enfermera transcribe las memorias de Caín. Es el puente con la secuela: Vlad, el hombre sin hilo y Caín pueden coincidir en 2030.
