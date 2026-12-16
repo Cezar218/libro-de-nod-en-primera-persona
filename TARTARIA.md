@@ -154,7 +154,11 @@ Con la voz del autor, separa lo real (los mapas, las fechas, Tunguska, las feria
 | **Sofía Nikoláievna** | Upyr de la casa de Nikolái; banquera |
 | **Vera Tatiánovna** | Upyr de la casa de Tatiana; aliada secreta |
 | **Fedka** | Tartario atado, robado en Kazán en 1552 |
-| **Dasha** | Niña tartaria rescatada por Vlad; vive bajo Ekaterimburgo hasta 1918 |
+| **Dasha** | Hija de Aksinia, la niña que Vlad sacó del incendio de Moscú (1812). Nace en Yasna en 1814; última afinadora de Yasna, bajo Ekaterimburgo. Muere con la cúpula la madrugada del 17 de julio de 1918 |
+| **Ania** | Sobrina de Pelagueia, la única muchacha de los doce del valle del norte (1625). Compañera de Vlad durante tres siglos. Muere en Agdy el 30 de junio de 1908, empujando el canto hacia el cielo |
+| **Gavriil** | «El que la sostiene»: guardián de la torre de Agdy, el tartario más viejo |
+| **Agdy** | Última ciudad tartaria, en el Tunguska Pedregoso. Su torre guarda cuatro siglos de canto; al soltarlo se produce el suceso de Tunguska |
+| **Teodoro** | Nombre del hombre sin hilo: médico tatiánovich del hospital del Pantocrátor, starets de Kítezh |
 
 ### La ciudad bajo Ekaterimburgo
 

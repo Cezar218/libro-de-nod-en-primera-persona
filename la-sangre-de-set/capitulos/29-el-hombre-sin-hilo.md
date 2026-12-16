@@ -14,7 +14,7 @@ Se lo había explicado Dasha en una carta, desde Yasna, con su letra grande de n
 
 *No es Kirill. No es nadie. Es que ya no hay quien cante. Somos ochenta, entre los de aquí, los de Agdy y los diecinueve, y ninguno sabe cantar una cúpula como la sabía Agrafena. Yo sé un poco. Mantengo la pequeña. Mantengo las de la ciudad, mal. Las de lejos no llego.*
 
-*Vlad, la pequeña tampoco va a durar. No sé cuánto. Unos meses. Un año. Cuando se calle, los de aquí no podrán respirar el aire de arriba; tú lo sabes. Los viejos que vinieron sin cuerda dicen que les da igual. Que ya han oído la canción entera una vez y con eso tienen.*
+*Vlad, la pequeña tampoco va a durar. No sé cuánto. Unos meses. Un año. Cuando se calle, a los jóvenes no les pasará nada: vivirán lo que vive todo el mundo, sesenta años, setenta, como los que se fueron al Baikal. A los viejos se nos acabará de golpe lo que nos sobra. Los que vinieron sin cuerda dicen que les da igual. Que ya han oído la canción entera una vez y con eso tienen.*
 
 *Ven cuando puedas. No hay prisa. Pero ven.*
 
