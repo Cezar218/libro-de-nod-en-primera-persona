@@ -54,7 +54,7 @@ Una tarde de verano, cuando él tendría tres años, se me escapó mientras yo b
 
 No se lo contamos a nadie. Fue nuestro primer secreto.
 
-Después vinieron otros hermanos y hermanas. Vuestro libro no los nombra, pero existieron: niñas morenas como mi madre, un niño que murió de fiebre a los dos inviernos y que fue el primer muerto que vi. Lo enterramos en una hondonada al pie de la colina, envuelto en su piel de cabra, con un collar de conchas que mi madre le había hecho. Mi padre no dijo nada durante el entierro. Después se sentó en su roca, de cara a la luz del oeste, y no volvió a la cueva hasta que salió la luna. Yo lo miraba desde la puerta. Pensaba que él sabría qué había pasado con mi hermano, adónde se había ido, porque mi padre había hablado cara a cara con el que está en lo alto y lo sabía todo. Al día siguiente se lo pregunté.
+Después vinieron otros hermanos y hermanas. Vuestro libro no los nombra, pero existieron: niñas morenas como mi madre, y un niño, Ilán, el más pequeño de todos, que murió de fiebre en nuestra cueva a los dos inviernos y que fue el primer muerto que vi. No era Abel: Abel era ya un muchacho entonces, y viviría todavía muchos años. Lo enterramos en una hondonada al pie de la colina, envuelto en su piel de cabra, con un collar de conchas que mi madre le había hecho. Mi padre no dijo nada durante el entierro. Después se sentó en su roca, de cara a la luz del oeste, y no volvió a la cueva hasta que salió la luna. Yo lo miraba desde la puerta. Pensaba que él sabría qué había pasado con mi hermano, adónde se había ido, porque mi padre había hablado cara a cara con el que está en lo alto y lo sabía todo. Al día siguiente se lo pregunté.
 
 —No lo sé, Caín —me dijo—. No me lo dijeron.
 

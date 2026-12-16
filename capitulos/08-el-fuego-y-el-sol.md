@@ -122,7 +122,7 @@ No sé hacia dónde. Hacia cualquier sombra. Hacia la roca de Lilith, pero estab
 
 Era estrecha. Me rasgué la piel de los hombros al pasar. Pero era honda, y al fondo había tierra blanda, fresca, oscura. Escarbé con las manos, con las uñas, como un perro, como un topo, más y más hondo, hasta que la luz de la grieta quedó lejos, allá arriba, y ya no me alcanzaba. Me hice un hueco en la tierra y me metí en él, encogido, con las rodillas contra el pecho, y me tapé con la tierra que había sacado.
 
-Y allí, enterrado, temblando, con la piel en carne viva, me dormí.
+Y allí, enterrado, temblando, con la piel de las manos y de la cara llena de quemaduras, me dormí.
 
 Fue la primera vez que dormí bajo tierra. No sería la última. Diez mil años después, mientras os cuento esto, sigo durmiendo así.
 

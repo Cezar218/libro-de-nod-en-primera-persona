@@ -20,11 +20,11 @@ Un sonido de alas rápidas y suaves, como el de una lechuza que caza. Lo oí a m
 
 Era Ariel. El segador. El ángel de la muerte. El oscuro que vive en las tinieblas y que viene a buscar a los hombres cuando se acaba su tiempo.
 
-Lo conocía. No de vista, porque nadie lo ve hasta que es demasiado tarde. Pero lo conocía. Había estado en la cueva la noche en que murió mi hermanito de fiebre; lo supe entonces sin saberlo, por el frío repentino que hizo, por cómo se quedaron callados los perros. Y había estado en el altar en la tarde roja. Ahora lo sabía. Mientras yo lloraba de rodillas y el humo subía recto, Ariel había estado allí, de pie a mi lado, esperando su turno. Se había llevado a Abel delante de mis narices.
+Lo conocía. No de vista, porque nadie lo ve hasta que es demasiado tarde. Pero lo conocía. Había estado en la cueva la noche en que murió de fiebre el pequeño Ilán, mi hermanito, muchos años antes que Abel; lo supe entonces sin saberlo, por el frío repentino que hizo, por cómo se quedaron callados los perros. Y había estado en el altar en la tarde roja. Ahora lo sabía. Mientras yo lloraba de rodillas y el humo subía recto, Ariel había estado allí, de pie a mi lado, esperando su turno. Se había llevado a Abel delante de mis narices.
 
 No le vi la cara. No tenía cara, o la tenía en sombra. Llevaba en la mano un instrumento curvo que entonces no supe nombrar y que después he visto en todos los campos del mundo, porque se parecía a mi hoz. Una hoz de segar, pero enorme, negra, con un filo que brillaba sin luz.
 
-Y su voz no era una voz. Era muchas voces. La de mi hermanito muerto de fiebre. La de Abel. La de todos los que habían muerto antes que yo, que eran pocos, y la de todos los que morirían después, que eran incontables. Un coro de muertos hablando a la vez, muy bajo, al oído.
+Y su voz no era una voz. Era muchas voces. La del pequeño Ilán. La de Abel. La de todos los que habían muerto antes que yo, que eran pocos, y la de todos los que morirían después, que eran incontables. Un coro de muertos hablando a la vez, muy bajo, al oído.
 
 —Caín —me dijeron todos—. Dios Todopoderoso perdona tus pecados.
 
@@ -46,7 +46,7 @@ Por última vez me negué.
 
 —Viviré por mi propia redención —le dije a Ariel—. No por la de nadie. Ni por la tuya, ni por la de tu Padre, ni por la de mi hermano. Soy esto. Hice aquello. Y eso no va a cambiar.
 
-Las alas se apretaron a mi alrededor. Sentí el frío. El mismo frío que sintieron los perros la noche en que murió mi hermanito.
+Las alas se apretaron a mi alrededor. Sentí el frío. El mismo frío que sintieron los perros la noche en que murió Ilán.
 
 Y entonces, por boca de Ariel, Dios me maldijo.
 

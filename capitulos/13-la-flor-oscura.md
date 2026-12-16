@@ -50,7 +50,7 @@ Los demonios me lo enseñaron todo. No me pidieron nada a cambio. Eso debió ala
 
 Aquella misma noche, la noche en que el último de ellos se desvaneció en la esquina de mi cámara, se me mostró Ariel.
 
-Lo sentí antes de verlo. El frío. El mismo de siempre, el del hermanito muerto de fiebre, el de la tarde roja, el de las muertes de mis padres. Las antorchas de la cámara se apagaron todas a la vez. Y en la oscuridad, sobre los tejados de mi ciudad dormida, vi abrirse unas alas negras inmensas, más grandes que el zigurat entero, que cubrieron las estrellas.
+Lo sentí antes de verlo. El frío. El mismo de siempre, el de la noche en que murió Ilán, el de la tarde roja, el de las muertes de mis padres. Las antorchas de la cámara se apagaron todas a la vez. Y en la oscuridad, sobre los tejados de mi ciudad dormida, vi abrirse unas alas negras inmensas, más grandes que el zigurat entero, que cubrieron las estrellas.
 
 No me envolvió esta vez. Se quedó fuera, flotando sobre la ciudad, y me habló desde allí, con aquel coro de voces de muertos.
 

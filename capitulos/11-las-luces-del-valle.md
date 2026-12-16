@@ -94,7 +94,7 @@ Mi padre movió los labios. No oí lo que decía. Pero creo, quiero creer, que d
 
 Luego dejó de mirar la ventana.
 
-Sentí el frío. El mismo frío de la noche en que murió mi hermanito de fiebre. Ariel había estado allí también, de pie junto a la cama, esperando.
+Sentí el frío. El mismo frío de la noche en que murió de fiebre el pequeño Ilán. Ariel había estado allí también, de pie junto a la cama, esperando.
 
 Mi madre murió algunos años después. No la vi morir; no me atreví a mirar. Lo supe por el frío, una noche, y me quedé quieto en la boca de mi cueva hasta que amaneció y tuve que esconderme. No lloré. Había cerrado la puerta de la cámara. Pero esa noche la cámara entera tembló.
 

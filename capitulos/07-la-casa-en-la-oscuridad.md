@@ -1,6 +1,6 @@
 ## 7. La casa en la oscuridad
 
-Viví un tiempo en la casa de Lilith. No sé cuánto. En la oscuridad los días no se cuentan, y yo había dejado de contar desde el manantial donde la tierra me devolvió los granos muertos. Pudieron ser meses. Pudieron ser años. Mi cuerpo envejecía todavía, entonces, aunque despacio; cuando salí de allí tenía canas en la barba, y no las tenía al entrar.
+Viví un tiempo en la casa de Lilith. No sé cuánto. En la oscuridad los días no se cuentan, y yo había dejado de contar desde el manantial donde la tierra me devolvió los granos muertos. Pudieron ser meses. Pudieron ser años. Mi cuerpo envejecía todavía, entonces, aunque despacio, y en algún momento de aquella larga noche me salieron las primeras canas en la barba.
 
 La casa estaba tallada en el interior de la roca negra, y era más grande por dentro de lo que la roca parecía por fuera. No sé cómo explicarlo mejor. Había una sala grande, con un fuego en el centro que no se apagaba nunca y cuyo humo subía por una grieta del techo. Había cámaras más pequeñas a los lados, unas para dormir, otras para guardar cosas, una que estaba siempre cerrada. Las paredes eran lisas como el agua quieta, y la luz del fuego se reflejaba en ellas de manera que uno se veía repetido muchas veces, en la penumbra, como si hubiera otros hombres en la casa, mirando.
 
@@ -20,7 +20,7 @@ Lilith me miraba desde la puerta.
 
 Tardó mucho en explicármelo. Primero dejó que me curara.
 
-Me curé despacio. Los pies, que tenía en carne viva, cicatrizaron. Recuperé el peso que había perdido. Dejé de despertarme gritando, aunque nunca he dejado del todo de soñar con el altar. Comía lo que ella me daba: aquel pan sin grano, los frutos del huerto, la leche espesa cuyo origen nunca me reveló y que yo nunca pregunté. Dormía en una de las cámaras, sobre un montón de telas suaves. Y por las noches, que allí eran todas las horas, me sentaba con ella junto al fuego y hablábamos.
+Me curé despacio. Había llegado a su roca con los pies destrozados, después de tantos días caminando descalzo por el desierto hacia el este; en las primeras semanas en su casa las llagas se cerraron y se volvieron cicatrices, y ya no me dolieron más. Recuperé el peso que había perdido. Dejé de despertarme gritando, aunque nunca he dejado del todo de soñar con el altar. Comía lo que ella me daba: aquel pan sin grano, los frutos del huerto, la leche espesa cuyo origen nunca me reveló y que yo nunca pregunté. Dormía en una de las cámaras, sobre un montón de telas suaves. Y por las noches, que allí eran todas las horas, me sentaba con ella junto al fuego y hablábamos.
 
 Hablábamos de todo. De mi padre, sobre todo; ella quería saberlo todo de mi padre, cómo hablaba, cómo había envejecido, si todavía miraba hacia el oeste. Se lo conté. Se reía de algunas cosas y de otras no. Cuando le conté que mi padre olvidaba los nombres de los animales, se quedó muy callada, y luego me dijo que en el jardín, al principio, ella le ayudaba a recordarlos.
 
