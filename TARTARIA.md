@@ -14,7 +14,7 @@ Tartaria existió, pero no fue un imperio de los upyr: fue la última civilizaci
 - Escribe en 1918, en Ekaterimburgo, la noche en que matan a la familia imperial. Siente que Tartaria muere del todo con ella.
 - No es upyr ni mortal. Los tartarios lo recogieron en 1476 y lo mantienen vivo con su tecnología: "el aire de cobre". No tiene sed y no envejece. Cuando se apaga la última cúpula, descubre que el aire de cobre ya forma parte de su sangre: no muere.
 - Sus crímenes de 1456 a 1476 (los empalamientos) son suyos y no los disculpa. Toda la novela es su intento de saber si un monstruo puede proteger algo bueno.
-- Rasgo clave, tomado del capítulo 30: la sangre de los upyr no lo domina. Por eso los tartarios lo eligen.
+- Rasgo clave, tomado del capítulo 30: la sangre de los upyr no lo domina. La razón está en la precuela (`PRECUELA-SET.md`): Vlad desciende de Set y su hilo está despierto. Por eso los tartarios lo eligen y por eso el aire de cobre funciona en él.
 
 > **Decidido:** Vlad narra y **no muere**, ni en 1476 ni en 1918. Esto responde la pregunta de `SECUELA.md` ("¿murió o lo convirtieron?") con una tercera vía: no murió ni lo convirtieron, se lo llevaron. Sigue vivo en el siglo XXI y puede cruzarse con Caín cuando despierte en 2030.
 
@@ -49,7 +49,7 @@ Hay que fijarlas antes de escribir para que la magia sea coherente.
 1. **El bosque de estacas.** Vlad recuerda sus crímenes sin adornos. Cierra con su "muerte" en 1476.
 2. **El aire de cobre.** Despierta en una ciudad de luz fría bajo los Urales. No sabe si es el infierno.
 3. **La mujer que dibuja.** Conoce a **Yesenia**, cartógrafa tartaria: será su conciencia, su amor imposible y la otra voz del libro.
-4. **Por qué a él.** El consejo le explica que necesitan a un hombre que los upyr no puedan mandar.
+4. **Por qué a él.** El consejo le explica que necesitan a un hombre que los upyr no puedan mandar, y que él lleva la sangre de Set despierta: su madre le cantó antes de que hablara.
 5. **Kítezh bajo el agua.** Viaje al lago Svetloyar: la ciudad invisible sigue cantando. Yesenia le cuenta que en 1238 un upyr entró en Kítezh y salió sin hambre. Desde entonces los cartógrafos tartarios le guardan caminos.
 6. **Kazán, 1552.** Iván el Terrible toma Kazán. Vlad reconoce, detrás del zar, a un ivánovich.
 

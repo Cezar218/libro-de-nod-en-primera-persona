@@ -13,6 +13,8 @@ Autor: Cesar Velandia. Falta: generar las ilustraciones. Ya se hizo una primera 
 | Ruta | Contenido |
 |---|---|
 | `BIBLIA.md` | Reglas de la versión propia: tabla de nombres rusos, voz, extensión y los 36 capítulos |
+| `PRECUELA-SET.md` | Bosquejo de la precuela *El tercer hijo*: cómo la sangre de Set llega hasta Vlad III |
+| `TARTARIA.md` | Bosquejo de *La sangre de Set*: Vlad, Tartaria y la Rusia imperial (1476-1918) |
 | `ILUSTRACIONES.md` | Las 37 indicaciones para Adobe Firefly y cómo guardar las imágenes |
 | `capitulos/` | El texto del libro, un archivo por capítulo |
 | `ilustraciones/` | Las imágenes generadas (`00.jpg` a `36.jpg`) |
