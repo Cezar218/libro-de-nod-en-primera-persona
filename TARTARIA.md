@@ -1,0 +1,113 @@
+# Bosquejo: *El país que borraron de los mapas*
+
+Novela fantástica en el mismo universo de *El primer hijo de la noche*, pero que se puede leer sola. Junta tres elementos: Tartaria, la Rusia imperial y Vlad III. Retoma dos hilos abiertos en `SECUELA.md`: el destino de Vlad en 1476 y "la otra red" de la línea de Set.
+
+## La idea en una frase
+
+Tartaria existió, pero no fue un imperio de los upyr: fue la última civilización de los hijos de Set, una red de ciudades que sacaba energía del cielo con cobre. Entre 1552 y 1908, la Rusia imperial la borró de la tierra y de los mapas, con los upyr detrás. El único que la vio caer entera fue un hombre al que nadie podía dominar: Vlad III de Valaquia.
+
+## Narrador y voz
+
+- **Vlad, en primera persona**, como Caín en el primer libro: memorias de un viejo que recuerda, se corrige y le habla al lector.
+- Escribe en 1918, en Ekaterimburgo, la noche en que matan a la familia imperial. Siente que Tartaria muere del todo con ella.
+- No es upyr ni mortal. Los tartarios lo recogieron en 1476 y lo mantienen vivo con su tecnología: "el aire de cobre". No tiene sed, pero tampoco puede morir mientras quede una cúpula que cante.
+- Sus crímenes de 1456 a 1476 (los empalamientos) son suyos y no los disculpa. Toda la novela es su intento de saber si un monstruo puede proteger algo bueno.
+- Rasgo clave, tomado del capítulo 30: la sangre de los upyr no lo domina. Por eso los tartarios lo eligen.
+
+> **Decisión pendiente:** esta versión responde la pregunta de `SECUELA.md` ("¿murió o lo convirtieron?") con una tercera vía: no murió ni lo convirtieron, se lo llevaron. Si prefieres dejar el hilo abierto para la secuela de Caín, el narrador puede ser otro personaje (por ejemplo, una cartógrafa tartaria) y Vlad aparece visto desde fuera.
+
+## La civilización: reglas de Tartaria
+
+Hay que fijarlas antes de escribir para que la magia sea coherente.
+
+| Elemento | En la novela | Lo que existe en la realidad |
+|---|---|---|
+| **El cobre que canta** | Cúpulas y agujas de cobre captan la electricidad del aire y la reparten por la ciudad: luz sin fuego, calor sin leña | Cúpulas de cebolla, campanarios |
+| **Las fortalezas de estrella** | Resonadores: su forma afina el "canto" de una región entera | Fortalezas abaluartadas renacentistas |
+| **Los hilos de Set** | La energía solo responde a quien lleva sangre de Set. Por eso los upyr no pueden robarla, solo destruirla | Propio (conecta con "los hilos" del primer libro) |
+| **El lodo** | El arma con que se entierra una ciudad: un "canto invertido" que licúa la tierra. Los tartarios la inventaron para defenderse; los upyr la usan contra ellos | El mito del *mud flood* |
+| **Los mapas** | Lo que se dibuja con exactitud queda "fijado" y pierde su canto. La cartografía imperial es un arma | La desaparición real del nombre "Tartaria" de los mapas en el siglo XIX |
+| **Kítezh** | La primera ciudad tartaria, que se volvió invisible en 1238 para huir de Batu Kan | Leyenda del lago Svetloyar |
+
+**Límite:** cada cúpula necesita a un tartario vivo que la "afine". Si muere la gente, muere la ciudad. Es la debilidad que explotan sus enemigos.
+
+**Dato histórico de partida:** la palabra *Tartaria* aparece en Europa entre 1238 y 1242, los mismos años en que Kítezh desaparece. En la novela no es casualidad.
+
+## Fuerzas en conflicto
+
+- **Tartaria:** el consejo de las ciudades de cobre, pacífico y orgulloso, que se cree a salvo detrás de los Urales.
+- **Los upyr:** la casa de Iván (quiere el trono del mundo mortal) y la casa de Nikolái (los banqueros) financian a los zares para borrar Tartaria. La casa de Tatiana, la de los sanadores, simpatiza en secreto con los tartarios.
+- **La Rusia imperial:** el instrumento mortal. Cosacos, cartógrafos, academias, ferrocarril. Casi nadie sabe a quién sirve.
+- **Vlad:** el guardián, en medio, que odia a los upyr desde 1476.
+- **El hombre sin hilo de Kítezh:** aparece al final como figura misteriosa (conecta con la secuela).
+
+## Estructura (5 partes, 30 capítulos)
+
+### Parte I. La cabeza en Constantinopla (1476-1552)
+1. **El bosque de estacas.** Vlad recuerda sus crímenes sin adornos. Cierra con su "muerte" en 1476.
+2. **El aire de cobre.** Despierta en una ciudad de luz fría bajo los Urales. No sabe si es el infierno.
+3. **La mujer que dibuja.** Conoce a **Yesenia**, cartógrafa tartaria: será su conciencia, su amor imposible y la otra voz del libro.
+4. **Por qué a él.** El consejo le explica que necesitan a un hombre que los upyr no puedan mandar.
+5. **Kítezh bajo el agua.** Viaje al lago Svetloyar: la ciudad invisible sigue cantando.
+6. **Kazán, 1552.** Iván el Terrible toma Kazán. Vlad reconoce, detrás del zar, a un ivánovich.
+
+### Parte II. Los cosacos de Sibir (1552-1689)
+7. **Yermak, 1582.** La conquista de Siberia empieza. La primera ciudad cubierta por el lodo.
+8. **El precio de la piel.** El comercio de pieles como excusa para avanzar hacia el este.
+9. **La Smuta de los hombres, 1598-1613.** Rusia se rompe por dentro. Tartaria cree que está a salvo.
+10. **El general sin ejército.** Vlad pide armas para defenderse. El consejo se niega: no quieren otro Vlad.
+11. **La primera estaca.** Vlad vuelve a matar como antes para salvar una ciudad. Yesenia deja de hablarle.
+12. **Nérchinsk, 1689.** Rusia y China firman fronteras sobre una tierra que creen vacía. En el mapa, Tartaria queda partida en dos.
+
+### Parte III. El zar que medía el mundo (1689-1771)
+13. **Pedro el Grande.** El nuevo imperio quiere medirlo todo.
+14. **La ciudad sobre el pantano.** San Petersburgo se levanta sobre ruinas tartarias enterradas.
+15. **La Gran Expedición del Norte, 1733-1743.** Bering y el historiador Gerhard Müller recorren Siberia. Los cartógrafos fijan ciudad tras ciudad.
+16. **Yesenia en la Academia.** Se infiltra entre los cartógrafos imperiales para falsear los mapas.
+17. **La traición.** Una tatiánovna avisa a Vlad: la casa de Nikolái ha descubierto a Yesenia.
+18. **La Britannica, 1771.** Tartaria aparece por última vez como "el país más grande del mundo". Es su epitafio.
+
+### Parte IV. El siglo del lodo (1771-1896)
+19. **Pugachov, 1773-1775.** La revuelta como cortina de humo para enterrar dos ciudades.
+20. **Moscú arde, 1812.** El incendio durante la invasión de Napoleón esconde la destrucción de la última cúpula de Europa.
+21. **Las ventanas enterradas.** Los sótanos donde antes había calles. Vlad camina por una ciudad bajo otra.
+22. **Los huérfanos.** Los niños tartarios repartidos por el imperio, sin memoria de quiénes son.
+23. **La Exposición de Nizhni Nóvgorod, 1896.** Los últimos tartarios construyen una feria de cobre a la vista de todos. Luego la desmontan. Nadie sospecha.
+24. **La coronación de Nicolás II, 1896.** La tragedia de Jodynka. Vlad conoce al último zar y lo juzga.
+
+### Parte V. El último canto (1896-1918)
+25. **El Transiberiano.** El ferrocarril cose el imperio y corta la red: cada vía es una línea de mapa.
+26. **La última torre.** Queda una sola aguja viva, en la taiga del Podkámennaya Tunguska.
+27. **Tunguska, 30 de junio de 1908.** Los tartarios eligen destruirla ellos mismos antes que entregarla. Dos mil kilómetros cuadrados de bosque caídos.
+28. **Rasputin.** Un grigórievich (la casa de los videntes) en la corte. Vlad lo reconoce y duda.
+29. **El hombre sin hilo.** Aparece en Petrogrado en 1917. Sabe qué es Vlad.
+30. **Ekaterimburgo, 1918.** La familia imperial muere. Vlad cierra sus memorias: el aire de cobre se apaga y siente por primera vez que puede morir. Final abierto: no sabe si morirá o si despertará en 2030, como Caín.
+
+### Epílogo. Una nota histórica
+Con la voz del autor, separa lo real (los mapas, las fechas, Tunguska, las ferias) de la ficción (Tartaria como civilización, el lodo, el canto del cobre). Así la novela juega con el mito sin presentarlo como verdadero.
+
+## Personajes principales
+
+| Personaje | Papel |
+|---|---|
+| **Vlad III** | Narrador y guardián. Arco: de verdugo a protector, sin que el libro lo absuelva |
+| **Yesenia** | Cartógrafa tartaria; la conciencia de Vlad. Muere o desaparece en la Parte III (por decidir) |
+| **El consejo de las cúpulas** | Siete ancianos tartarios, pacifistas hasta el suicidio |
+| **Un ivánovich** | Antagonista que atraviesa los siglos: consejero de zares con distintos nombres |
+| **Una nikoláievna** | La banquera que financia expediciones y ferrocarriles |
+| **Una tatiánovna** | Aliada secreta; liga la novela con la enfermera de Cartagena |
+| **Gerhard Müller** | Historiador real, honesto, que mide sin saber qué destruye |
+| **El hombre sin hilo** | Enlace con la secuela de Caín |
+
+## Temas
+
+- **Lo que no está en el mapa no existe:** el poder de quien escribe la historia.
+- **¿Puede un monstruo proteger algo bueno?** Vlad no busca redención; busca utilidad.
+- **El progreso como borrado:** ferrocarril, mapas y academias, contados sin maniqueísmo.
+- **Nostalgia y mito:** por qué la gente necesita creer en un pasado perdido y mejor.
+
+## Datos para empezar
+
+- **Extensión sugerida:** 30 capítulos de unas 2.700 palabras: unas 80.000 palabras, en el mismo formato KDP que el primer libro.
+- **Reglas de estilo:** las mismas de `BIBLIA.md`: detalle histórico verificable, sin gore explícito, poderes descritos pero sin nombre y español neutro.
+- **Antes de escribir:** decidir el narrador (Vlad o Yesenia) y si Yesenia muere.
