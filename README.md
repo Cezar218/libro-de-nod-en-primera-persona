@@ -8,6 +8,15 @@ Primer borrador completo: prólogo, 36 capítulos y epílogo, unas 83.000 palabr
 
 Autor: Cesar Velandia. Falta: generar las ilustraciones. Ya se hizo una primera revisión de coherencia (nombres, fechas, edades). La estructura completa, los nombres y las reglas de estilo están en [`BIBLIA.md`](BIBLIA.md); lo que queda para la segunda parte, en [`SECUELA.md`](SECUELA.md).
 
+## Los otros dos libros del mismo mundo
+
+| Carpeta | Libro | Estado |
+|---|---|---|
+| `la-sangre-de-set/` | *La sangre de Set*: memorias de Vlad, de 1476 a 1918 (Tartaria y la Rusia imperial) | Completo: prólogo, 30 capítulos y nota histórica, unas 67.900 palabras, 307 páginas en 6 × 9 |
+| `el-tercer-hijo/` | *El tercer hijo. Memorias de Set*: precuela, de la tarde roja a 1476 | Completo: prólogo, 30 capítulos y nota histórica, unas 46.000 palabras, 218 páginas en 6 × 9 |
+
+Cada carpeta tiene su propio `construir.sh`, que usa las mismas herramientas de `herramientas/`. *El tercer hijo* termina exactamente donde empieza *La sangre de Set*.
+
 ## Archivos
 
 | Ruta | Contenido |

@@ -50,7 +50,7 @@ Hay que fijarlo antes de escribir, porque resuelve un problema: según la Biblia
 13. **El reparto de la tierra.** La tabla de las naciones (Génesis 10): a Jafet le tocan el norte y las estepas.
 14. **Magog.** Flavio Josefo identifica a Magog con los escitas (*Antigüedades judías*, I, 6). Los primeros jinetes que cantan a sus hijos.
 15. **El túmulo de Arzhán.** Una tumba real escita del siglo IX u VIII a. C., en Tuvá. Oro, caballos y una canción enterrada.
-16. **La primera cúpula.** En la estepa, una familia descubre que el cobre canta con el hilo. Es el origen de Tartaria.
+16. **La cúpula de la estepa.** Uygu cuelga placas de cobre sobre su hijo moribundo y el niño vive. Las cúpulas alargan la vida; su red es lo que los cartógrafos llamarán Tartaria. (La primera bóveda la había hecho ya Naamá, antes del Diluvio.)
 17. **Heródoto en Olbia, hacia 450 a. C.** El historiador recoge historias de los escitas y no entiende la mitad.
 
 ### Libro cuarto. Los que se creen inmortales
@@ -61,7 +61,7 @@ Hay que fijarlo antes de escribir, porque resuelve un problema: según la Biblia
 
 ### Libro quinto. La estepa y Kítezh
 22. **Los cumanos.** La rama este, que se quedó en la estepa, vuelve hacia el oeste con los cumanos.
-23. **Kítezh, 1238.** Batu Kan avanza; la ciudad se hunde en el lago. Dos primos se separan: una se queda en la ciudad invisible (antepasada de Yesenia) y el otro huye a los Cárpatos. Las dos ramas de la novela siguiente nacen aquí.
+23. **Kítezh, 1238.** Batu Kan avanza; la ciudad se hunde en el lago. Dos primos se separan: Dariá lleva el mapa de Kítezh a Grustina (será abuela de Yesenia) y Tugor, medio cumano, huye con Köten hacia Hungría y los Cárpatos con una campanilla de bronce. Las dos ramas de la novela siguiente nacen aquí.
 24. **Basarab.** Hacia 1310, Basarab I funda Valaquia. Su nombre es probablemente de origen cumano. En la batalla de Posada (1330) vence al rey de Hungría. La rama este llega al trono.
 
 ### Libro sexto. El dragón
@@ -69,8 +69,8 @@ Hay que fijarlo antes de escribir, porque resuelve un problema: según la Biblia
 26. **Dracul, 1431.** El padre, Vlad II, entra en la Orden del Dragón en Núremberg.
 27. **Sighișoara, 1431.** Nace Vlad III. Las dos ramas se juntan en él: la cumana, por el padre, y la geta, por una madre cuyo nombre no conserva ningún documento (es un hueco real de la historia que la novela aprovecha). Ella le canta antes de que hable.
 28. **Rehenes, 1442.** Vlad y su hermano Radu, rehenes de los otomanos. Radu se adapta; Vlad no.
-29. **El niño que no se doblaba.** El hilo despierto lo hace imposible de dominar. Lo que en otro sería un don, en él se vuelve dureza. Set lo ve y tiene miedo.
-30. **La puerta de cobre.** Set manda un sueño a las ciudades de Tartaria: "Hay uno". Termina en 1476, en el campo nevado cerca de Bucarest, justo donde empieza *La sangre de Set*.
+29. **El niño que no se doblaba.** Vlad oye a cada uno de los que manda matar y lo hace igual. Set dice claro que el canto no lo excusa. En 1462, ante el bosque de estacas, le hace oír su pena: algo se mueve debajo del hielo, una vez.
+30. **La puerta de cobre.** En 1456 Set manda un sueño a Marfa, en Grustina: "Hay uno". En Visegrád la sangre de Caín no encuentra sitio en Vlad. En 1476 Set guía a Yesenia hasta él, y el cofre de Snagov vuelve a Grustina. Termina en 1476, en el campo nevado cerca de Bucarest, justo donde empieza *La sangre de Set*.
 
 ### Epílogo. Nota histórica
 Con la voz del autor, separa lo documentado (Génesis, Josefo, Heródoto, Arzhán, Dacia, Basarab, Mircea, la Orden del Dragón, los rehenes de 1442) de lo inventado (el hilo, el cobre que canta, la madre de Vlad como descendiente de los getas).

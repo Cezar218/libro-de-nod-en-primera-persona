@@ -56,7 +56,7 @@ Otros oían mucho y fueron buenos. Enoc oía todo y se fue andando hacia la luz 
 
 Eso fue suyo. No mío. No de su madre. No de Naamá. No del canto. Suyo.
 
-Él lo sabe. Lo dice en su parte, en la primera página: *Lo hice yo. No tuve a nadie detrás.*
+Él lo sabe. Lo dice en su libro, al principio: *Lo hice yo. No tuve a nadie detrás.*
 
 Tiene razón. Lo digo yo, que estaba detrás, dentro, oyéndolo todo, y que no pude hacer nada más que oír.
 

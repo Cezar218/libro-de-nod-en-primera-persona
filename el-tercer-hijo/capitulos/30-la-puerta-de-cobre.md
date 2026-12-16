@@ -18,7 +18,7 @@ A no ser que lo oyeran los otros. Los de las cúpulas.
 
 \*
 
-Llevaba miles de años sin hablar fuerte. Desde Arzhán, desde la noche de los ciento sesenta caballos, desde Sarmizegetusa, me había quedado callado, oyendo bajito, como se oye detrás de una puerta. Porque cada vez que oigo fuerte me gasto. Y porque mi hermano lo nota.
+Llevaba miles de años sin hablar fuerte. Desde Arzhán, desde la noche de los ciento sesenta caballos, me había quedado callado, oyendo bajito, como se oye detrás de una puerta. Porque cada vez que oigo fuerte me gasto. Y porque mi hermano lo nota.
 
 Aquella vez oí fuerte. Hacia el este.
 
@@ -70,7 +70,7 @@ Y por primera vez en diez mil años, mi hermano, que no lo sabía, que estaba le
 
 Os juro que lo noté. No a él; a la casa. A la puerta cerrada. Era como estar dentro de una cúpula de placas de cobre, en el centro, y oír a alguien empujar por fuera.
 
-Por eso llamo así a esta última parte. La puerta de cobre. Es lo único que supe ser en diez mil años: una puerta que no se abre.
+Por eso llamo así a este último capítulo. La puerta de cobre. Es lo único que supe ser en diez mil años: una puerta que no se abre.
 
 \*
 
@@ -90,7 +90,7 @@ Y en Grustina, aquel otoño, Marfa mandó a Yesenia hacia el oeste. Con un hombr
 
 Tardaron dos meses. Cruzaron los montes de piedra, el Volga, el Don, las estepas de los que habían sido cumanos, el Dniéster, Moldavia. Llegaron a Valaquia en diciembre, con la primera nieve.
 
-Y la última tarde, cuando ya estaban cerca de Bucarest y no sabían hacia dónde ir, oí fuerte por segunda vez en mi vida.
+Y la última tarde, cuando ya estaban cerca de Bucarest y no sabían hacia dónde ir, oí fuerte otra vez. La última, y la que más.
 
 No hacia ella. Desde él.
 

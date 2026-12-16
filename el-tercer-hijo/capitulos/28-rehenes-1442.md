@@ -8,7 +8,7 @@ Dracul les dio dos hijos. Al de Sighişoara, que tenía once años. Y al pequeñ
 
 \*
 
-Radu era hijo de la misma mujer. Nació cuatro años después, en Târgovişte.
+Radu era hijo de la misma mujer. Nació cuatro años después, todavía en Sighişoara.
 
 Su madre le cantó. Debajo del cofre. Como al otro.
 
