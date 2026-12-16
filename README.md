@@ -6,7 +6,7 @@ Novela en primera persona, al estilo de unas memorias históricas, narrada por C
 
 Primer borrador completo: prólogo, 36 capítulos y epílogo, unas 83.000 palabras. Sin ilustraciones, el PDF de 6 × 9 tiene 318 páginas, con índice y números de página; con las 37 láminas llega a unas 355.
 
-Falta: generar las ilustraciones y poner el nombre del autor en la página de créditos. Ya se hizo una primera revisión de coherencia (nombres, fechas, edades). La estructura completa, los nombres y las reglas de estilo están en [`BIBLIA.md`](BIBLIA.md); lo que queda para la segunda parte, en [`SECUELA.md`](SECUELA.md).
+Autor: Cesar Velandia. Falta: generar las ilustraciones. Ya se hizo una primera revisión de coherencia (nombres, fechas, edades). La estructura completa, los nombres y las reglas de estilo están en [`BIBLIA.md`](BIBLIA.md); lo que queda para la segunda parte, en [`SECUELA.md`](SECUELA.md).
 
 ## Archivos
 
