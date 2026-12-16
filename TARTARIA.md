@@ -10,11 +10,11 @@ Tartaria existió, pero no fue un imperio de los upyr: fue la última civilizaci
 
 - **Vlad, en primera persona**, como Caín en el primer libro: memorias de un viejo que recuerda, se corrige y le habla al lector.
 - Escribe en 1918, en Ekaterimburgo, la noche en que matan a la familia imperial. Siente que Tartaria muere del todo con ella.
-- No es upyr ni mortal. Los tartarios lo recogieron en 1476 y lo mantienen vivo con su tecnología: "el aire de cobre". No tiene sed, pero tampoco puede morir mientras quede una cúpula que cante.
+- No es upyr ni mortal. Los tartarios lo recogieron en 1476 y lo mantienen vivo con su tecnología: "el aire de cobre". No tiene sed y no envejece. Cuando se apaga la última cúpula, descubre que el aire de cobre ya forma parte de su sangre: no muere.
 - Sus crímenes de 1456 a 1476 (los empalamientos) son suyos y no los disculpa. Toda la novela es su intento de saber si un monstruo puede proteger algo bueno.
 - Rasgo clave, tomado del capítulo 30: la sangre de los upyr no lo domina. Por eso los tartarios lo eligen.
 
-> **Decisión pendiente:** esta versión responde la pregunta de `SECUELA.md` ("¿murió o lo convirtieron?") con una tercera vía: no murió ni lo convirtieron, se lo llevaron. Si prefieres dejar el hilo abierto para la secuela de Caín, el narrador puede ser otro personaje (por ejemplo, una cartógrafa tartaria) y Vlad aparece visto desde fuera.
+> **Decidido:** Vlad narra y **no muere**, ni en 1476 ni en 1918. Esto responde la pregunta de `SECUELA.md` ("¿murió o lo convirtieron?") con una tercera vía: no murió ni lo convirtieron, se lo llevaron. Sigue vivo en el siglo XXI y puede cruzarse con Caín cuando despierte en 2030.
 
 ## La civilización: reglas de Tartaria
 
@@ -64,7 +64,7 @@ Hay que fijarlas antes de escribir para que la magia sea coherente.
 14. **La ciudad sobre el pantano.** San Petersburgo se levanta sobre ruinas tartarias enterradas.
 15. **La Gran Expedición del Norte, 1733-1743.** Bering y el historiador Gerhard Müller recorren Siberia. Los cartógrafos fijan ciudad tras ciudad.
 16. **Yesenia en la Academia.** Se infiltra entre los cartógrafos imperiales para falsear los mapas.
-17. **La traición.** Una tatiánovna avisa a Vlad: la casa de Nikolái ha descubierto a Yesenia.
+17. **La traición.** Una tatiánovna avisa a Vlad: la casa de Nikolái ha descubierto a Yesenia. Cuando Vlad llega a la Academia, ella ya no está. Encuentra solo un mapa a medio dibujar de una ciudad que no figura en ningún otro mapa, y la tinta todavía está fresca. Nadie la vio morir.
 18. **La Britannica, 1771.** Tartaria aparece por última vez como "el país más grande del mundo". Es su epitafio.
 
 ### Parte IV. El siglo del lodo (1771-1896)
@@ -81,7 +81,7 @@ Hay que fijarlas antes de escribir para que la magia sea coherente.
 27. **Tunguska, 30 de junio de 1908.** Los tartarios eligen destruirla ellos mismos antes que entregarla. Dos mil kilómetros cuadrados de bosque caídos.
 28. **Rasputin.** Un grigórievich (la casa de los videntes) en la corte. Vlad lo reconoce y duda.
 29. **El hombre sin hilo.** Aparece en Petrogrado en 1917. Sabe qué es Vlad.
-30. **Ekaterimburgo, 1918.** La familia imperial muere. Vlad cierra sus memorias: el aire de cobre se apaga y siente por primera vez que puede morir. Final abierto: no sabe si morirá o si despertará en 2030, como Caín.
+30. **Ekaterimburgo, 1918.** La familia imperial muere y se apaga el aire de cobre. Vlad espera morir y no muere: el cobre ya está en su sangre. Es el último tartario de corazón, sin ciudad que proteger. Cierra sus memorias con dos promesas: seguir vivo hasta que despierte Caín y encontrar a Yesenia. En la última página, el mapa de Yesenia que guarda desde 1741 tiene una calle nueva que él no dibujó.
 
 ### Epílogo. Una nota histórica
 Con la voz del autor, separa lo real (los mapas, las fechas, Tunguska, las ferias) de la ficción (Tartaria como civilización, el lodo, el canto del cobre). Así la novela juega con el mito sin presentarlo como verdadero.
@@ -91,7 +91,7 @@ Con la voz del autor, separa lo real (los mapas, las fechas, Tunguska, las feria
 | Personaje | Papel |
 |---|---|
 | **Vlad III** | Narrador y guardián. Arco: de verdugo a protector, sin que el libro lo absuelva |
-| **Yesenia** | Cartógrafa tartaria; la conciencia de Vlad. Muere o desaparece en la Parte III (por decidir) |
+| **Yesenia** | Cartógrafa tartaria; la conciencia de Vlad. Desaparece en la Parte III sin que nadie la vea morir. Su destino queda abierto para una idea nueva |
 | **El consejo de las cúpulas** | Siete ancianos tartarios, pacifistas hasta el suicidio |
 | **Un ivánovich** | Antagonista que atraviesa los siglos: consejero de zares con distintos nombres |
 | **Una nikoláievna** | La banquera que financia expediciones y ferrocarriles |
@@ -110,4 +110,17 @@ Con la voz del autor, separa lo real (los mapas, las fechas, Tunguska, las feria
 
 - **Extensión sugerida:** 30 capítulos de unas 2.700 palabras: unas 80.000 palabras, en el mismo formato KDP que el primer libro.
 - **Reglas de estilo:** las mismas de `BIBLIA.md`: detalle histórico verificable, sin gore explícito, poderes descritos pero sin nombre y español neutro.
-- **Antes de escribir:** decidir el narrador (Vlad o Yesenia) y si Yesenia muere.
+- **Decidido:** narra Vlad, y Vlad no muere.
+
+## Yesenia: un final abierto
+
+No se dice si está viva o muerta. El libro solo deja pistas:
+
+- Desaparece en 1741 dejando un mapa con la tinta fresca, de una ciudad que no figura en ningún otro mapa.
+- Si dibujar un lugar con exactitud le quita su energía, una cartógrafa tartaria podría hacer lo contrario: dibujar algo para que exista. O esconderse dentro de un mapa, como Kítezh bajo el lago.
+- El mapa sigue cambiando hasta 1918.
+
+Ideas posibles para desarrollar después, sin elegir ninguna todavía:
+1. Yesenia vive en una ciudad que ella misma dibujó, fuera de todos los mapas, como Kítezh.
+2. Ella es la que traza los caminos del hombre sin hilo.
+3. Duerme dentro del mapa y Vlad tiene que terminarlo para despertarla.
