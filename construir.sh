@@ -39,8 +39,22 @@ rm -f salida/.cap
 pandoc -o salida/.base.docx --print-default-data-file reference.docx
 python3 herramientas/referencia.py salida/.base.docx salida/.referencia.docx
 # Libro electrónico: sin el índice fijo; el lector de Kindle usa el suyo.
-grep -v '^<!--INDICE-->$' "$libro" > salida/.epub.md
-pandoc salida/.epub.md -o salida/El-primer-hijo-de-la-noche.epub --toc --toc-depth=2 --split-level=2 -M toc-title="Índice"
+# Las láminas van reducidas (1000 x 1500) para que el archivo pese poco: Amazon cobra la entrega por MB.
+rm -rf salida/.epub-img && mkdir -p salida/.epub-img
+python3 - <<'EOF'
+from pathlib import Path
+from PIL import Image
+for p in sorted(Path("ilustraciones").glob("*.*")):
+    if p.suffix.lower() in (".jpg", ".jpeg", ".png"):
+        im = Image.open(p).convert("RGB")
+        im.thumbnail((1000, 1500))
+        im.save(f"salida/.epub-img/{p.stem}.jpg", quality=78, optimize=True, progressive=True)
+EOF
+grep -v '^<!--INDICE-->$' "$libro" | sed -E 's#!\[\]\(ilustraciones/([0-9]+)\.[a-z]+\)\{width=4.5in\}#![](salida/.epub-img/\1.jpg){width=100%}#' > salida/.epub.md
+portada=()
+[ -f portada/portada-kindle.jpg ] && portada=(--epub-cover-image=portada/portada-kindle.jpg)
+pandoc salida/.epub.md -o salida/El-primer-hijo-de-la-noche.epub --toc --toc-depth=2 --split-level=2 \
+  -M toc-title="Índice" --css=herramientas/epub.css "${portada[@]}"
 # Libro impreso: índice fijo con números de página, en dos pasadas.
 impreso() {  # impreso [pdf]: pone el índice en el manuscrito y genera el docx
   python3 herramientas/indice.py "$libro" salida/.indice.md "$@"

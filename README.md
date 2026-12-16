@@ -17,6 +17,7 @@ Autor: Cesar Velandia. Las 37 láminas están hechas como grabados vectoriales p
 | `capitulos/` | El texto del libro, un archivo por capítulo |
 | `ilustraciones/` | Las imágenes generadas (`00.jpg` a `36.jpg`) |
 | `borrador-v1/` | Primera versión, de aficionado, con los nombres originales del Libro de Nod; solo de referencia, no se publica |
+| `herramientas/epub.css` | Estilo del libro electrónico |
 | `construir.sh` | Genera el libro. El índice impreso se calcula en dos pasadas: la primera mide en qué página cae cada título y la segunda pone los números |
 | `herramientas/indice.py` | Escribe el índice impreso con puntos guía y números de página |
 | `herramientas/laminas.sh` | Dibuja las 37 láminas vectoriales (`ilustrar.py`) y las guarda como JPG de 1800 × 2700 en `ilustraciones/` |
@@ -35,7 +36,7 @@ Requiere [pandoc](https://pandoc.org), Python con `python-docx`, LibreOffice y l
 Crea en `salida/` (esa carpeta no se guarda en el repositorio):
 
 - `El-primer-hijo-de-la-noche.docx` y `El-primer-hijo-de-la-noche.pdf`: libro impreso para KDP, con las ilustraciones que haya en `ilustraciones/`.
-- `El-primer-hijo-de-la-noche.epub`: libro electrónico para Kindle.
+- `El-primer-hijo-de-la-noche.epub`: libro electrónico para Kindle, con la portada incluida y las láminas reducidas (unos 4,7 MB). Pasa EPUBCheck sin errores.
 
 ## Derechos
 
