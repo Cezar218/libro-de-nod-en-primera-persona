@@ -1,0 +1,59 @@
+#!/usr/bin/env bash
+# Une los capítulos, coloca las ilustraciones y genera:
+#   salida/El-tercer-hijo.docx  libro impreso para KDP (6 x 9 pulgadas)
+#   salida/El-tercer-hijo.pdf   el mismo libro en PDF (requiere LibreOffice y la fuente EB Garamond)
+#   salida/El-tercer-hijo.epub  libro electrónico para Kindle
+set -euo pipefail
+cd "$(dirname "$0")"
+mkdir -p salida
+SALTO=$'\n```{=openxml}\n<w:p><w:r><w:br w:type="page"/></w:r></w:p>\n```\n'
+libro=salida/El-tercer-hijo.md
+: > "$libro"
+imagen() {  # imagen NN -> ruta de la ilustración, si existe
+  for ext in jpg jpeg png; do [ -f "ilustraciones/$1.$ext" ] && { echo "ilustraciones/$1.$ext"; return; }; done
+}
+lamina() {  # ilustración a página completa, sola en su página
+  local img; img=$(imagen "$1") || true
+  [ -n "${img:-}" ] && printf '%s![](%s){width=4.5in}\n%s' "$SALTO" "$img" "$SALTO" >> "$libro"
+  return 0
+}
+cat capitulos/00-portada.md >> "$libro"
+printf '\n<!--INDICE-->\n' >> "$libro"
+lamina 00
+for f in capitulos/*.md; do
+  base=$(basename "$f" .md)
+  [ "$base" = "00-portada" ] && continue
+  printf '%s' "$SALTO" >> "$libro"
+  num=${base%%-*}
+  if [[ "$num" =~ ^[0-9]+$ ]] && [ "$num" -ge 1 ] && [ "$num" -le 30 ]; then
+    # Si el capítulo abre un libro, el encabezado del libro va antes de la lámina.
+    if head -1 "$f" | grep -q '^# '; then head -1 "$f" >> "$libro"; printf '%s' "$SALTO" >> "$libro"; tail -n +2 "$f" > salida/.cap; else cp "$f" salida/.cap; fi
+    lamina "$num"
+    cat salida/.cap >> "$libro"
+  else
+    cat "$f" >> "$libro"
+  fi
+  printf '\n' >> "$libro"
+done
+rm -f salida/.cap
+pandoc -o salida/.base.docx --print-default-data-file reference.docx
+python3 ../herramientas/referencia.py salida/.base.docx salida/.referencia.docx
+# Libro electrónico: sin el índice fijo; el lector de Kindle usa el suyo.
+grep -v '^<!--INDICE-->$' "$libro" > salida/.epub.md
+pandoc salida/.epub.md -o salida/El-tercer-hijo.epub --toc --toc-depth=2 --split-level=2 -M toc-title="Índice"
+# Libro impreso: índice fijo con números de página, en dos pasadas.
+impreso() {  # impreso [pdf]: pone el índice en el manuscrito y genera el docx
+  python3 ../herramientas/indice.py "$libro" salida/.indice.md "$@"
+  python3 -c 'import sys; m=open(sys.argv[1]).read(); print(m.replace("<!--INDICE-->", open(sys.argv[2]).read()), end="")' "$libro" salida/.indice.md > salida/.impreso.md
+  pandoc salida/.impreso.md -o salida/El-tercer-hijo.docx --reference-doc=salida/.referencia.docx
+}
+impreso
+if command -v soffice >/dev/null; then
+  soffice --headless --convert-to pdf --outdir salida salida/El-tercer-hijo.docx >/dev/null 2>&1 || echo "Aviso: no se pudo crear el PDF."
+  impreso salida/El-tercer-hijo.pdf
+  soffice --headless --convert-to pdf --outdir salida salida/El-tercer-hijo.docx >/dev/null 2>&1 || echo "Aviso: no se pudo crear el PDF."
+else
+  echo "Aviso: sin LibreOffice, el índice del libro impreso queda sin números de página."
+fi
+palabras=$(cat capitulos/*.md | wc -w)
+echo "Listo: salida/El-tercer-hijo.docx, salida/El-tercer-hijo.epub y salida/El-tercer-hijo.pdf ($palabras palabras)."
