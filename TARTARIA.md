@@ -1,4 +1,6 @@
-# Bosquejo: *El país que borraron de los mapas*
+# Bosquejo: *La sangre de Set*
+
+Título alternativo: *El linaje de Set*. Títulos descartados: *El país que borraron de los mapas*.
 
 Novela fantástica en el mismo universo de *El primer hijo de la noche*, pero que se puede leer sola. Junta tres elementos: Tartaria, la Rusia imperial y Vlad III. Retoma dos hilos abiertos en `SECUELA.md`: el destino de Vlad en 1476 y "la otra red" de la línea de Set.
 
@@ -62,7 +64,7 @@ Hay que fijarlas antes de escribir para que la magia sea coherente.
 ### Parte III. El zar que medía el mundo (1689-1771)
 13. **Pedro el Grande.** El nuevo imperio quiere medirlo todo.
 14. **La ciudad sobre el pantano.** San Petersburgo se levanta sobre ruinas tartarias enterradas.
-15. **La Gran Expedición del Norte, 1733-1743.** Bering y el historiador Gerhard Müller recorren Siberia. Los cartógrafos fijan ciudad tras ciudad. En un monasterio del norte, Vlad ve a un monje que no proyecta deseo ni miedo; Yesenia no le explica quién es.
+15. **La Gran Expedición del Norte, 1733-1743.** Bering y el historiador Gerhard Müller recorren Siberia. Los cartógrafos fijan ciudad tras ciudad. En un monasterio del norte, Vlad ve a un monje que no muestra deseo ni miedo. Los monjes viejos le cuentan que ya lo vieron sus abuelos, en el siglo XVI, en ese mismo claustro. Yesenia no le explica quién es.
 16. **Yesenia en la Academia.** Se infiltra entre los cartógrafos imperiales para falsear los mapas.
 17. **La traición.** Una tatiánovna avisa a Vlad: la casa de Nikolái ha descubierto a Yesenia. Cuando Vlad llega a la Academia, ella ya no está. Encuentra solo un mapa a medio dibujar de una ciudad que no figura en ningún otro mapa, y la tinta todavía está fresca. Nadie la vio morir.
 18. **La Britannica, 1771.** Tartaria aparece por última vez como "el país más grande del mundo". Es su epitafio.
@@ -123,11 +125,11 @@ Con la voz del autor, separa lo real (los mapas, las fechas, Tunguska, las feria
 
 | Lo que siente Caín | Lo que pasa en esta novela |
 |---|---|
-| Siglo XVI, un monasterio del norte | Un camino que Yesenia dibuja antes de desaparecer (en la novela, Vlad lo ve durante la Gran Expedición, en el capítulo 15) |
+| Siglo XVI, un monasterio del norte | Uno de los primeros caminos que dibuja Yesenia. Dos siglos después, durante la Gran Expedición, Vlad vuelve al mismo monasterio y lo ve (capítulo 15) |
 | Siglo XIX, una estación de tren | El andén que no está en los planos del Transiberiano (capítulo 25) |
 | Hace poco, en un hospital, al otro lado del océano | La línea de puntos hacia el Caribe que aparece en la última página: el hospital de Cartagena de la enfermera |
 
-> Ajuste de canon: Caín sitúa el monasterio en el siglo XVI y en la novela Vlad lo ve en el XVIII. O se mueve la escena del capítulo 15 a una fecha anterior (por ejemplo, con Vlad en el norte en la Parte II), o Vlad ve el mismo monasterio dos siglos después. Hay que decidirlo al escribir.
+> **Resuelto:** Caín lo siente en el monasterio en el siglo XVI. Vlad visita el mismo monasterio dos siglos después y lo ve allí: el camino de Yesenia sigue abierto y el hombre sin hilo vuelve a él.
 
 ### Lo que queda abierto
 - **¿Dónde está Yesenia?** Nadie la ve. Solo aparecen sus trazos, con la tinta siempre fresca.
