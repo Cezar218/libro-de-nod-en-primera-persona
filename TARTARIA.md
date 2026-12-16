@@ -29,9 +29,13 @@ Hay que fijarlas antes de escribir para que la magia sea coherente.
 | **Los hilos de Set** | La energía solo responde a quien lleva sangre de Set. Por eso los upyr no pueden robarla, solo destruirla | Propio (conecta con "los hilos" del primer libro) |
 | **El lodo** | El arma con que se entierra una ciudad: un "canto invertido" que licúa la tierra. Los tartarios la inventaron para defenderse; los upyr la usan contra ellos | El mito del *mud flood* |
 | **Los mapas** | Lo que se dibuja con exactitud queda "fijado" y pierde su canto. La cartografía imperial es un arma | La desaparición real del nombre "Tartaria" de los mapas en el siglo XIX |
-| **Kítezh** | La primera ciudad tartaria, que se volvió invisible en 1238 para huir de Batu Kan | Leyenda del lago Svetloyar |
+| **Kítezh** | La ciudad del starets (capítulo 27 del primer libro). En 1238 los cartógrafos tartarios la "desdibujaron" a petición suya: es la primera vez que usan ese arte, y desde entonces le guardan caminos | Leyenda del lago Svetloyar |
 
 **Límite:** cada cúpula necesita a un tartario vivo que la "afine". Si muere la gente, muere la ciudad. Es la debilidad que explotan sus enemigos.
+
+**Vida larga:** los afinadores y los cartógrafos viven siglos mientras su cúpula cante. Por eso Yesenia sigue viva de 1476 a 1741.
+
+**Los atados:** los upyr no pueden usar el cobre, pero aprenden a robar niños tartarios antes de que les canten. En esos niños el hilo queda a medio despertar: la sangre de los upyr sí los ata, y solo saben cantar al revés. Son ellos los que hacen el lodo.
 
 **Dato histórico de partida:** la palabra *Tartaria* aparece en Europa entre 1238 y 1242, los mismos años en que Kítezh desaparece. En la novela no es casualidad.
 
@@ -74,14 +78,14 @@ Hay que fijarlas antes de escribir para que la magia sea coherente.
 20. **Moscú arde, 1812.** El incendio durante la invasión de Napoleón esconde la destrucción de la última cúpula de Europa.
 21. **Las ventanas enterradas.** Los sótanos donde antes había calles. Vlad camina por una ciudad bajo otra.
 22. **Los huérfanos.** Los niños tartarios repartidos por el imperio, sin memoria de quiénes son.
-23. **La Exposición de Nizhni Nóvgorod, 1896.** Los últimos tartarios construyen una feria de cobre a la vista de todos. Luego la desmontan. Nadie sospecha.
-24. **La coronación de Nicolás II, 1896.** La tragedia de Jodynka. Vlad conoce al último zar y lo juzga.
+23. **La coronación de Nicolás II, 1896.** La tragedia de Jodynka. Vlad conoce al último zar y lo juzga.
+24. **La Exposición de Nizhni Nóvgorod, 1896.** Los últimos tartarios construyen un pabellón de cobre a la vista de todos. Luego lo desmontan. Nadie sospecha.
 
 ### Parte V. El último canto (1896-1918)
 25. **El Transiberiano.** El ferrocarril cose el imperio y corta la red: cada vía es una línea de mapa. En una estación aparece un andén que no está en los planos. Vlad ve bajar de un tren a un hombre sin sombra de hilo, y en su mapa hay una vía nueva.
 26. **La última torre.** Queda una sola aguja viva, en la taiga del Podkámennaya Tunguska.
 27. **Tunguska, 30 de junio de 1908.** Los tartarios eligen destruirla ellos mismos antes que entregarla. Dos mil kilómetros cuadrados de bosque caídos.
-28. **Rasputin.** Un grigórievich (la casa de los videntes) en la corte. Vlad lo reconoce y duda.
+28. **Rasputin.** Como dice el primer libro, Rasputin no es upyr: es un hombre que cura "con las manos y con la voz". Vlad reconoce en él el hilo de Set a medio despertar, el de un campesino siberiano al que nadie le cantó entero, y duda si acercarse.
 29. **El hombre sin hilo.** Aparece en Petrogrado en 1917. Sabe qué es Vlad. Le dice que lleva casi dos siglos caminando por calles que dibuja "la mujer de la tinta". No dice si la ha visto, ni si está viva.
 30. **Ekaterimburgo, 1918.** La familia imperial muere y se apaga el aire de cobre. Vlad espera morir y no muere: el cobre ya está en su sangre. Es el último tartario de corazón, sin ciudad que proteger. Cierra sus memorias con dos promesas: seguir vivo hasta que despierte Caín y encontrar a Yesenia. En la última página, el mapa de Yesenia que guarda desde 1741 tiene un trazo nuevo que él no dibujó: una línea de puntos que sale de Rusia, cruza el océano y termina en una ciudad junto al mar del Caribe.
 
@@ -135,3 +139,28 @@ Con la voz del autor, separa lo real (los mapas, las fechas, Tunguska, las feria
 - **¿Dónde está Yesenia?** Nadie la ve. Solo aparecen sus trazos, con la tinta siempre fresca.
 - **¿Por qué lo hace?** Vlad cree que el hombre sin hilo es la última esperanza de los tartarios: la prueba de que un monstruo puede dejar de serlo. Para Vlad, esa pregunta es personal.
 - **¿Adónde lo lleva?** A Cartagena, donde la enfermera transcribe las memorias de Caín. Es el puente con la secuela: Vlad, el hombre sin hilo y Caín pueden coincidir en 2030.
+
+## Biblia de la novela
+
+### Nombres
+
+| Nombre | Quién es |
+|---|---|
+| **Grustina** | Capital tartaria, en la vertiente oriental de los Urales. El nombre aparece en mapas reales de Tartaria del siglo XVI (Ortelius, 1570) |
+| **Lukomoria** | Ciudad tartaria del norte cuyas cúpulas descansan en invierno. Herberstein (1549) cuenta que sus habitantes mueren cada 27 de noviembre y reviven el 24 de abril |
+| **Matvéi** | Afinador que recoge a Vlad en 1476 |
+| **Marfa** | Anciana que preside el consejo de las cúpulas |
+| **Kirill Ivánovich** | Upyr de la casa de Iván; consejero de zares con distintos apellidos |
+| **Sofía Nikoláievna** | Upyr de la casa de Nikolái; banquera |
+| **Vera Tatiánovna** | Upyr de la casa de Tatiana; aliada secreta |
+| **Fedka** | Tartario atado, robado en Kazán en 1552 |
+| **Dasha** | Niña tartaria rescatada por Vlad; vive bajo Ekaterimburgo hasta 1918 |
+
+### La ciudad bajo Ekaterimburgo
+
+Debajo de Ekaterimburgo, fundada en 1723 como fábrica de hierro, queda una ciudad tartaria enterrada cuya cúpula todavía zumba. Por eso Vlad vive allí desde el siglo XIX y por eso el aire de cobre dura hasta 1918, después de Tunguska.
+
+### Voz
+
+- La de `BIBLIA.md`: memorias, detalle histórico verificable, sin gore, poderes descritos y sin nombre, y "os" para hablar al lector, como Caín.
+- Vlad no se atribuye a sí mismo ni a los upyr lo que hicieron los hombres: la conquista de Kazán y de Siberia, las revueltas, el incendio de Moscú y los fusilamientos de 1918 son obra humana.
