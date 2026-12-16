@@ -1,6 +1,6 @@
 # Biblia de la versión propia
 
-Reglas fijas de *Yo, Caín* para la edición publicable en Amazon KDP. Todo capítulo nuevo se escribe siguiendo este archivo.
+Reglas fijas de *El primer hijo de la noche* para la edición publicable en Amazon KDP. Todo capítulo nuevo se escribe siguiendo este archivo.
 
 ## Por qué cambian los nombres
 

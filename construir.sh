@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # Une los capítulos, coloca las ilustraciones y genera:
-#   salida/Yo-Cain.docx  libro impreso para KDP (6 x 9 pulgadas)
-#   salida/Yo-Cain.pdf   el mismo libro en PDF (requiere LibreOffice y la fuente EB Garamond)
-#   salida/Yo-Cain.epub  libro electrónico para Kindle
+#   salida/El-primer-hijo-de-la-noche.docx  libro impreso para KDP (6 x 9 pulgadas)
+#   salida/El-primer-hijo-de-la-noche.pdf   el mismo libro en PDF (requiere LibreOffice y la fuente EB Garamond)
+#   salida/El-primer-hijo-de-la-noche.epub  libro electrónico para Kindle
 set -euo pipefail
 cd "$(dirname "$0")"
 mkdir -p salida
 SALTO=$'\n```{=openxml}\n<w:p><w:r><w:br w:type="page"/></w:r></w:p>\n```\n'
-libro=salida/Yo-Cain.md
+libro=salida/El-primer-hijo-de-la-noche.md
 : > "$libro"
 imagen() {  # imagen NN -> ruta de la ilustración, si existe
   for ext in jpg jpeg png; do [ -f "ilustraciones/$1.$ext" ] && { echo "ilustraciones/$1.$ext"; return; }; done
@@ -40,20 +40,20 @@ pandoc -o salida/.base.docx --print-default-data-file reference.docx
 python3 herramientas/referencia.py salida/.base.docx salida/.referencia.docx
 # Libro electrónico: sin el índice fijo; el lector de Kindle usa el suyo.
 grep -v '^<!--INDICE-->$' "$libro" > salida/.epub.md
-pandoc salida/.epub.md -o salida/Yo-Cain.epub --toc --toc-depth=2 --split-level=2 -M toc-title="Índice"
+pandoc salida/.epub.md -o salida/El-primer-hijo-de-la-noche.epub --toc --toc-depth=2 --split-level=2 -M toc-title="Índice"
 # Libro impreso: índice fijo con números de página, en dos pasadas.
 impreso() {  # impreso [pdf]: pone el índice en el manuscrito y genera el docx
   python3 herramientas/indice.py "$libro" salida/.indice.md "$@"
   python3 -c 'import sys; m=open(sys.argv[1]).read(); print(m.replace("<!--INDICE-->", open(sys.argv[2]).read()), end="")' "$libro" salida/.indice.md > salida/.impreso.md
-  pandoc salida/.impreso.md -o salida/Yo-Cain.docx --reference-doc=salida/.referencia.docx
+  pandoc salida/.impreso.md -o salida/El-primer-hijo-de-la-noche.docx --reference-doc=salida/.referencia.docx
 }
 impreso
 if command -v soffice >/dev/null; then
-  soffice --headless --convert-to pdf --outdir salida salida/Yo-Cain.docx >/dev/null 2>&1 || echo "Aviso: no se pudo crear el PDF."
-  impreso salida/Yo-Cain.pdf
-  soffice --headless --convert-to pdf --outdir salida salida/Yo-Cain.docx >/dev/null 2>&1 || echo "Aviso: no se pudo crear el PDF."
+  soffice --headless --convert-to pdf --outdir salida salida/El-primer-hijo-de-la-noche.docx >/dev/null 2>&1 || echo "Aviso: no se pudo crear el PDF."
+  impreso salida/El-primer-hijo-de-la-noche.pdf
+  soffice --headless --convert-to pdf --outdir salida salida/El-primer-hijo-de-la-noche.docx >/dev/null 2>&1 || echo "Aviso: no se pudo crear el PDF."
 else
   echo "Aviso: sin LibreOffice, el índice del libro impreso queda sin números de página."
 fi
 palabras=$(cat capitulos/*.md | wc -w)
-echo "Listo: salida/Yo-Cain.docx, salida/Yo-Cain.epub y salida/Yo-Cain.pdf ($palabras palabras)."
+echo "Listo: salida/El-primer-hijo-de-la-noche.docx, salida/El-primer-hijo-de-la-noche.epub y salida/El-primer-hijo-de-la-noche.pdf ($palabras palabras)."

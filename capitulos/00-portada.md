@@ -1,5 +1,5 @@
 ---
-title: "Yo, Caín"
+title: "El primer hijo de la noche"
 subtitle: "Memorias del primer padre"
 lang: es-ES
 ---

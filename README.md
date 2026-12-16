@@ -1,4 +1,4 @@
-# Yo, Caín. Memorias del primer padre
+# El primer hijo de la noche. Memorias del primer padre
 
 Novela en primera persona, al estilo de unas memorias históricas, narrada por Caín desde su sueño bajo la tierra, poco antes de despertar en 2030. Edición propia pensada para publicar en Amazon KDP: unas 350 páginas en formato 6 × 9 pulgadas, con 37 ilustraciones a página completa.
 
@@ -31,8 +31,8 @@ Requiere [pandoc](https://pandoc.org), Python con `python-docx`, LibreOffice y l
 
 Crea en `salida/` (esa carpeta no se guarda en el repositorio):
 
-- `Yo-Cain.docx` y `Yo-Cain.pdf`: libro impreso para KDP, con las ilustraciones que haya en `ilustraciones/`.
-- `Yo-Cain.epub`: libro electrónico para Kindle.
+- `El-primer-hijo-de-la-noche.docx` y `El-primer-hijo-de-la-noche.pdf`: libro impreso para KDP, con las ilustraciones que haya en `ilustraciones/`.
+- `El-primer-hijo-de-la-noche.epub`: libro electrónico para Kindle.
 
 ## Derechos
 
