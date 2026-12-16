@@ -50,11 +50,16 @@ def arte(r):
     return b
 
 
-def html():
+def svg_arte(extra=""):
+    """El dibujo de la portada, sin textos, como SVG de 1600 x 2560."""
     r = random.Random(2030)
     random.seed(2030)
-    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">'
-           + il.defs() + f'<g filter="url(#rough)">{arte(r)}</g></svg>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" {extra}>'
+            + il.defs() + f'<g filter="url(#rough)">{arte(r)}</g></svg>')
+
+
+def html():
+    svg = svg_arte(f'width="{W}" height="{H}"')
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 @font-face {{ font-family: Cinzel; font-weight: 400; src: url({FUENTES}/Cinzel-normal-400.ttf); }}
 @font-face {{ font-family: Cinzel; font-weight: 600; src: url({FUENTES}/Cinzel-normal-600.ttf); }}
