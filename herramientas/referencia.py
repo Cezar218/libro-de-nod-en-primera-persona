@@ -11,8 +11,10 @@ doc = Document(base)
 
 for s in doc.sections:
     s.page_width, s.page_height = Inches(6), Inches(9)
-    # KDP, 301 a 500 páginas: margen interior mínimo 0,75"; exterior 0,5".
-    s.left_margin, s.right_margin = Inches(0.875), Inches(0.6)
+    # KDP, 151 a 300 páginas pide 0,5" de medianil; 301 a 500, 0,625". LibreOffice no
+    # respeta los márgenes en espejo al exportar a PDF, así que se usan márgenes iguales
+    # de 0,75" a cada lado: cumplen como medianil en páginas pares e impares.
+    s.left_margin, s.right_margin = Inches(0.75), Inches(0.75)
     s.top_margin, s.bottom_margin = Inches(0.75), Inches(0.75)
     s.header_distance = s.footer_distance = Inches(0.4)
 
