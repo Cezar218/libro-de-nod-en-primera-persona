@@ -20,6 +20,8 @@ Autor: Cesar Velandia. Las 37 láminas están hechas como grabados vectoriales p
 | `construir.sh` | Genera el libro. El índice impreso se calcula en dos pasadas: la primera mide en qué página cae cada título y la segunda pone los números |
 | `herramientas/indice.py` | Escribe el índice impreso con puntos guía y números de página |
 | `herramientas/laminas.sh` | Dibuja las 37 láminas vectoriales (`ilustrar.py`) y las guarda como JPG de 1800 × 2700 en `ilustraciones/` |
+| `herramientas/portada.sh` | Genera `portada/portada-kindle.jpg` (1600 × 2560) para el libro electrónico en KDP |
+| `herramientas/fuentes/` | EB Garamond y Cinzel (licencia SIL OFL), usadas en la portada |
 | `herramientas/referencia.py` | Plantilla de Word para KDP (6 × 9, márgenes en espejo, EB Garamond) |
 
 ## Generar el libro
