@@ -50,7 +50,7 @@ Hablaba un ruso muy antiguo, de antes de Iván el Terrible, con un acento que no
 
 \*
 
-—Me llamo Teodoro —dijo—. O me llamaba. Era médico en Constantinopla, en el hospital del Pantocrátor, cuando todavía había emperadores de Roma en Constantinopla. Me lo hicieron allí, lo que soy. La casa de Tatiana. No te voy a contar cómo; es lo de siempre. Luego vine al norte con los mercaderes. Luego llegué a Kítezh. Luego anduve. —Se encogió de hombros—. Eso es todo.
+—Me llamo Teodoro —dijo—. O me llamaba. Era médico en Constantinopla, en el hospital de un monasterio, en tiempos de una de las grandes pestes, hace mil trescientos años. Me lo hizo allí, lo que soy, la misma Tatiana; me encontró muriéndome entre los apestados y no quiso dejarme morir. Luego vine al norte con ella y con los suyos. Luego llegué a Kítezh. Luego anduve. —Se encogió de hombros—. Eso es todo.
 
 —Anduviste la senda —dije.
 
