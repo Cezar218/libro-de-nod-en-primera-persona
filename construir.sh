@@ -12,14 +12,14 @@ libro=salida/El-primer-hijo-de-la-noche.md
 imagen() {  # imagen NN -> ruta de la ilustración, si existe
   for ext in jpg jpeg png; do [ -f "ilustraciones/$1.$ext" ] && { echo "ilustraciones/$1.$ext"; return; }; done
 }
-lamina() {  # ilustración a página completa, sola en su página
+lamina() {  # lamina NN [antes]: ilustración a página completa; "antes" añade el salto previo
   local img; img=$(imagen "$1") || true
-  [ -n "${img:-}" ] && printf '%s![](%s){width=4.5in}\n%s' "$SALTO" "$img" "$SALTO" >> "$libro"
+  [ -n "${img:-}" ] && printf '%s![](%s){width=4.5in}\n%s' "${2:+$SALTO}" "$img" "$SALTO" >> "$libro"
   return 0
 }
 cat capitulos/00-portada.md >> "$libro"
 printf '\n<!--INDICE-->\n' >> "$libro"
-lamina 00
+lamina 00 antes
 for f in capitulos/*.md; do
   base=$(basename "$f" .md)
   [ "$base" = "00-portada" ] && continue

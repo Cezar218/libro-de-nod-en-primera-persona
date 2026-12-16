@@ -6,7 +6,7 @@ Novela en primera persona, al estilo de unas memorias históricas, narrada por C
 
 Primer borrador completo: prólogo, 36 capítulos y epílogo, unas 83.000 palabras. Sin ilustraciones, el PDF de 6 × 9 tiene 318 páginas, con índice y números de página; con las 37 láminas llega a unas 355.
 
-Autor: Cesar Velandia. Falta: generar las ilustraciones. Ya se hizo una primera revisión de coherencia (nombres, fechas, edades). La estructura completa, los nombres y las reglas de estilo están en [`BIBLIA.md`](BIBLIA.md); lo que queda para la segunda parte, en [`SECUELA.md`](SECUELA.md).
+Autor: Cesar Velandia. Las 37 láminas están hechas como grabados vectoriales provisionales (`herramientas/laminas.sh`); con ellas el PDF tiene 395 páginas. Se pueden sustituir una a una por imágenes de Firefly o Gemini. Ya se hizo una primera revisión de coherencia (nombres, fechas, edades). La estructura completa, los nombres y las reglas de estilo están en [`BIBLIA.md`](BIBLIA.md); lo que queda para la segunda parte, en [`SECUELA.md`](SECUELA.md).
 
 ## Archivos
 
@@ -19,6 +19,7 @@ Autor: Cesar Velandia. Falta: generar las ilustraciones. Ya se hizo una primera 
 | `borrador-v1/` | Primera versión, de aficionado, con los nombres originales del Libro de Nod; solo de referencia, no se publica |
 | `construir.sh` | Genera el libro. El índice impreso se calcula en dos pasadas: la primera mide en qué página cae cada título y la segunda pone los números |
 | `herramientas/indice.py` | Escribe el índice impreso con puntos guía y números de página |
+| `herramientas/laminas.sh` | Dibuja las 37 láminas vectoriales (`ilustrar.py`) y las guarda como JPG de 1800 × 2700 en `ilustraciones/` |
 | `herramientas/referencia.py` | Plantilla de Word para KDP (6 × 9, márgenes en espejo, EB Garamond) |
 
 ## Generar el libro
