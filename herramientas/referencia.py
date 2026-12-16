@@ -37,6 +37,14 @@ def fuente(estilo, tam, negrita=None, cursiva=None):
     if cursiva is not None: f.italic = cursiva
     f.color.rgb = None
 
+# Fuente por defecto del documento (la usan saltos de página y textos sin estilo):
+# sin esto queda la del tema, Cambria, que LibreOffice cambia por Caladea.
+rf_def = doc.styles.element.find(qn("w:docDefaults")).find(qn("w:rPrDefault")).find(qn("w:rPr")).find(qn("w:rFonts"))
+for a in ("w:asciiTheme", "w:hAnsiTheme", "w:cstheme", "w:eastAsiaTheme"):
+    rf_def.attrib.pop(qn(a), None)
+for a in ("w:ascii", "w:hAnsi", "w:cs", "w:eastAsia"):
+    rf_def.set(qn(a), FUENTE)
+
 est = {e.name: e for e in doc.styles}
 for nombre in ("Normal", "Body Text", "First Paragraph", "Compact"):
     if nombre in est:

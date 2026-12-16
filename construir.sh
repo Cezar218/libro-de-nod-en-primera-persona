@@ -66,6 +66,19 @@ if command -v soffice >/dev/null; then
   soffice --headless --convert-to pdf --outdir salida salida/El-primer-hijo-de-la-noche.docx >/dev/null 2>&1 || echo "Aviso: no se pudo crear el PDF."
   impreso salida/El-primer-hijo-de-la-noche.pdf
   soffice --headless --convert-to pdf --outdir salida salida/El-primer-hijo-de-la-noche.docx >/dev/null 2>&1 || echo "Aviso: no se pudo crear el PDF."
+  # LibreOffice redondea el alto a 649,16 pt; KDP exige 6 x 9 pulgadas exactas (432 x 648 pt).
+  # Se recorta 1,16 pt del margen inferior, que está en blanco.
+  python3 - <<'EOF' || echo "Aviso: no se pudo ajustar el tamaño de página (falta pypdf)."
+from pypdf import PdfReader, PdfWriter
+ruta = "salida/El-primer-hijo-de-la-noche.pdf"
+w = PdfWriter(clone_from=PdfReader(ruta))
+for pag in w.pages:
+    alto = float(pag.mediabox.top)
+    for caja in (pag.mediabox, pag.cropbox, pag.trimbox, pag.bleedbox, pag.artbox):
+        caja.lower_left = (0, alto - 648)
+        caja.upper_right = (432, alto)
+w.write(ruta)
+EOF
 else
   echo "Aviso: sin LibreOffice, el índice del libro impreso queda sin números de página."
 fi
