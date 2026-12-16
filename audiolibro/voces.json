@@ -1,7 +1,7 @@
 {
   "_explicacion": "Quién dice cada línea de diálogo. Clave: número de pista (dos cifras); dentro, número de línea del .txt de audiolibro/texto (empezando en 0) y voz. N = narrador (Caín y todos los hombres), M = mujer (Lilith, Eva, Zillah, Tatiana...), B = Baba Yagá. Una pista con valor \"M\" entero se narra toda con voz de mujer.",
-  "voces": {"N": "aYGtzYH5cHWumdJ1TGA1", "M": "pCdiKCPzHh3zlGie8hO4", "B": "pCdiKCPzHh3zlGie8hO4"},
-  "nombres": {"N": "Charly", "M": "Yolima", "B": "Yolima (o una voz de anciana)"},
+  "voces": {"N": "nc2rxj6fB8Lvkc8KCc7c", "M": "VpCRcc6B6BVqVzIGsnol", "B": "VpCRcc6B6BVqVzIGsnol"},
+  "nombres": {"N": "Caín (voz diseñada: anciano grave)", "M": "Lilith (voz diseñada: etérea y serena)", "B": "Lilith (o una voz de anciana)"},
   "02": {"30": "M"},
   "03": {"26": "M"},
   "07": {"10": "M", "16": "M", "20": "M", "24": "M", "36": "M", "46": "M", "50": "M", "54": "M", "62": "M", "74": "M", "84": "M", "88": "M"},
