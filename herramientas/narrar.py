@@ -119,7 +119,7 @@ def pedir(voz, texto, destino):
                 time.sleep(15 * (intento + 1))
                 continue
             raise RuntimeError(f"{destino}: HTTP {e.code} {cuerpo!r}")
-        except (urllib.error.URLError, TimeoutError) as e:
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
             if intento < 5:
                 time.sleep(15 * (intento + 1))
                 continue
