@@ -6,7 +6,7 @@ Novela en primera persona, al estilo de unas memorias históricas, narrada por C
 
 Primer borrador completo: prólogo, 36 capítulos y epílogo, unas 83.000 palabras. Sin ilustraciones, el PDF de 6 × 9 tiene 318 páginas, con índice y números de página; con las 37 láminas llega a unas 355.
 
-Autor: Cesar Velandia. Falta: generar las ilustraciones. Ya se hizo una primera revisión de coherencia (nombres, fechas, edades). La estructura completa, los nombres y las reglas de estilo están en [`BIBLIA.md`](BIBLIA.md); lo que queda para la segunda parte, en [`SECUELA.md`](SECUELA.md).
+Autor: Cesar Velandia. Las 37 láminas están hechas como grabados vectoriales provisionales (`herramientas/laminas.sh`); con ellas el PDF tiene 356 páginas en EB Garamond. Se pueden sustituir una a una por imágenes de Firefly o Gemini. Ya se hizo una primera revisión de coherencia (nombres, fechas, edades). La estructura completa, los nombres y las reglas de estilo están en [`BIBLIA.md`](BIBLIA.md); lo que queda para la segunda parte, en [`SECUELA.md`](SECUELA.md).
 
 ## Los otros dos libros del mismo mundo
 
@@ -36,13 +36,18 @@ Cada carpeta tiene su propio `construir.sh`, que usa las mismas herramientas de 
 | `capitulos/` | El texto del libro, un archivo por capítulo |
 | `ilustraciones/` | Las imágenes generadas (`00.jpg` a `36.jpg`) |
 | `borrador-v1/` | Primera versión, de aficionado, con los nombres originales del Libro de Nod; solo de referencia, no se publica |
+| `herramientas/epub.css` | Estilo del libro electrónico |
 | `construir.sh` | Genera el libro. El índice impreso se calcula en dos pasadas: la primera mide en qué página cae cada título y la segunda pone los números |
 | `herramientas/indice.py` | Escribe el índice impreso con puntos guía y números de página |
+| `herramientas/laminas.sh` | Dibuja las 37 láminas vectoriales (`ilustrar.py`) y las guarda como JPG de 1800 × 2700 en `ilustraciones/` |
+| `herramientas/portada.sh` | Genera `portada/portada-kindle.jpg` (1600 × 2560) para el libro electrónico en KDP |
+| `herramientas/tapa.sh` | Genera la tapa del libro impreso (contraportada, lomo y portada) en `portada/tapa-blanda.pdf`. Uso: `herramientas/tapa.sh crema` o `blanco`, después de `./construir.sh` |
+| `herramientas/fuentes/` | EB Garamond y Cinzel (licencia SIL OFL), usadas en la portada |
 | `herramientas/referencia.py` | Plantilla de Word para KDP (6 × 9, márgenes en espejo, EB Garamond) |
 
 ## Generar el libro
 
-Requiere [pandoc](https://pandoc.org), Python con `python-docx`, LibreOffice y la fuente EB Garamond instalada.
+Requiere [pandoc](https://pandoc.org), Python con `python-docx` y `pypdf`, LibreOffice y la fuente EB Garamond instalada (está en `herramientas/fuentes/`).
 
 ```bash
 ./construir.sh
@@ -51,7 +56,7 @@ Requiere [pandoc](https://pandoc.org), Python con `python-docx`, LibreOffice y l
 Crea en `salida/` (esa carpeta no se guarda en el repositorio):
 
 - `El-primer-hijo-de-la-noche.docx` y `El-primer-hijo-de-la-noche.pdf`: libro impreso para KDP, con las ilustraciones que haya en `ilustraciones/`.
-- `El-primer-hijo-de-la-noche.epub`: libro electrónico para Kindle.
+- `El-primer-hijo-de-la-noche.epub`: libro electrónico para Kindle, con la portada incluida y las láminas reducidas (unos 4,7 MB). Pasa EPUBCheck sin errores.
 
 ## Derechos
 
