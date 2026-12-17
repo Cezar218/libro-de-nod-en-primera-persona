@@ -10,7 +10,7 @@ seguidas de la misma voz se juntan, hasta unos 4.000 caracteres por pieza.
 import glob, json, os, re
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MAX = 4000
+MAX = 2500  # piezas más cortas: la voz se mantiene más estable
 
 
 def trozos_dialogo(linea, voz):
