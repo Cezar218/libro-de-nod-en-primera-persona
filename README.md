@@ -17,6 +17,8 @@ Autor: Cesar Velandia. Falta: generar las ilustraciones. Ya se hizo una primera 
 
 Las indicaciones para las 31 ilustraciones de *La sangre de Set* están en [`la-sangre-de-set/ILUSTRACIONES.md`](la-sangre-de-set/ILUSTRACIONES.md); las imágenes van en `la-sangre-de-set/ilustraciones/`.
 
+Las portadas de *La sangre de Set* (Kindle y tapa blanda) se generan con `herramientas/portada_sangre.sh` y quedan en `la-sangre-de-set/portada/`.
+
 Cada carpeta tiene su propio `construir.sh`, que usa las mismas herramientas de `herramientas/`. *El tercer hijo* termina exactamente donde empieza *La sangre de Set*.
 
 ## Archivos
