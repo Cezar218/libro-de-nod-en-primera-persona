@@ -21,6 +21,8 @@ Las 31 láminas de *El tercer hijo* son grabados vectoriales en el mismo estilo 
 
 Las portadas de *La sangre de Set* (Kindle y tapa blanda) se generan con `herramientas/portada_sangre.sh` y quedan en `la-sangre-de-set/portada/`.
 
+Las de *El tercer hijo*, con `herramientas/portada_tercer.sh [crema|blanco] [PAGINAS]`; quedan en `el-tercer-hijo/portada/`.
+
 Cada carpeta tiene su propio `construir.sh`, que usa las mismas herramientas de `herramientas/`. *El tercer hijo* termina exactamente donde empieza *La sangre de Set*.
 
 ## Archivos
