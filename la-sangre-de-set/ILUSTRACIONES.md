@@ -13,6 +13,21 @@
 
 **Regla del libro:** nada de sangre explícita ni de víctimas a la vista. La violencia se sugiere con siluetas, distancia y sombras, igual que en el texto.
 
+## Generarlas todas de una vez
+
+El script `herramientas/generar_ilustraciones.py` lee esta tabla, monta cada indicación completa (escena, personajes que salen y estilo común) y las genera y descarga en `ilustraciones/` sin pasar por la web:
+
+```bash
+cd la-sangre-de-set
+python3 ../herramientas/generar_ilustraciones.py --ver                    # ver las 31 indicaciones completas
+export GEMINI_API_KEY=...                                                  # o las dos claves de Firefly
+python3 ../herramientas/generar_ilustraciones.py --motor google           # todas las que falten
+python3 ../herramientas/generar_ilustraciones.py --motor google --solo 03 --variantes 4
+./construir.sh
+```
+
+Si prefieres copiarlas y pegarlas en la web de Firefly, las 31 indicaciones ya montadas están en [`indicaciones-completas.txt`](indicaciones-completas.txt).
+
 ## Estilo común
 
 > dark literary book illustration, ink and charcoal engraving style, black and bone palette with burnished copper and verdigris green accents, faint glow of copper light, dramatic chiaroscuro, grain texture, no text, no letters
