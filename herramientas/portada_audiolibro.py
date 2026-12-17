@@ -54,7 +54,7 @@ def main():
     # Hilos rojos que bajan desde arriba hacia la marca
     hilos = Image.new("RGBA", (L, L), (0, 0, 0, 0))
     dh = ImageDraw.Draw(hilos)
-    cx, cy = L / 2, 1330
+    cx, cy = L / 2, 1180
     for i in range(23):
         x0 = 150 + i * (L - 300) / 22 + random.uniform(-40, 40)
         pts = []
@@ -68,13 +68,13 @@ def main():
     # La marca: un trazo rojo vertical con un resplandor
     glow = Image.new("RGBA", (L, L), (0, 0, 0, 0))
     dg = ImageDraw.Draw(glow)
-    dg.ellipse((cx - 260, cy - 300, cx + 260, cy + 300), fill=(200, 20, 30, 150))
+    dg.ellipse((cx - 240, cy - 260, cx + 240, cy + 260), fill=(200, 20, 30, 150))
     glow = glow.filter(ImageFilter.GaussianBlur(120))
     fondo.paste(glow, (0, 0), glow)
     # La marca: un ojo rojo, almendrado, con pupila vertical
     marca = Image.new("RGBA", (L, L), (0, 0, 0, 0))
     dm = ImageDraw.Draw(marca)
-    an, al = 330, 150
+    an, al = 290, 132
     arriba = [(cx + an * math.cos(t), cy - al * math.sin(t)) for t in [math.pi * k / 80 for k in range(81)]]
     abajo = [(cx - an * math.cos(t), cy + al * math.sin(t)) for t in [math.pi * k / 80 for k in range(81)]]
     contorno = [(x, y + (-1 if y < cy else 1) * 0) for x, y in arriba + abajo]
@@ -82,9 +82,9 @@ def main():
     contorno = [(x, cy + (y - cy) * (1 - (abs(x - cx) / an) ** 6)) for x, y in contorno]
     dm.polygon(contorno, fill=(30, 4, 6, 255))
     dm.line(contorno + [contorno[0]], fill=(214, 28, 36, 255), width=16, joint="curve")
-    dm.ellipse((cx - 118, cy - 118, cx + 118, cy + 118), fill=(196, 22, 30, 255))
-    dm.ellipse((cx - 70, cy - 70, cx + 70, cy + 70), fill=(236, 48, 44, 255))
-    dm.ellipse((cx - 22, cy - 98, cx + 22, cy + 98), fill=(6, 2, 3, 255))
+    dm.ellipse((cx - 104, cy - 104, cx + 104, cy + 104), fill=(196, 22, 30, 255))
+    dm.ellipse((cx - 62, cy - 62, cx + 62, cy + 62), fill=(236, 48, 44, 255))
+    dm.ellipse((cx - 20, cy - 86, cx + 20, cy + 86), fill=(6, 2, 3, 255))
     # recortar el iris al contorno del ojo
     mascara = Image.new("L", (L, L), 0)
     ImageDraw.Draw(mascara).polygon(contorno, fill=255)
@@ -95,13 +95,13 @@ def main():
 
     d = ImageDraw.Draw(fondo)
     # Texto
-    f_tit = fuente(FUENTE, 250, 500)
-    centrado(d, 1780, "EL PRIMER HIJO", f_tit, HUESO, espaciado=18)
-    centrado(d, 2060, "DE LA NOCHE", f_tit, HUESO, espaciado=18)
-    centrado(d, 2400, "Memorias del primer padre", fuente(CURSIVA, 120, 400), (200, 186, 160))
-    d.line([(L / 2 - 260, 2610), (L / 2 + 260, 2610)], fill=ROJO, width=6)
-    centrado(d, 2680, "CESAR VELANDIA", fuente(FUENTE, 130, 600), HUESO, espaciado=22)
-    centrado(d, 150, "AUDIOLIBRO", fuente(FUENTE, 80, 500), (190, 175, 150), espaciado=30)
+    f_tit = fuente(FUENTE, 205, 500)
+    centrado(d, 1640, "EL PRIMER HIJO", f_tit, HUESO, espaciado=14)
+    centrado(d, 1880, "DE LA NOCHE", f_tit, HUESO, espaciado=14)
+    centrado(d, 2170, "Memorias del primer padre", fuente(CURSIVA, 100, 400), (200, 186, 160))
+    d.line([(L / 2 - 220, 2360), (L / 2 + 220, 2360)], fill=ROJO, width=6)
+    centrado(d, 2420, "CESAR VELANDIA", fuente(FUENTE, 110, 600), HUESO, espaciado=18)
+    centrado(d, 420, "AUDIOLIBRO", fuente(FUENTE, 72, 500), (190, 175, 150), espaciado=26)
 
     salida = os.path.join(RAIZ, "audiolibro", "portada", "portada-audiolibro-3000.png")
     fondo.save(salida, optimize=True)
