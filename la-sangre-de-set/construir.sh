@@ -12,14 +12,14 @@ libro=salida/La-sangre-de-Set.md
 imagen() {  # imagen NN -> ruta de la ilustración, si existe
   for ext in jpg jpeg png; do [ -f "ilustraciones/$1.$ext" ] && { echo "ilustraciones/$1.$ext"; return; }; done
 }
-lamina() {  # ilustración a página completa, sola en su página
+lamina() {  # lamina NN [antes]: ilustración a página completa; "antes" añade el salto previo
   local img; img=$(imagen "$1") || true
-  [ -n "${img:-}" ] && printf '%s![](%s){width=4.5in}\n%s' "$SALTO" "$img" "$SALTO" >> "$libro"
+  [ -n "${img:-}" ] && printf '%s![](%s){width=4.5in}\n%s' "${2:+$SALTO}" "$img" "$SALTO" >> "$libro"
   return 0
 }
 cat capitulos/00-portada.md >> "$libro"
 printf '\n<!--INDICE-->\n' >> "$libro"
-lamina 00
+lamina 00 antes
 for f in capitulos/*.md; do
   base=$(basename "$f" .md)
   [ "$base" = "00-portada" ] && continue
@@ -39,8 +39,22 @@ rm -f salida/.cap
 pandoc -o salida/.base.docx --print-default-data-file reference.docx
 python3 ../herramientas/referencia.py salida/.base.docx salida/.referencia.docx
 # Libro electrónico: sin el índice fijo; el lector de Kindle usa el suyo.
-grep -v '^<!--INDICE-->$' "$libro" > salida/.epub.md
-pandoc salida/.epub.md -o salida/La-sangre-de-Set.epub --toc --toc-depth=2 --split-level=2 -M toc-title="Índice"
+# Las láminas van reducidas (1000 x 1500) para que el archivo pese poco: Amazon cobra la entrega por MB.
+rm -rf salida/.epub-img && mkdir -p salida/.epub-img
+python3 - <<'EOF'
+from pathlib import Path
+from PIL import Image
+for p in sorted(Path("ilustraciones").glob("*.*")):
+    if p.suffix.lower() in (".jpg", ".jpeg", ".png"):
+        im = Image.open(p).convert("RGB")
+        im.thumbnail((1000, 1500))
+        im.save(f"salida/.epub-img/{p.stem}.jpg", quality=78, optimize=True, progressive=True)
+EOF
+grep -v '^<!--INDICE-->$' "$libro" | sed -E 's#!\[\]\(ilustraciones/([0-9]+)\.[a-z]+\)\{width=4.5in\}#![](salida/.epub-img/\1.jpg){width=100%}#' > salida/.epub.md
+portada=()
+[ -f portada/portada-kindle.jpg ] && portada=(--epub-cover-image=portada/portada-kindle.jpg)
+pandoc salida/.epub.md -o salida/La-sangre-de-Set.epub --toc --toc-depth=2 --split-level=2 \
+  -M toc-title="Índice" --css=../herramientas/epub.css "${portada[@]}"
 # Libro impreso: índice fijo con números de página, en dos pasadas.
 impreso() {  # impreso [pdf]: pone el índice en el manuscrito y genera el docx
   python3 ../herramientas/indice.py "$libro" salida/.indice.md "$@"
@@ -52,6 +66,19 @@ if command -v soffice >/dev/null; then
   soffice --headless --convert-to pdf --outdir salida salida/La-sangre-de-Set.docx >/dev/null 2>&1 || echo "Aviso: no se pudo crear el PDF."
   impreso salida/La-sangre-de-Set.pdf
   soffice --headless --convert-to pdf --outdir salida salida/La-sangre-de-Set.docx >/dev/null 2>&1 || echo "Aviso: no se pudo crear el PDF."
+  # LibreOffice redondea el alto a 649,16 pt; KDP exige 6 x 9 pulgadas exactas (432 x 648 pt).
+  # Se recorta 1,16 pt del margen inferior, que está en blanco.
+  python3 - <<'EOF' || echo "Aviso: no se pudo ajustar el tamaño de página (falta pypdf)."
+from pypdf import PdfReader, PdfWriter
+ruta = "salida/La-sangre-de-Set.pdf"
+w = PdfWriter(clone_from=PdfReader(ruta))
+for pag in w.pages:
+    alto = float(pag.mediabox.top)
+    for caja in (pag.mediabox, pag.cropbox, pag.trimbox, pag.bleedbox, pag.artbox):
+        caja.lower_left = (0, alto - 648)
+        caja.upper_right = (432, alto)
+w.write(ruta)
+EOF
 else
   echo "Aviso: sin LibreOffice, el índice del libro impreso queda sin números de página."
 fi

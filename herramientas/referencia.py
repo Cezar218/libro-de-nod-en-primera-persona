@@ -65,6 +65,14 @@ for nombre, tam in (("Title", 26), ("Subtitle", 14), ("Heading 1", 20), ("Headin
     p.space_after = Pt(36)
     p.first_line_indent = Inches(0)
 
+# Subtítulos dentro de las notas finales (###): EB Garamond en cursiva, no la fuente del tema.
+if "Heading 3" in est:
+    e = est["Heading 3"]; fuente(e, 13, negrita=False, cursiva=True)
+    p = e.paragraph_format
+    p.alignment = WD_ALIGN_PARAGRAPH.LEFT
+    p.space_before, p.space_after = Pt(18), Pt(8)
+    p.first_line_indent = Inches(0)
+
 # Número de página centrado al pie, en todas las páginas.
 for s in doc.sections:
     pie = s.footer
