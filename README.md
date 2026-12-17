@@ -13,7 +13,7 @@ Autor: Cesar Velandia. Las 37 láminas están hechas como grabados vectoriales p
 | Carpeta | Libro | Estado |
 |---|---|---|
 | `la-sangre-de-set/` | *La sangre de Set*: memorias de Vlad, de 1476 a 1918 (Tartaria y la Rusia imperial) | Completo: prólogo, 30 capítulos y nota histórica, unas 67.900 palabras, 307 páginas en 6 × 9 |
-| `el-tercer-hijo/` | *El tercer hijo. Memorias de Set*: precuela, de la tarde roja a 1476 | Completo: prólogo, 30 capítulos y nota histórica, unas 46.000 palabras, 280 páginas en 6 × 9 con 31 láminas |
+| `el-tercer-hijo/` | *El tercer hijo. Memorias de Set*: precuela, de la tarde roja a 1476 | Completo: prólogo, 30 capítulos y nota histórica, unas 46.000 palabras, 225 páginas en 6 × 9 con 31 láminas |
 
 Las indicaciones para las 31 ilustraciones de *La sangre de Set* están en [`la-sangre-de-set/ILUSTRACIONES.md`](la-sangre-de-set/ILUSTRACIONES.md); las imágenes van en `la-sangre-de-set/ilustraciones/`.
 
@@ -61,3 +61,9 @@ Crea en `salida/` (esa carpeta no se guarda en el repositorio):
 ## Derechos
 
 Esta versión solo usa material de dominio público (el Génesis, las leyendas de Lilith, los arcángeles, el folclore eslavo) y nombres y linajes propios. No usa nombres ni términos de *El Libro de Nod* ni de *Vampire: The Masquerade*, que pertenecen a Paradox Interactive. La carpeta `borrador-v1/` sí los usa y no debe publicarse.
+
+## Audiolibros (Spotify)
+
+- `python3 herramientas/audiolibro.py` prepara en `entrega/Audiolibros/<libro>/` el guion para narrar: un `.txt` por pista y un `Guion-para-ElevenLabs.epub`, con números, siglos y citas escritos para leerse en voz alta.
+- `bash herramientas/portada_audio.sh` crea la portada cuadrada de 3000 × 3000 de cada libro.
+- Flujo: ElevenLabs Studio (importar el EPUB, elegir la voz, generar) → Export → Publish → Spotify → Spotify for Authors.
