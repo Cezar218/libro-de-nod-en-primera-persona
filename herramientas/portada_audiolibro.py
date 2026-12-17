@@ -60,7 +60,7 @@ def main():
         pts = []
         for t in [k / 60 for k in range(61)]:
             x = x0 + (cx - x0) * t ** 1.4 + math.sin(t * 9 + i) * 18 * (1 - t)
-            y = -20 + (cy - 120 + 20) * t
+            y = -20 + (cy - 150 + 20) * t
             pts.append((x, y))
         dh.line(pts, fill=ROJO + (int(60 + 70 * random.random()),), width=3)
     fondo.paste(hilos, (0, 0), hilos)
@@ -71,12 +71,27 @@ def main():
     dg.ellipse((cx - 260, cy - 300, cx + 260, cy + 300), fill=(200, 20, 30, 150))
     glow = glow.filter(ImageFilter.GaussianBlur(120))
     fondo.paste(glow, (0, 0), glow)
+    # La marca: un ojo rojo, almendrado, con pupila vertical
     marca = Image.new("RGBA", (L, L), (0, 0, 0, 0))
     dm = ImageDraw.Draw(marca)
-    dm.polygon([(cx, cy - 230), (cx + 34, cy - 40), (cx + 16, cy + 230), (cx, cy + 260),
-                (cx - 16, cy + 230), (cx - 34, cy - 40)], fill=(214, 28, 36, 255))
-    dm.line([(cx - 120, cy - 20), (cx + 120, cy - 20)], fill=(214, 28, 36, 255), width=22)
-    fondo.paste(marca.filter(ImageFilter.GaussianBlur(2)), (0, 0), marca.filter(ImageFilter.GaussianBlur(2)))
+    an, al = 330, 150
+    arriba = [(cx + an * math.cos(t), cy - al * math.sin(t)) for t in [math.pi * k / 80 for k in range(81)]]
+    abajo = [(cx - an * math.cos(t), cy + al * math.sin(t)) for t in [math.pi * k / 80 for k in range(81)]]
+    contorno = [(x, y + (-1 if y < cy else 1) * 0) for x, y in arriba + abajo]
+    # puntas afiladas: estrechar los extremos
+    contorno = [(x, cy + (y - cy) * (1 - (abs(x - cx) / an) ** 6)) for x, y in contorno]
+    dm.polygon(contorno, fill=(30, 4, 6, 255))
+    dm.line(contorno + [contorno[0]], fill=(214, 28, 36, 255), width=16, joint="curve")
+    dm.ellipse((cx - 118, cy - 118, cx + 118, cy + 118), fill=(196, 22, 30, 255))
+    dm.ellipse((cx - 70, cy - 70, cx + 70, cy + 70), fill=(236, 48, 44, 255))
+    dm.ellipse((cx - 22, cy - 98, cx + 22, cy + 98), fill=(6, 2, 3, 255))
+    # recortar el iris al contorno del ojo
+    mascara = Image.new("L", (L, L), 0)
+    ImageDraw.Draw(mascara).polygon(contorno, fill=255)
+    mascara = mascara.filter(ImageFilter.MaxFilter(17))
+    marca.putalpha(Image.composite(marca.getchannel("A"), Image.new("L", (L, L), 0), mascara))
+    suave = marca.filter(ImageFilter.GaussianBlur(1.5))
+    fondo.paste(suave, (0, 0), suave)
 
     d = ImageDraw.Draw(fondo)
     # Texto
