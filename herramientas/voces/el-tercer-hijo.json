@@ -1,0 +1,13 @@
+{
+  "_explicacion": "Quién dice cada línea de diálogo de entrega/Audiolibros/El tercer hijo/texto. Clave: número de pista; dentro, número de línea del .txt (desde 0) y voz. N = narrador (Set y los hombres), M = mujer.",
+  "libro": "El tercer hijo",
+  "album": "El tercer hijo. Memorias de Set",
+  "voces": {"N": "nc2rxj6fB8Lvkc8KCc7c", "M": "VpCRcc6B6BVqVzIGsnol"},
+  "nombres": {"N": "Caín (voz diseñada: anciano grave)", "M": "Lilith (voz diseñada: etérea y serena)"},
+  "02": {"20": "M", "46": "M"},
+  "04": {"16": "M", "20": "M"},
+  "12": {"14": "M"},
+  "24": {"62": "M", "64": "M", "66": "M"},
+  "27": {"74": "M", "78": "M", "84": "M"},
+  "31": {"116": "M"}
+}
