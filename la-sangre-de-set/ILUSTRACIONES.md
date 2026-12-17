@@ -13,7 +13,18 @@
 
 **Regla del libro:** nada de sangre explícita ni de víctimas a la vista. La violencia se sugiere con siluetas, distancia y sombras, igual que en el texto.
 
-## Generarlas todas de una vez
+## Láminas vectoriales (ya incluidas)
+
+`ilustraciones/` ya contiene las 31 láminas dibujadas por código, en el mismo estilo que las de *El primer hijo de la noche*: grabado de siluetas en tinta negra y hueso, con acentos de cobre y verde de óxido en lugar del rojo, a 1800 × 2700 píxeles y 300 ppp. Se generan con:
+
+```bash
+herramientas/laminas_sangre.sh          # las 31
+herramientas/laminas_sangre.sh 03 30    # solo algunas
+```
+
+Cada escena es una función `sNN` en `herramientas/ilustrar_sangre.py`, que reutiliza las piezas de `herramientas/ilustrar.py`. Para usar una imagen de IA en lugar de una lámina, basta con sobrescribir `ilustraciones/NN.jpg` y no volver a dibujar ese número.
+
+## Generarlas todas de una vez con IA
 
 El script `herramientas/generar_ilustraciones.py` lee esta tabla, monta cada indicación completa (escena, personajes que salen y estilo común) y las genera y descarga en `ilustraciones/` sin pasar por la web:
 
