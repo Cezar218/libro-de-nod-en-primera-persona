@@ -13,9 +13,11 @@ Autor: Cesar Velandia. Falta: generar las ilustraciones. Ya se hizo una primera 
 | Carpeta | Libro | Estado |
 |---|---|---|
 | `la-sangre-de-set/` | *La sangre de Set*: memorias de Vlad, de 1476 a 1918 (Tartaria y la Rusia imperial) | Completo: prólogo, 30 capítulos y nota histórica, unas 67.900 palabras, 307 páginas en 6 × 9 |
-| `el-tercer-hijo/` | *El tercer hijo. Memorias de Set*: precuela, de la tarde roja a 1476 | Completo: prólogo, 30 capítulos y nota histórica, unas 46.000 palabras, 218 páginas en 6 × 9 |
+| `el-tercer-hijo/` | *El tercer hijo. Memorias de Set*: precuela, de la tarde roja a 1476 | Completo: prólogo, 30 capítulos y nota histórica, unas 46.000 palabras, 280 páginas en 6 × 9 con 31 láminas |
 
 Las indicaciones para las 31 ilustraciones de *La sangre de Set* están en [`la-sangre-de-set/ILUSTRACIONES.md`](la-sangre-de-set/ILUSTRACIONES.md); las imágenes van en `la-sangre-de-set/ilustraciones/`.
+
+Las 31 láminas de *El tercer hijo* son grabados vectoriales en el mismo estilo que los otros dos libros, con el acento del trigo y del cobre (el canto de Set sube en hilos dorados, como los hilos rojos de Caín). Se dibujan con `herramientas/ilustrar_tercer.py` y se generan con `herramientas/laminas_tercer.sh [NN ...]`; quedan en `el-tercer-hijo/ilustraciones/`.
 
 Las portadas de *La sangre de Set* (Kindle y tapa blanda) se generan con `herramientas/portada_sangre.sh` y quedan en `la-sangre-de-set/portada/`.
 
