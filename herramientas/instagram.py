@@ -11,6 +11,8 @@ Escribe en entrega/Instagram/:
   NN-<libro>-reel.mp4                1080 x 1920, 45 s de la muestra del audiolibro (reel, Short, TikTok)
   NN-<libro>-youtube.jpg / .mp4      1920 x 1080, la muestra entera de 5 minutos para YouTube
 Los textos para copiar (bio, pies de foto, etiquetas) están en Textos.txt.
+Las cuentas son de la saga, no del autor: el nombre del autor sólo aparece donde ya
+lo llevan las portadas de los libros.
 """
 import html, json, os, subprocess, tempfile
 from pathlib import Path
@@ -145,7 +147,7 @@ def youtube(b):
       <img class="cuad" src="{b['cuadrada'].as_uri()}">
       <div class="txt"><div class="a">SAGA DEL LIBRO DE NOD · {b['n']}</div>
       <div class="t1">{b['t1']}</div><div class="t2">{b['t2']}</div><div class="s">{b['sub']}</div>
-      <div class="linea"></div><div class="au">CESAR VELANDIA</div>
+      <div class="linea"></div>
       <div class="m">Muestra del audiolibro · narrado con voz digital</div></div>""", css)
 
 
@@ -154,7 +156,7 @@ def video_youtube(b, imagen, destino):
     subprocess.run([
         "ffmpeg", "-loglevel", "error", "-y", "-loop", "1", "-framerate", "24", "-i", str(imagen),
         "-i", str(b["audio"]), "-c:v", "libx264", "-tune", "stillimage", "-preset", "medium",
-        "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
+        "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-map_metadata", "-1", "-shortest",
         "-movflags", "+faststart", str(destino)], check=True)
 
 
@@ -169,7 +171,7 @@ def reel(b, fondo, destino):
         f":d={seg * 30}:s=1080x1920:fps=30,fade=t=in:st=0:d=1,fade=t=out:st={seg - 1.5}:d=1.5,format=yuv420p[v];"
         f"[1:a]afade=t=in:st=0:d=0.5,afade=t=out:st={seg - 2}:d=2[a]",
         "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "21",
-        "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(destino)], check=True)
+        "-c:a", "aac", "-b:a", "160k", "-map_metadata", "-1", "-shortest", "-movflags", "+faststart", str(destino)], check=True)
 
 
 def main():
