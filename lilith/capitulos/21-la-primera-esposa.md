@@ -82,7 +82,7 @@ Le conté lo que me dijeron que me iba a pasar. Los cien hijos cada día. Los ci
 
 Y le conté lo que yo juré.
 
-Que no mataría a un niño en mi vida. Que lo juré allí, en la orilla, delante de los tres, sin que me lo pidieran. Y que lo he cumplido.
+Que me pidieron que jurara que, donde viera escritos sus tres nombres, no le haría daño a nadie. Que juré, con el agua salada hasta la cintura, porque no tenía nada contra nadie. Y que no le he hecho daño a nadie, ni donde estaban los nombres ni donde no estaban. Que no he matado a un niño en mi vida.
 
 \*
 
@@ -156,9 +156,9 @@ Y acepta que se le mueran cien hijos cada día.
 
 Os diré lo que hizo el nieto de Yohani con mi juramento.
 
-Le dio la vuelta.
+Lo dejó como era. Y con eso le dio la vuelta.
 
-Yo juré, en la orilla del mar, no matar a un niño en mi vida. Él escribió que juré no matar a los niños que llevaran amuleto. Que es lo mismo que decir que juré matar a todos los demás.
+Yo juré, en la orilla del mar, que donde estuvieran los tres nombres no haría daño a nadie. Lo juré porque no pensaba hacer daño en ninguna parte. Él puso el juramento tal cual, pero le puso delante que me habían creado para matar niños. Y entonces el juramento ya no quería decir lo que yo quise decir. Quería decir que donde no estuvieran los nombres, mataría. Que es lo mismo que decir que juré matar a todos los demás. Os lo conté en el capítulo de los tres ángeles: así lo han entendido mil años.
 
 Y me puso en la boca, delante de los tres, que me habían creado para eso. Para hacerles daño a los niños. Yo, que salí del barro sin saber lo que era un niño. Yo, que no tuve ninguno.
 
