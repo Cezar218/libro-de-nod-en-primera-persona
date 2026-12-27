@@ -52,21 +52,37 @@ PINTADAS = {"01": {"foco": (0.47, 0.52), "fuego": (0.635, 0.645)},
             "08": {"foco": (0.5, 0.45), "fuego": (0.5, 0.42), "destello": 40.16, "abismo": 40.9, "brillos": [
                 (0.18, 0.17, 0.16, (255, 150, 60), "late"),
                 (0.82, 0.17, 0.16, (255, 150, 60), "late"),
-                (0.07, 0.62, 0.05, (255, 220, 160), "fuego")]}}
+                (0.07, 0.62, 0.05, (255, 220, 160), "fuego")]},
+            # el sexto valor, si está, es el segundo de voz en que se enciende el brillo
+            "09": {"foco": (0.5, 0.45), "brillos": [
+                (0.715, 0.52, 0.17, (190, 210, 255), "late"),
+                (0.715, 0.145, 0.07, (255, 225, 160), "fuego", 35.1),
+                (0.2421, 0.3772, 0.0065, (225, 235, 255), "titila", 25.60),
+                (0.3161, 0.3423, 0.0065, (225, 235, 255), "titila", 26.20),
+                (0.4749, 0.2909, 0.0065, (225, 235, 255), "titila", 26.80),
+                (0.6376, 0.2701, 0.0065, (225, 235, 255), "titila", 27.40),
+                (0.7063, 0.2448, 0.0065, (225, 235, 255), "titila", 28.00)]}}
 
 
 class Brillos:
     """Puntos de luz que laten despacio (ojos) o parpadean como un fuego (una puerta lejana)."""
 
     def __init__(self, lista, BW, BH):
-        self.lista = [(x * BW, y * BH, r * BW, c, m) for x, y, r, c, m in lista]
+        self.lista = [(b[0] * BW, b[1] * BH, b[2] * BW, b[3], b[4], b[5] + ENTRADA if len(b) > 5 else None)
+                      for b in lista]
 
     def dibujar(self, cuadro, t, x0, y0, esc):
-        for i, (x, y, r, color, modo) in enumerate(self.lista):
-            if modo == "late":
+        for i, (x, y, r, color, modo, desde) in enumerate(self.lista):
+            if desde is not None and t < desde:
+                continue
+            if modo == "titila":
+                a = 0.55 + 0.25 * math.sin(t * 3.7 + i * 2.1) + 0.15 * math.sin(t * 11.3 + i)
+            elif modo == "late":
                 a = 0.25 + 0.35 * (0.5 + 0.5 * math.sin(t * 1.6))
             else:
                 a = 0.35 + 0.12 * math.sin(t * 8.3 + i) + 0.1 * math.sin(t * 19.1 + 2 * i) + 0.08 * math.sin(t * 3.1)
+            if desde is not None:
+                a *= min(1, (t - desde) / 0.8)
             d = disco(r * esc, color).copy()
             d.putalpha(d.getchannel("A").point(lambda v: int(v * a)))
             sx, sy = (x - x0) * esc, (y - y0) * esc
