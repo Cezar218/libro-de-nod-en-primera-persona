@@ -216,6 +216,8 @@ Y que pensaba que aquellos hombres y él tenían el mismo miedo.
 
 Eso lo leí hace pocos años, en el libro que le ha escrito una enfermera de Cartagena, de madrugada, con su mano.
 
+Al final de su libro escribe que se lo dije hace dos mil quinientos años. No fueron tantos. Fueron mil quinientos, poco más o menos; los cuencos no se escribían antes. Pero en el letargo, ya os lo he dicho, una noche dura cien de las vuestras, y nadie lleva bien la cuenta. Yo no se lo voy a corregir. Que lo recuerde más lejos de lo que fue me parece, de todas formas, una manera de decir que le pareció mucho tiempo.
+
 Y no sé qué me dio más: si saber que tenía miedo de mí, o saber que se acordaba.
 
 Las dos cosas, supongo. Como siempre.
