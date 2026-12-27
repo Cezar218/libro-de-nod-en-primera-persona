@@ -50,7 +50,7 @@ Lo vi a él tallar el pedernal. Era bueno. Tenía buenas manos; siempre las tuvo
 
 Fuera del jardín se le olvidaban los nombres. Caín lo cuenta: que allí dentro el nombre de cada criatura le subía solo a la boca, como el agua de un manantial, y que aquí fuera tenía que inventarlos, y los inventados no se quedaban. Lo vi señalar un halcón y llamarlo de una manera, y al día siguiente de otra.
 
-Una noche, poco después de que salieran, se le posó una lechuza en el muro de piedras de la cueva. Él estaba despierto, por una vez; no podía dormir. La miró mucho rato. No la conocía; la lechuza era de las mías, de las que nombré yo sola, en voz baja, mientras él dormía bajo la higuera. Y como no le subía ningún nombre, le dijo el único que tenía para las cosas de la noche. Una palabra que había inventado él, me di cuenta, para hablar de mí con el que está en lo alto, cuando iba a quejarse a la caída de la tarde. Quería decir algo así como *la de la noche*.
+Una noche, poco después de que salieran, se le posó una lechuza en las piedras de la entrada de la cueva. Él estaba despierto, por una vez; no podía dormir. La miró mucho rato. No la conocía; la lechuza era de las mías, de las que nombré yo sola, en voz baja, mientras él dormía bajo la higuera. Y como no le subía ningún nombre, le dijo el único que tenía para las cosas de la noche. Una palabra que había inventado él, me di cuenta, para hablar de mí con el que está en lo alto, cuando iba a quejarse a la caída de la tarde. Quería decir algo así como *la de la noche*.
 
 La lechuza se fue volando. La palabra se quedó.
 

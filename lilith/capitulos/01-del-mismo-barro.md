@@ -60,7 +60,7 @@ Y a los de la noche.
 
 Porque había animales que no salían de día, y él no los veía. Él se dormía en cuanto se ponía el sol. Se tumbaba en la hierba, bajo una higuera que le gustaba, y cerraba los ojos, y yo le oía respirar despacio hasta que se hacía de día. Le daba miedo la oscuridad, aunque no lo decía. Yo no me dormía. No tenía sueño, o tenía menos que él, o el sueño me llegaba tarde, y me quedaba despierta mirando cómo se encendían las estrellas una por una. Así conocí a los de la noche: el murciélago, el búho, la lechuza, el chacal que bajaba a beber al río, la polilla grande y pálida que se posaba en las flores que solo se abrían a oscuras. Les puse nombre yo sola, en voz baja, para no despertarlo.
 
-Él nunca supo cómo se llamaban. Cuando, mucho después, vio una lechuza por primera vez, en el borde de su campo de piedras, fuera del jardín, ya no estaba yo para decírselo. Tuvo que inventarle otro nombre. Y el nombre que le puso fue el mío.
+Él nunca supo cómo se llamaban. Cuando, mucho después, vio una lechuza por primera vez, en las piedras de la entrada de su cueva, fuera del jardín, ya no estaba yo para decírselo. Tuvo que inventarle otro nombre. Y el nombre que le puso fue el mío.
 
 \*
 
