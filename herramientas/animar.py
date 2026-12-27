@@ -302,7 +302,11 @@ PINTADAS = {"01": {"foco": (0.47, 0.52), "fuego": (0.635, 0.645)},
                 (0.4444, 0.5600, 0.08, (255, 220, 170), "late", 79.76)]},
             "36": {"foco": (0.55, 0.5), "lluvia": 88.23, "abismo": 91.6, "brillos": [
                 (0.0533, 0.2800, 0.12, (255, 235, 190), "late", 57.73),
-                (0.7689, 0.4075, 0.03, (255, 240, 200), "late", 71.0)]}}
+                (0.7689, 0.4075, 0.03, (255, 240, 200), "late", 71.0)]},
+            "37": {"foco": (0.42, 0.5), "lluvia": True, "lluvia_zona": (0.5378, 0.0925, 0.9289, 0.5025), "relampagos": [60.6], "abismo": 91.3, "brillos": [
+                (0.5022, 0.5310, 0.07, (255, 200, 130), "fuego"),
+                (0.4444, 0.6725, 0.08, (255, 225, 170), "late", 0.5),
+                (0.4800, 0.6180, 0.02, (200, 220, 255), "late", 74.34)]}}
 
 
 class Brillos:
@@ -392,7 +396,7 @@ class Lluvia:
         self.gotas = [(rnd.random(), rnd.random(), rnd.uniform(0.9, 1.4), rnd.uniform(30, 60), rnd.randint(40, 95))
                       for _ in range(n)]
 
-    def dibujar(self, cuadro, t, desde=None):
+    def dibujar(self, cuadro, t, desde=None, zona=None):
         k = 1.0 if desde is None else min(1.0, max(0.0, (t - desde) / 2.0))
         if k <= 0:
             return
@@ -403,6 +407,10 @@ class Lluvia:
             y = ((y0 + t * v) % 1.0) * (H + 200) - 100
             x = (x0 * (W + 300) - 150 + (y + 100) * 0.18) % (W + 300) - 150
             d.line([(x, y), (x - largo * 0.18, y - largo)], fill=(205, 215, 230, a), width=2)
+        if zona:  # sólo dentro de un rectángulo en pantalla (p. ej. una ventana)
+            m = Image.new("L", cuadro.size, 0)
+            ImageDraw.Draw(m).rectangle([int(v) for v in zona], fill=255)
+            capa.putalpha(Image.composite(capa.getchannel("A"), m, m))
         cuadro.alpha_composite(capa)
 
 
@@ -736,7 +744,12 @@ def main():
             petalos.dibujar(cuadro, t)
         if lluvia:
             ll = pintada.get("lluvia")
-            lluvia.dibujar(cuadro, t, None if ll is True else ENTRADA + ll)
+            zona = None
+            if "lluvia_zona" in pintada:
+                zx0, zy0, zx1, zy1 = pintada["lluvia_zona"]
+                ox, oy, e = cx - vw / 2, cy - vh / 2, W / vw
+                zona = ((zx0 * BW - ox) * e, (zy0 * BH - oy) * e, (zx1 * BW - ox) * e, (zy1 * BH - oy) * e)
+            lluvia.dibujar(cuadro, t, None if ll is True else ENTRADA + ll, zona)
         if brillos:
             brillos.dibujar(cuadro, t, cx - vw / 2, cy - vh / 2, W / vw)
         if brasas:
