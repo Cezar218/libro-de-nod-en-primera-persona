@@ -2,3 +2,9 @@ salida/
 .env
 animacion/voz/*.mp3
 animacion/salida/
+audiolibro/crudo/
+audiolibro/final/
+audiolibro/muestras-de-voz/
+audiolibro/piezas/
+audiolibro/completo/
+audiolibro/paquetes/
