@@ -131,3 +131,5 @@ Fechas aproximadas en lo legendario; exactas en lo histórico.
 **Epílogo. Al este del jardín**
 
 Extensión prevista: 70.000 a 80.000 palabras, como *La sangre de Set*.
+
+**Estado:** primer borrador completo (prólogo, 31 capítulos y epílogo), unas 73.300 palabras, en `lilith/capitulos/`. El epílogo lleva una nota de quien encontró los cuadernos, como el de Caín.
