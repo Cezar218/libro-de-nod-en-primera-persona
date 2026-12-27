@@ -15,6 +15,7 @@ versalitas espaciadas, cursiva EB Garamond, línea roja, fondo negro.
 """
 import argparse
 import json
+import math
 import re
 import subprocess
 import textwrap
@@ -36,7 +37,8 @@ FOCOS = {"01": (0.38, 0.62)}  # hacia dónde se acerca la cámara en cada lámin
 PINTADAS = {"01": {"foco": (0.47, 0.52), "fuego": (0.635, 0.645)},
             "02": {"foco": (0.45, 0.58), "niebla": (0.27, 0.62)},
             "03": {"foco": (0.42, 0.55), "humo_sube": (0.605, 0.58), "humo_cae": (0.33, 0.67),
-                   "petalos": True}}
+                   "petalos": True},
+            "04": {"foco": (0.45, 0.36), "rojo": 29.36}}
 
 
 _discos = {}
@@ -58,10 +60,10 @@ def disco(r, color):
 class Humo:
     """Humo en coordenadas de la imagen: 'sube' en columna recta o 'cae' y se arrastra por el suelo."""
 
-    def __init__(self, x, y, ancho, modo, n=46, semilla=11):
+    def __init__(self, x, y, ancho, modo, fuerza=1.0, n=46, semilla=11):
         import random
         r = random.Random(semilla)
-        self.x, self.y, self.a, self.modo = x, y, ancho, modo
+        self.x, self.y, self.a, self.modo, self.fuerza = x, y, ancho, modo, fuerza
         self.color = (246, 244, 236) if modo == "sube" else (150, 150, 146)
         self.p = [(r.uniform(0, 30), r.uniform(4.5, 7.5), r.uniform(-1, 1), r.uniform(0, 6.28))
                   for _ in range(n)]
@@ -82,6 +84,7 @@ class Humo:
                 py = self.y + caer * self.a * 0.11 + u * self.a * 0.04 * lado
                 rad = self.a * (0.02 + 0.05 * u)
                 alfa = 0.32 * math.sin(math.pi * u) ** 0.7
+            alfa *= self.fuerza
             d = disco(rad * esc, self.color)
             if alfa < 0.01:
                 continue
@@ -360,8 +363,10 @@ def main():
     BW, BH = fondo.size
     brasas = None
     niebla = Niebla(*pintada["niebla"]) if pintada and "niebla" in pintada else None
-    humos = [Humo(pintada[k][0] * BW, pintada[k][1] * BH, BW, k[5:])
+    humos = [Humo(pintada[k][0] * BW, pintada[k][1] * BH, BW, k[5:], *pintada[k][2:])
              for k in ("humo_sube", "humo_cae") if pintada and k in pintada]
+    rojo = pintada.get("rojo") if pintada else None
+    tinte = Image.new("RGBA", (W, H), (150, 14, 10, 255))
     petalos = Petalos() if pintada and pintada.get("petalos") else None
     if pintada and "fuego" in pintada:
         fx, fy = pintada["fuego"]
@@ -408,6 +413,12 @@ def main():
             petalos.dibujar(cuadro, t)
         if brasas:
             brasas.dibujar(cuadro, t, cx - vw / 2, cy - vh / 2, W / vw)
+        if rojo is not None:
+            # el cielo enrojece mientras habla y, en el momento indicado, un pulso rojo que oscurece
+            golpe = ENTRADA + rojo
+            pulso = 0.0 if t < golpe else math.exp(-(t - golpe) * 1.6) * 0.30
+            cuadro = mezclar(cuadro, tinte, 0.20 * suave((t - ENTRADA) / dur_voz) + pulso)
+            cuadro = mezclar(cuadro, velo, 0.35 * suave((t - golpe) / 1.5))
         cuadro = Image.alpha_composite(cuadro, sombra)
         # oscuro al principio (bajo el título) y al final (bajo el cierre)
         oscuro = max(0.55 * (1 - suave((t - 1.8) / 1.6)),
