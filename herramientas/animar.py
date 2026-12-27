@@ -242,7 +242,10 @@ def titulo_capitulo(num, titulo):
     return con_sombra(c, 14)
 
 
-def subtitulo(texto):
+LILA = (212, 184, 238)  # las frases de Lilith, en el lila de la saga
+
+
+def subtitulo(texto, voz="N"):
     c = capa()
     d = ImageDraw.Draw(c)
     f = fuente(GARAMOND, 54)
@@ -258,7 +261,7 @@ def subtitulo(texto):
     alto = 70
     y = 1660 - alto * (len(lineas) - 1)
     for linea in lineas:
-        d.text((W / 2, y), linea, font=f, fill=HUESO, anchor="ms")
+        d.text((W / 2, y), linea, font=f, fill=LILA if voz == "M" else HUESO, anchor="ms")
         y += alto
     return con_sombra(c, 9, 300)
 
@@ -376,7 +379,7 @@ def main():
         fx, fy = pintada["fuego"]
         brasas = Brasas(fx * BW, fy * BH, BW)
     capas = {"titulo": titulo_capitulo(num, titulo), "cabecera": cabecera(num), "cierre": cierre()}
-    subs = [(ENTRADA + i, ENTRADA + f, subtitulo(t)) for i, f, t in datos["frases"]]
+    subs = [(ENTRADA + fr[0], ENTRADA + fr[1], subtitulo(*fr[2:])) for fr in datos["frases"]]
     sombra = degradado_inferior()
     velo = Image.new("RGBA", (W, H), (0, 0, 0, 255))
 
