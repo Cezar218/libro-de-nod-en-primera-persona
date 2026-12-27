@@ -38,7 +38,8 @@ PINTADAS = {"01": {"foco": (0.47, 0.52), "fuego": (0.635, 0.645)},
             "02": {"foco": (0.45, 0.58), "niebla": (0.27, 0.62)},
             "03": {"foco": (0.42, 0.55), "humo_sube": (0.605, 0.58), "humo_cae": (0.33, 0.67),
                    "petalos": True},
-            "04": {"foco": (0.45, 0.36), "rojo": 29.36}}
+            "04": {"foco": (0.45, 0.36), "rojo": 29.36},
+            "05": {"foco": (0.5, 0.56), "arena": (0.44, 0.80), "apagar": 0.6}}
 
 
 _discos = {}
@@ -120,7 +121,7 @@ class Petalos:
 class Niebla:
     """Bancos de niebla que se desplazan despacio, en una franja de la pantalla (fracciones del alto)."""
 
-    def __init__(self, y0, y1, semilla=3, color=(236, 226, 214)):
+    def __init__(self, y0, y1, semilla=3, color=(236, 226, 214), vel=1.0):
         import random
         r = random.Random(semilla)
         self.y0, alto = int(y0 * H), int((y1 - y0) * H)
@@ -139,11 +140,11 @@ class Niebla:
         borde = borde.point(lambda v: int(255 * (1 - abs(v / 127.5 - 1)) ** 0.7)).resize((ancho, alto))
         from PIL import ImageChops
         self.mascara = ImageChops.multiply(g, borde)
-        self.color, self.ancho = color, ancho
+        self.color, self.ancho, self.vel = color, ancho, vel
 
     def dibujar(self, cuadro, t, fuerza=0.55):
         for vel, desf, a in ((22, 0, fuerza), (38, 1100, fuerza * 0.6)):
-            x = int(t * vel + desf) % (self.ancho - W)
+            x = int(t * vel * self.vel + desf) % (self.ancho - W)
             m = self.mascara.crop((x, 0, x + W, self.mascara.height)).point(lambda v: int(v * a))
             capa = Image.new("RGBA", m.size, self.color + (0,))
             capa.putalpha(m)
@@ -363,6 +364,9 @@ def main():
     BW, BH = fondo.size
     brasas = None
     niebla = Niebla(*pintada["niebla"]) if pintada and "niebla" in pintada else None
+    if pintada and "arena" in pintada:  # arena que el viento arrastra a ras de suelo
+        niebla = Niebla(*pintada["arena"], semilla=9, color=(178, 170, 156), vel=4.5)
+    apagar = pintada.get("apagar") if pintada else None
     humos = [Humo(pintada[k][0] * BW, pintada[k][1] * BH, BW, k[5:], *pintada[k][2:])
              for k in ("humo_sube", "humo_cae") if pintada and k in pintada]
     rojo = pintada.get("rojo") if pintada else None
@@ -413,6 +417,8 @@ def main():
             petalos.dibujar(cuadro, t)
         if brasas:
             brasas.dibujar(cuadro, t, cx - vw / 2, cy - vh / 2, W / vw)
+        if apagar:  # la luz se va acabando mientras habla
+            cuadro = mezclar(cuadro, velo, apagar * suave((t - ENTRADA) / dur_voz) ** 1.3)
         if rojo is not None:
             # el cielo enrojece mientras habla y, en el momento indicado, un pulso rojo que oscurece
             golpe = ENTRADA + rojo
@@ -426,8 +432,11 @@ def main():
         cuadro = mezclar(cuadro, velo, oscuro)
         cuadro = mezclar(cuadro, capas["titulo"], opacidad(t, 0.4, ENTRADA - 0.6, 0.8, 0.6))
         cuadro = mezclar(cuadro, capas["cabecera"], opacidad(t, ENTRADA, ENTRADA + dur_voz, 0.8, 0.6) * 0.85)
-        for ini, fin, lienzo in subs:
-            cuadro = mezclar(cuadro, lienzo, opacidad(t, ini - 0.15, fin + 0.25, 0.25, 0.3))
+        for k, (ini, fin, lienzo) in enumerate(subs):
+            # que un subtítulo termine de irse antes de que entre el siguiente
+            sig = subs[k + 1][0] if k + 1 < len(subs) else fin + 10
+            hasta = max(ini, min(fin + 0.25, sig - 0.55))
+            cuadro = mezclar(cuadro, lienzo, opacidad(t, ini - 0.15, hasta, 0.2, 0.25))
         cuadro = mezclar(cuadro, capas["cierre"], opacidad(t, ENTRADA + dur_voz + 0.9, total, 0.9, 0.1))
         cuadro = mezclar(cuadro, velo, suave((t - (total - 0.6)) / 0.6))   # fundido final a negro
         ff.stdin.write(cuadro.convert("RGB").tobytes())
