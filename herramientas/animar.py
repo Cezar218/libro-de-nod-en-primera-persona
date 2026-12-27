@@ -44,7 +44,11 @@ PINTADAS = {"01": {"foco": (0.47, 0.52), "fuego": (0.635, 0.645)},
             "06": {"foco": (0.53, 0.55), "brillos": [
                 (0.5456, 0.4967, 0.0048, (255, 40, 28), "late"),
                 (0.5760, 0.4933, 0.0048, (255, 40, 28), "late"),
-                (0.657, 0.376, 0.030, (255, 170, 80), "fuego")]}}
+                (0.657, 0.376, 0.030, (255, 170, 80), "fuego")]},
+            "07": {"foco": (0.52, 0.45), "abismo": 40.48, "brillos": [
+                (0.6667, 0.3318, 0.0045, (255, 40, 28), "late"),
+                (0.636, 0.335, 0.0030, (255, 40, 28), "late"),
+                (0.557, 0.578, 0.055, (255, 176, 90), "fuego")]}}
 
 
 class Brillos:
@@ -449,6 +453,9 @@ def main():
             brasas.dibujar(cuadro, t, cx - vw / 2, cy - vh / 2, W / vw)
         if apagar:  # la luz se va acabando mientras habla
             cuadro = mezclar(cuadro, velo, apagar * suave((t - ENTRADA) / dur_voz) ** 1.3)
+        abismo = pintada.get("abismo") if pintada else None
+        if abismo is not None:  # al caer al abismo, todo se hunde en negro
+            cuadro = mezclar(cuadro, velo, 0.95 * suave((t - ENTRADA - abismo) / 1.8))
         if rojo is not None:
             # el cielo enrojece mientras habla y, en el momento indicado, un pulso rojo que oscurece
             golpe = ENTRADA + rojo
