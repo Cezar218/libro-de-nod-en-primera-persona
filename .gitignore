@@ -9,3 +9,4 @@ audiolibro/piezas/
 audiolibro/completo/
 audiolibro/paquetes/
 animacion/trailer/*.mp3
+__pycache__/
