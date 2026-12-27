@@ -9,6 +9,22 @@ La segunda parte empieza cuando Caín despierta en 2030. Aquí se guarda lo que 
 - **Set**, el tercer hijo de Adán y Eva según el Génesis, y su línea, «la otra red». Es el Set bíblico, no el dios egipcio.
 - **Vlad III de Valaquia**, para resolver si murió en 1476 o lo convirtieron. Es el personaje histórico, sin relación con la casa de Vladímir.
 
+## Las dos alianzas (idea del autor)
+
+**Caín y Lilith, vampiro y bruja: una alianza temporal.**
+- Caín despierta débil y sus hijos lo sienten por los hilos de la sangre; Lilith sabe esconderlo de ellos con su magia.
+- A cambio, ella exige el pago de la deuda. No dice qué es hasta el final.
+- Se conocen desde las cadenas del capítulo 10 y ninguno se fía del otro. La alianza dura mientras se necesiten.
+- Caín pone la noche y la sangre; Lilith, la brujería, los sueños y la mujer de la roca negra que ya toca a los jóvenes de las casas.
+
+**Set y Vlad, dos inmortales sin sangre de Caín.**
+- Set no bebe sangre: vive por otra vía (la bendición, la línea que nació «en lugar de Abel»). Es el centro de «la otra red», la que «se ha dado la vuelta».
+- Vlad es el único al que la sangre no pudo atar (capítulo 30). La gente de Set se llevó su cuerpo en 1476; por eso la tumba nunca apareció. No es de los nuestros ni es mortal: es un inmortal de una tercera clase.
+- Set quiere terminar lo que empezó en el campo de trigo: un juicio contra Caín y su descendencia. Vlad quiere cobrarse a los que intentaron dominarlo y, quizá, un trono.
+- Alianza de conveniencia: Set da a Vlad la vida que no tenía; Vlad le da a Set la guerra que Set no sabe hacer.
+
+**Choque.** Las dos alianzas llegan a la tercera noche de 2030, en la que las casas preparan la última ofrenda.
+
 ## Hilos abiertos en la primera parte
 
 - **La deuda con Lilith.** Caín nunca le pagó lo que le debía, y ella vendrá a cobrarla.
