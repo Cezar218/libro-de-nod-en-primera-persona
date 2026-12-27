@@ -99,19 +99,27 @@ def cabecera():
 def audio():
     """Monta las voces en sus sitios sobre un rumor grave, como en los capítulos."""
     sal = T / "voz-trailer.wav"
+    piezas = []
+    for i, (arch, a, z, en) in enumerate(VOCES):  # cada trozo, recortado y normalizado aparte
+        w = T / f"pieza-{i}.wav"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(T / arch), "-af",
+                        f"atrim={a}:{z},asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=11",
+                        "-ar", "44100", "-ac", "1", str(w)], check=True)
+        piezas.append((w, en))
     ent, fil = [], []
-    for i, (arch, a, z, en) in enumerate(VOCES):
-        ent += ["-i", str(T / arch)]
+    for i, (w, en) in enumerate(piezas):
+        ent += ["-i", str(w)]
         ms = int(en * 1000)
-        fil.append(f"[{i}:a]atrim={a}:{z},asetpts=PTS-STARTPTS,aresample=44100,"
-                   f"loudnorm=I=-18:TP=-2:LRA=11,aresample=44100,adelay={ms}|{ms},apad,atrim=0:{TOTAL}[v{i}]")
-    n = len(VOCES)
-    ent += ["-f", "lavfi", "-t", str(TOTAL), "-i", "anoisesrc=color=brown:amplitude=0.6:seed=5"]
+        fil.append(f"[{i}:a]adelay={ms}:all=1,apad,atrim=0:{TOTAL}[v{i}]")
+    n = len(piezas)
+    ent += ["-f", "lavfi", "-t", str(TOTAL), "-i", "anoisesrc=color=brown:amplitude=0.6:seed=5:sample_rate=44100"]
     fil.append(f"[{n}:a]lowpass=f=260,volume=0.12,afade=t=in:d=2,afade=t=out:st={TOTAL - 3}:d=3[f]")
     fil.append("".join(f"[v{i}]" for i in range(n)) + f"[f]amix=inputs={n + 1}:duration=longest:normalize=0,"
-               f"aresample=44100,pan=mono|c0=c0,apad,atrim=0:{TOTAL}[a]")
+               f"atrim=0:{TOTAL}[a]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ent, "-filter_complex", ";".join(fil),
-                    "-map", "[a]", str(sal)], check=True)
+                    "-map", "[a]", "-ac", "1", str(sal)], check=True)
+    for w, _ in piezas:
+        w.unlink()
     return sal
 
 
