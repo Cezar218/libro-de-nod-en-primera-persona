@@ -299,7 +299,10 @@ PINTADAS = {"01": {"foco": (0.47, 0.52), "fuego": (0.635, 0.645)},
                 (0.5911, 0.2710, 0.02, (220, 220, 255), "late", 27.74),
                 (0.6622, 0.1000, 0.02, (220, 220, 255), "late", 27.74),
                 (0.5778, 0.7200, 0.06, (255, 160, 60), "fuego"),
-                (0.4444, 0.5600, 0.08, (255, 220, 170), "late", 79.76)]}}
+                (0.4444, 0.5600, 0.08, (255, 220, 170), "late", 79.76)]},
+            "36": {"foco": (0.55, 0.5), "lluvia": 88.23, "abismo": 91.6, "brillos": [
+                (0.0533, 0.2800, 0.12, (255, 235, 190), "late", 57.73),
+                (0.7689, 0.4075, 0.03, (255, 240, 200), "late", 71.0)]}}
 
 
 class Brillos:
@@ -389,10 +392,14 @@ class Lluvia:
         self.gotas = [(rnd.random(), rnd.random(), rnd.uniform(0.9, 1.4), rnd.uniform(30, 60), rnd.randint(40, 95))
                       for _ in range(n)]
 
-    def dibujar(self, cuadro, t):
+    def dibujar(self, cuadro, t, desde=None):
+        k = 1.0 if desde is None else min(1.0, max(0.0, (t - desde) / 2.0))
+        if k <= 0:
+            return
         capa = Image.new("RGBA", cuadro.size, (0, 0, 0, 0))
         d = ImageDraw.Draw(capa)
         for x0, y0, v, largo, a in self.gotas:
+            a = int(a * k)
             y = ((y0 + t * v) % 1.0) * (H + 200) - 100
             x = (x0 * (W + 300) - 150 + (y + 100) * 0.18) % (W + 300) - 150
             d.line([(x, y), (x - largo * 0.18, y - largo)], fill=(205, 215, 230, a), width=2)
@@ -728,7 +735,8 @@ def main():
         if petalos:
             petalos.dibujar(cuadro, t)
         if lluvia:
-            lluvia.dibujar(cuadro, t)
+            ll = pintada.get("lluvia")
+            lluvia.dibujar(cuadro, t, None if ll is True else ENTRADA + ll)
         if brillos:
             brillos.dibujar(cuadro, t, cx - vw / 2, cy - vh / 2, W / vw)
         if brasas:
