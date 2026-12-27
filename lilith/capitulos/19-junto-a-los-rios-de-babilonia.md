@@ -158,7 +158,7 @@ Era de los de Caín. De la sangre. Un nieto de sus nietos, de los que se reparti
 
 Se llama Iván. Ahora. Entonces se llamaba de otra manera.
 
-Os hablaré de él más adelante. Mucho. Es el que quiere lo que no es suyo, al final de este libro. Aquella noche solo era un hombre con miedo que corría por el barro.
+Volveréis a oír de él al final de este libro. Es el que quiere lo que no es suyo. Aquella noche solo era un hombre con miedo que corría por el barro.
 
 Caín cuenta que aquella noche, en el banquete, apareció una mano que escribía en la pared unas palabras que nadie supo leer. Y que aquella mano no era de ninguno de los suyos.
 

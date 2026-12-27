@@ -148,7 +148,7 @@ Casi.
 
 Porque en el libro, cuando los tres le dicen a Lilit que vuelva, ella les contesta: *dejadme, porque no fui creada más que para hacer daño a los niños. Si es varón, tengo poder sobre él ocho días desde que nace. Si es hembra, veinte.*
 
-Y luego, cuando los tres la amenazan con ahogarla, ella jura. Jura por el nombre del Dios vivo que, cada vez que vea los nombres de los tres, o sus figuras, escritos en un amuleto, no le hará daño a aquel niño.
+Y luego, cuando los tres la amenazan con ahogarla, ella jura. Jura por el nombre del que vive y está en lo alto que, cada vez que vea los nombres de los tres, o sus figuras, escritos en un amuleto, no le hará daño a aquel niño.
 
 Y acepta que se le mueran cien hijos cada día.
 

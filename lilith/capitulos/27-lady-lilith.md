@@ -110,7 +110,7 @@ Me quedé en la puerta. La muchacha de la silla se había dormido, con la cabeza
 
 Y se volvió.
 
-Me miró. Y no se asustó tampoco. Ya os dije que los que trabajan de noche no se asustan.
+Me miró con aquellos ojos grises, sin sorpresa, como se mira a alguien que llevaba tiempo esperando que apareciera.
 
 —Llegas tarde —me dijo—. Ya te estoy cambiando.
 
