@@ -39,7 +39,31 @@ PINTADAS = {"01": {"foco": (0.47, 0.52), "fuego": (0.635, 0.645)},
             "03": {"foco": (0.42, 0.55), "humo_sube": (0.605, 0.58), "humo_cae": (0.33, 0.67),
                    "petalos": True},
             "04": {"foco": (0.45, 0.36), "rojo": 29.36},
-            "05": {"foco": (0.5, 0.56), "arena": (0.44, 0.80), "apagar": 0.6}}
+            "05": {"foco": (0.5, 0.56), "arena": (0.44, 0.80), "apagar": 0.6},
+            # brillos: (x, y, radio en fracción del ancho, color, "late" o "fuego")
+            "06": {"foco": (0.53, 0.55), "brillos": [
+                (0.5456, 0.4967, 0.0048, (255, 40, 28), "late"),
+                (0.5760, 0.4933, 0.0048, (255, 40, 28), "late"),
+                (0.657, 0.376, 0.030, (255, 170, 80), "fuego")]}}
+
+
+class Brillos:
+    """Puntos de luz que laten despacio (ojos) o parpadean como un fuego (una puerta lejana)."""
+
+    def __init__(self, lista, BW, BH):
+        self.lista = [(x * BW, y * BH, r * BW, c, m) for x, y, r, c, m in lista]
+
+    def dibujar(self, cuadro, t, x0, y0, esc):
+        for i, (x, y, r, color, modo) in enumerate(self.lista):
+            if modo == "late":
+                a = 0.25 + 0.35 * (0.5 + 0.5 * math.sin(t * 1.6))
+            else:
+                a = 0.35 + 0.12 * math.sin(t * 8.3 + i) + 0.1 * math.sin(t * 19.1 + 2 * i) + 0.08 * math.sin(t * 3.1)
+            d = disco(r * esc, color).copy()
+            d.putalpha(d.getchannel("A").point(lambda v: int(v * a)))
+            sx, sy = (x - x0) * esc, (y - y0) * esc
+            cuadro.alpha_composite(d, (int(sx - d.width / 2), int(sy - d.height / 2)))
+
 
 
 _discos = {}
@@ -370,6 +394,7 @@ def main():
     if pintada and "arena" in pintada:  # arena que el viento arrastra a ras de suelo
         niebla = Niebla(*pintada["arena"], semilla=9, color=(178, 170, 156), vel=4.5)
     apagar = pintada.get("apagar") if pintada else None
+    brillos = Brillos(pintada["brillos"], BW, BH) if pintada and "brillos" in pintada else None
     humos = [Humo(pintada[k][0] * BW, pintada[k][1] * BH, BW, k[5:], *pintada[k][2:])
              for k in ("humo_sube", "humo_cae") if pintada and k in pintada]
     rojo = pintada.get("rojo") if pintada else None
@@ -418,6 +443,8 @@ def main():
             h.dibujar(cuadro, t, cx - vw / 2, cy - vh / 2, W / vw)
         if petalos:
             petalos.dibujar(cuadro, t)
+        if brillos:
+            brillos.dibujar(cuadro, t, cx - vw / 2, cy - vh / 2, W / vw)
         if brasas:
             brasas.dibujar(cuadro, t, cx - vw / 2, cy - vh / 2, W / vw)
         if apagar:  # la luz se va acabando mientras habla
