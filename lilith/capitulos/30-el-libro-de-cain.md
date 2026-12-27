@@ -222,7 +222,7 @@ Madre.
 
 Me lo había llamado una vez, en la choza, riéndose con su risa de cuervo, y me dijo que era más vieja que yo. Y Caín se lo llamó a ella, en el claro, con la estaca blanca en la mano, antes del golpe: *gracias, madre*. Lo escribe él.
 
-Los dos la llamaron madre. Ella me lo llama a mí. Así se cierra un círculo en esta familia: cada uno llama madre a quien le ha hecho más daño, o más bien, que a veces es lo mismo.
+Él la llamó madre a ella. Ella me llama madre a mí. Así se cierra un círculo en esta familia: cada uno llama madre a quien le ha hecho más daño, o más bien, que a veces es lo mismo.
 
 \*
 
