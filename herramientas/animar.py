@@ -34,7 +34,84 @@ FOCOS = {"01": (0.38, 0.62)}  # hacia dónde se acerca la cámara en cada lámin
 # en las imágenes de animacion/imagenes: foco de cámara y posición de la hoguera
 # (fracciones del ancho y el alto), para las brasas y el parpadeo del fuego
 PINTADAS = {"01": {"foco": (0.47, 0.52), "fuego": (0.635, 0.645)},
-            "02": {"foco": (0.45, 0.58), "niebla": (0.27, 0.62)}}
+            "02": {"foco": (0.45, 0.58), "niebla": (0.27, 0.62)},
+            "03": {"foco": (0.42, 0.55), "humo_sube": (0.605, 0.58), "humo_cae": (0.33, 0.67),
+                   "petalos": True}}
+
+
+_discos = {}
+
+
+def disco(r, color):
+    """Mancha difusa redonda (en caché por tamaño y color)."""
+    r = max(2, int(r) // 3 * 3)
+    clave = (r, color)
+    if clave not in _discos:
+        g = Image.new("L", (r * 4, r * 4), 0)
+        ImageDraw.Draw(g).ellipse((r, r, r * 3, r * 3), fill=255)
+        im = Image.new("RGBA", g.size, color + (0,))
+        im.putalpha(g.filter(ImageFilter.GaussianBlur(r * 0.7)))
+        _discos[clave] = im
+    return _discos[clave]
+
+
+class Humo:
+    """Humo en coordenadas de la imagen: 'sube' en columna recta o 'cae' y se arrastra por el suelo."""
+
+    def __init__(self, x, y, ancho, modo, n=46, semilla=11):
+        import random
+        r = random.Random(semilla)
+        self.x, self.y, self.a, self.modo = x, y, ancho, modo
+        self.color = (246, 244, 236) if modo == "sube" else (150, 150, 146)
+        self.p = [(r.uniform(0, 30), r.uniform(4.5, 7.5), r.uniform(-1, 1), r.uniform(0, 6.28))
+                  for _ in range(n)]
+
+    def dibujar(self, cuadro, t, x0, y0, esc):
+        import math
+        for nace, vida, lado, fase in self.p:
+            edad = (t - nace) % vida
+            u = edad / vida
+            if self.modo == "sube":
+                px = self.x + math.sin(fase + t * 1.3 + u * 5) * self.a * 0.012 * (0.4 + u)
+                py = self.y - u * self.a * 0.85
+                rad = self.a * (0.012 + 0.03 * u)
+                alfa = 0.30 * math.sin(math.pi * u) ** 0.8
+            else:
+                caer = min(1, u * 3)
+                px = self.x - u * self.a * (0.18 + 0.08 * lado) + math.sin(fase + t) * self.a * 0.01
+                py = self.y + caer * self.a * 0.11 + u * self.a * 0.04 * lado
+                rad = self.a * (0.02 + 0.05 * u)
+                alfa = 0.32 * math.sin(math.pi * u) ** 0.7
+            d = disco(rad * esc, self.color)
+            if alfa < 0.01:
+                continue
+            d = d.copy()
+            d.putalpha(d.getchannel("A").point(lambda v: int(v * alfa)))
+            sx, sy = (px - x0) * esc, (py - y0) * esc
+            cuadro.alpha_composite(d, (int(sx - d.width / 2), int(sy - d.height / 2)))
+
+
+class Petalos:
+    """Pétalos de almendro que caen en diagonal, en pantalla."""
+
+    def __init__(self, n=34, semilla=5):
+        import random
+        r = random.Random(semilla)
+        self.p = [(r.uniform(0, W), r.uniform(0, H), r.uniform(40, 90), r.uniform(5, 10),
+                   r.uniform(0, 6.28), r.choice([(250, 222, 230), (255, 238, 242), (240, 200, 214)]))
+                  for _ in range(n)]
+
+    def dibujar(self, cuadro, t):
+        import math
+        capa = Image.new("RGBA", cuadro.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(capa)
+        for x, y, vel, tam, fase, color in self.p:
+            py = (y + t * vel) % (H + 60) - 30
+            px = (x - t * vel * 0.45 + math.sin(fase + t * 1.7) * 30) % (W + 60) - 30
+            giro = abs(math.sin(fase + t * 2.3))
+            d.ellipse((px - tam, py - tam * (0.3 + 0.5 * giro), px + tam, py + tam * (0.3 + 0.5 * giro)),
+                      fill=color + (200,))
+        cuadro.alpha_composite(capa.filter(ImageFilter.GaussianBlur(1)))
 
 
 class Niebla:
@@ -209,7 +286,8 @@ def degradado_inferior():
     g = Image.new("L", (1, H), 0)
     for y in range(H):
         t = max(0.0, (y - H * 0.62) / (H * 0.38))
-        g.putpixel((0, y), int(235 * min(1.0, t) ** 1.3))
+        arriba = max(0.0, 1 - y / (H * 0.14))  # un poco de sombra arriba para el rótulo
+        g.putpixel((0, y), max(int(235 * min(1.0, t) ** 1.3), int(150 * arriba ** 1.5)))
     negro = Image.new("RGBA", (W, H), (0, 0, 0, 255))
     negro.putalpha(g.resize((W, H)))
     return negro
@@ -282,6 +360,9 @@ def main():
     BW, BH = fondo.size
     brasas = None
     niebla = Niebla(*pintada["niebla"]) if pintada and "niebla" in pintada else None
+    humos = [Humo(pintada[k][0] * BW, pintada[k][1] * BH, BW, k[5:])
+             for k in ("humo_sube", "humo_cae") if pintada and k in pintada]
+    petalos = Petalos() if pintada and pintada.get("petalos") else None
     if pintada and "fuego" in pintada:
         fx, fy = pintada["fuego"]
         brasas = Brasas(fx * BW, fy * BH, BW)
@@ -321,6 +402,10 @@ def main():
                               box=(cx - vw / 2, cy - vh / 2, cx + vw / 2, cy + vh / 2)).convert("RGBA")
         if niebla:
             niebla.dibujar(cuadro, t)
+        for h in humos:
+            h.dibujar(cuadro, t, cx - vw / 2, cy - vh / 2, W / vw)
+        if petalos:
+            petalos.dibujar(cuadro, t)
         if brasas:
             brasas.dibujar(cuadro, t, cx - vw / 2, cy - vh / 2, W / vw)
         cuadro = Image.alpha_composite(cuadro, sombra)
