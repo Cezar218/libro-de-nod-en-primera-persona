@@ -160,9 +160,9 @@ def video_youtube(b, imagen, destino):
         "-movflags", "+faststart", str(destino)], check=True)
 
 
-def reel(b, fondo, destino):
+def reel(b, fondo, destino, seg=45):
     """45 s de la muestra sobre la imagen de historia, con un acercamiento lento."""
-    seg = 45
+
     subprocess.run([
         "ffmpeg", "-loglevel", "error", "-y", "-loop", "1", "-framerate", "30", "-i", str(fondo),
         "-i", str(b["audio"]), "-t", str(seg),
