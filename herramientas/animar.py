@@ -33,7 +33,41 @@ CIERRE = 4.5      # segundos de cierre después de la voz
 FOCOS = {"01": (0.38, 0.62)}  # hacia dónde se acerca la cámara en cada lámina
 # en las imágenes de animacion/imagenes: foco de cámara y posición de la hoguera
 # (fracciones del ancho y el alto), para las brasas y el parpadeo del fuego
-PINTADAS = {"01": {"foco": (0.47, 0.52), "fuego": (0.635, 0.645)}}
+PINTADAS = {"01": {"foco": (0.47, 0.52), "fuego": (0.635, 0.645)},
+            "02": {"foco": (0.45, 0.58), "niebla": (0.27, 0.62)}}
+
+
+class Niebla:
+    """Bancos de niebla que se desplazan despacio, en una franja de la pantalla (fracciones del alto)."""
+
+    def __init__(self, y0, y1, semilla=3, color=(236, 226, 214)):
+        import random
+        r = random.Random(semilla)
+        self.y0, alto = int(y0 * H), int((y1 - y0) * H)
+        ancho = W * 3
+        g = Image.new("L", (ancho, alto), 0)
+        d = ImageDraw.Draw(g)
+        for _ in range(140):
+            cx, cy = r.uniform(0, ancho), r.gauss(alto * 0.55, alto * 0.18)
+            rx, ry = r.uniform(120, 420), r.uniform(30, 90)
+            v = r.randint(40, 120)
+            for dx in (-ancho, 0, ancho):  # que se repita sin corte al desplazarse
+                d.ellipse((cx + dx - rx, cy - ry, cx + dx + rx, cy + ry), fill=v)
+        g = g.filter(ImageFilter.GaussianBlur(45))
+        # desvanecer arriba y abajo de la franja
+        borde = Image.linear_gradient("L").resize((1, alto))
+        borde = borde.point(lambda v: int(255 * (1 - abs(v / 127.5 - 1)) ** 0.7)).resize((ancho, alto))
+        from PIL import ImageChops
+        self.mascara = ImageChops.multiply(g, borde)
+        self.color, self.ancho = color, ancho
+
+    def dibujar(self, cuadro, t, fuerza=0.55):
+        for vel, desf, a in ((22, 0, fuerza), (38, 1100, fuerza * 0.6)):
+            x = int(t * vel + desf) % (self.ancho - W)
+            m = self.mascara.crop((x, 0, x + W, self.mascara.height)).point(lambda v: int(v * a))
+            capa = Image.new("RGBA", m.size, self.color + (0,))
+            capa.putalpha(m)
+            cuadro.alpha_composite(capa, (0, self.y0))
 
 
 class Brasas:
@@ -247,6 +281,7 @@ def main():
     fondo = preparar_imagen(ruta)
     BW, BH = fondo.size
     brasas = None
+    niebla = Niebla(*pintada["niebla"]) if pintada and "niebla" in pintada else None
     if pintada and "fuego" in pintada:
         fx, fy = pintada["fuego"]
         brasas = Brasas(fx * BW, fy * BH, BW)
@@ -284,6 +319,8 @@ def main():
         cy = min(max(cy, vh / 2), BH - vh / 2)
         cuadro = fondo.resize((W, H), Image.BILINEAR,
                               box=(cx - vw / 2, cy - vh / 2, cx + vw / 2, cy + vh / 2)).convert("RGBA")
+        if niebla:
+            niebla.dibujar(cuadro, t)
         if brasas:
             brasas.dibujar(cuadro, t, cx - vw / 2, cy - vh / 2, W / vw)
         cuadro = Image.alpha_composite(cuadro, sombra)
