@@ -61,7 +61,16 @@ PINTADAS = {"01": {"foco": (0.47, 0.52), "fuego": (0.635, 0.645)},
                 (0.3161, 0.3423, 0.0065, (225, 235, 255), "titila", 26.20),
                 (0.4749, 0.2909, 0.0065, (225, 235, 255), "titila", 26.80),
                 (0.6376, 0.2701, 0.0065, (225, 235, 255), "titila", 27.40),
-                (0.7063, 0.2448, 0.0065, (225, 235, 255), "titila", 28.00)]}}
+                (0.7063, 0.2448, 0.0065, (225, 235, 255), "titila", 28.00)]},
+            "10": {"foco": (0.5, 0.52), "tinte": 40.72, "brillos": [
+                (0.6270, 0.3385, 0.0045, (255, 40, 28), "late"),
+                (0.5979, 0.3415, 0.0035, (255, 40, 28), "late"),
+                (0.3968, 0.4167, 0.09, (255, 50, 50), "late"),
+                (0.3439, 0.5655, 0.12, (255, 50, 50), "late"),
+                (0.5159, 0.4315, 0.06, (255, 50, 50), "late"),
+                (0.5185, 0.5878, 0.06, (255, 170, 80), "fuego"),
+                (0.3968, 0.6548, 0.035, (255, 140, 70), "fuego", 53.92),
+                (0.3968, 0.6548, 0.008, (255, 230, 170), "late", 53.92)]}}
 
 
 class Brillos:
@@ -431,6 +440,7 @@ def main():
     subs = [(ENTRADA + fr[0], ENTRADA + fr[1], subtitulo(*fr[2:])) for fr in datos["frases"]]
     sombra = degradado_inferior()
     velo = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+    sangre = Image.new("RGBA", (W, H), (150, 10, 12, 255))
     fogonazo = Image.new("RGBA", (W, H), (255, 190, 110, 255))
 
     salida = RAIZ / "animacion" / "salida"
@@ -479,6 +489,11 @@ def main():
             d = t - ENTRADA - destello
             if -0.1 < d < 1.6:
                 cuadro = mezclar(cuadro, fogonazo, 0.55 * max(0, min(1, (d + 0.1) / 0.15)) * math.exp(-max(0, d) * 2.6))
+        tinte = pintada.get("tinte") if pintada else None
+        if tinte is not None:  # la imagen se tiñe de rojo, como si algo se apretara
+            d = t - ENTRADA - tinte
+            if -0.1 < d < 4:
+                cuadro = mezclar(cuadro, sangre, 0.32 * max(0, min(1, (d + 0.1) / 0.4)) * math.exp(-max(0, d) * 0.9))
         abismo = pintada.get("abismo") if pintada else None
         if abismo is not None:  # al caer al abismo, todo se hunde en negro
             cuadro = mezclar(cuadro, velo, 0.95 * suave((t - ENTRADA - abismo) / 1.8))
