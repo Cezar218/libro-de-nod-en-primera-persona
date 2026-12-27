@@ -65,6 +65,44 @@ def ficha(p):
       <div class="cita"><b>«</b>{p['cita']}<b>»</b></div><div class="libro">{p['libro']}</div></div>""", css)
 
 
+GRUPO = [  # x del centro de cada figura en la foto de grupo, de 0 a 1
+    ("LILITH", .286, "#b8c6dc"), ("CAÍN", .49, "#e0483f"), ("SET", .60, "#f0c472"), ("VLAD", .81, "#e8a868")]
+
+
+def grupo():
+    """La foto de los cuatro arriba, entera, y debajo los nombres y la saga."""
+    foto = (CARPETA / "originales" / "grupo.jpg").as_uri()
+    nombres = "".join(
+        f'<div class="n" style="left:{x * 100:.1f}%;color:{c}">{n}</div>' for n, x, c in GRUPO)
+    css = """
+    .foto { position: absolute; top: 0; left: 0; width: 1080px; height: 810px; background: url(%s) center / cover; }
+    .velo { position: absolute; top: 640px; left: 0; width: 1080px; height: 172px;
+            background: linear-gradient(to bottom, rgba(8,7,6,0), rgba(8,7,6,1)); }
+    .nombres { position: absolute; top: 772px; left: 0; width: 1080px; height: 40px; }
+    .n { position: absolute; transform: translateX(-50%%); font-family: Cinzel; font-weight: 600;
+         font-size: 30px; letter-spacing: 5px; text-shadow: 0 2px 10px #000; white-space: nowrap; }
+    .panel { position: absolute; top: 850px; left: 80px; right: 80px; }
+    .saga { font-family: Cinzel; font-size: 25px; letter-spacing: 9px; color: #b5ac98; }
+    .t { font-family: Cinzel; font-weight: 600; font-size: 58px; letter-spacing: 4px; margin-top: 8px; }
+    .s { font-size: 34px; font-style: italic; color: #cfc6b0; margin-top: 2px; }
+    .linea { width: 150px; height: 2px; background: #c42a25; margin: 26px 0 22px; }
+    .d { font-size: 29px; line-height: 1.4; color: #e9dfc9; }
+    .d b { font-weight: 400; font-family: Cinzel; font-size: 25px; letter-spacing: 2px; }
+    .libros { font-family: Cinzel; font-size: 19px; letter-spacing: 3px; color: #b5ac98; margin-top: 26px; line-height: 1.7; }
+    """ % foto
+    return ig.pagina(
+      f"""<div class="foto"></div><div class="velo"></div><div class="nombres">{nombres}</div>
+      <div class="panel"><div class="saga">SAGA DEL</div><div class="t">LIBRO DE NOD</div>
+      <div class="s">Diez mil años contados por quienes los vivieron</div><div class="linea"></div>
+      <div class="d">Antes de las ciudades, un hombre mató a su hermano. Desde entonces, cuatro voces
+      cuentan lo que la historia no escribió: <b style="color:#b8c6dc">LILITH</b>, la primera mujer, que salió del
+      jardín por su propio pie; <b style="color:#e0483f">CAÍN</b>, el padre de los que beben sangre;
+      <b style="color:#f0c472">SET</b>, el hermano que sigue cantando dentro de los suyos; y
+      <b style="color:#e8a868">VLAD DRĂCULEA</b>, que despertó en una ciudad que no está en ningún mapa.</div>
+      <div class="libros">1 · EL TERCER HIJO &nbsp; 2 · EL PRIMER HIJO DE LA NOCHE &nbsp; 3 · LA SANGRE DE SET<br>
+      PRÓXIMAMENTE · LA PRIMERA. MEMORIAS DE LILITH</div></div>""", css)
+
+
 if __name__ == "__main__":
     tmp = Path(tempfile.mkdtemp())
     trabajos = []
@@ -72,5 +110,8 @@ if __name__ == "__main__":
         h = tmp / f"{p['clave']}.html"
         h.write_text(ficha(p))
         trabajos.append(dict(html=str(h), out=str(CARPETA / f"{i:02d}-{p['clave']}.jpg"), w=1080, h=1440))
+    h = tmp / "grupo.html"
+    h.write_text(grupo())
+    trabajos.append(dict(html=str(h), out=str(CARPETA / "00-grupo.jpg"), w=1080, h=1440))
     (tmp / "j.json").write_text(json.dumps(trabajos))
     subprocess.run(["node", str(ig.RAIZ / "herramientas/capturar.js"), str(tmp / "j.json")], check=True)
