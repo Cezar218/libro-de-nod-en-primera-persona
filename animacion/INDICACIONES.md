@@ -66,3 +66,8 @@ Una imagen por capítulo, con el estilo de la imagen de la saga: pintura digital
 | 35 | La Tercera Ciudad | A cathedral-like data center under Arctic ice, endless rows of servers with tiny blue lights, a single blood-red rose lying on the polished floor |
 | 36 | La tierra se vuelve delgada | A cross-section of the earth beneath a modern city at night, all the red threads converging on Cain's sleeping face in a stone chamber, his eyes beginning to open, glowing red |
 | 37 | Epílogo. Nota de quien escribió | A tired nurse in scrubs writing in a hardcover notebook at a kitchen table at 3 a.m., in a small house in Cartagena de Indias, a faint red glow in the dark window behind her |
+
+## Montar la animación de un capítulo
+
+1. La voz del capítulo, con la voz del audiolibro, en `animacion/voz/NN.mp3`, y sus frases con los tiempos en `animacion/voz/NN.json` (ver `01.json`).
+2. `python3 herramientas/animar.py NN` crea `animacion/salida/NN.mp4`: vertical 1080 × 1920, 30 fps. Toma la imagen `animacion/imagenes/NN.jpg` y, si no existe, la lámina vectorial `ilustraciones/NN.jpg`. Con `--foco 0.4,0.6` se elige hacia dónde se acerca la cámara.

@@ -1,0 +1,250 @@
+#!/usr/bin/env python3
+"""Animación vertical (1080 x 1920, 30 fps) de un capítulo, para Reels, TikTok y Shorts.
+
+Uso: python3 herramientas/animar.py NN [--imagen RUTA] [--foco X,Y]
+  NN       número de capítulo (01 a 36; 00 prólogo, 37 epílogo)
+  --imagen la imagen del capítulo. Por defecto animacion/imagenes/NN.jpg y, si no
+           existe, la lámina vectorial ilustraciones/NN.jpg
+  --foco   punto hacia el que se acerca la cámara, en fracciones del ancho y el alto
+Necesita animacion/voz/NN.mp3 (la voz) y animacion/voz/NN.json (las frases con sus tiempos).
+Escribe animacion/salida/NN.mp4.
+
+Secuencia: título del capítulo, imagen con movimiento lento de cámara y subtítulos
+al ritmo de la voz, y cierre con el título del libro. Diseño de la saga: Cinzel en
+versalitas espaciadas, cursiva EB Garamond, línea roja, fondo negro.
+"""
+import argparse
+import json
+import re
+import subprocess
+import textwrap
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+RAIZ = Path(__file__).resolve().parent.parent
+FUENTES = RAIZ / "herramientas" / "fuentes"
+W, H, FPS = 1080, 1920, 30
+HUESO = (233, 223, 201)
+SEPIA = (170, 156, 134)
+ROJO = (196, 42, 37)
+ENTRADA = 3.0     # segundos de título antes de que empiece la voz
+CIERRE = 4.5      # segundos de cierre después de la voz
+FOCOS = {"01": (0.38, 0.62)}  # hacia dónde se acerca la cámara en cada lámina
+
+
+def fuente(nombre, tam):
+    return ImageFont.truetype(str(FUENTES / nombre), tam)
+
+
+CINZEL = "Cinzel-normal-400.ttf"
+CINZEL_B = "Cinzel-normal-600.ttf"
+GARAMOND = "EBGaramond-normal-400.ttf"
+GARAMOND_I = "EBGaramond-italic-400.ttf"
+
+
+def espaciado(draw, xy_centro, texto, f, color, sep):
+    """Texto centrado con letras espaciadas (como en la imagen de la saga)."""
+    anchos = [draw.textlength(c, font=f) for c in texto]
+    total = sum(anchos) + sep * (len(texto) - 1)
+    x = xy_centro[0] - total / 2
+    for c, a in zip(texto, anchos):
+        draw.text((x, xy_centro[1]), c, font=f, fill=color, anchor="ls")
+        x += a + sep
+
+
+def capa():
+    return Image.new("RGBA", (W, H), (0, 0, 0, 0))
+
+
+def con_sombra(lienzo, radio=10, fuerza=230):
+    """Añade debajo una sombra difusa negra para que el texto se lea sobre la imagen."""
+    a = lienzo.getchannel("A").filter(ImageFilter.GaussianBlur(radio))
+    sombra = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    sombra.putalpha(a.point(lambda v: min(255, v * fuerza // 100)))
+    return Image.alpha_composite(sombra, lienzo)
+
+
+def titulo_capitulo(num, titulo):
+    c = capa()
+    d = ImageDraw.Draw(c)
+    espaciado(d, (W / 2, 760), "EL PRIMER HIJO DE LA NOCHE", fuente(CINZEL, 34), SEPIA, 7)
+    rotulo = "PRÓLOGO" if num == "00" else "EPÍLOGO" if num == "37" else f"CAPÍTULO {int(num)}"
+    espaciado(d, (W / 2, 880), rotulo, fuente(CINZEL, 40), HUESO, 12)
+    f = fuente(CINZEL_B, 78)
+    lineas = textwrap.wrap(titulo.upper(), 18)
+    y = 1010
+    for linea in lineas:
+        d.text((W / 2, y), linea, font=f, fill=HUESO, anchor="ms")
+        y += 96
+    d.rectangle((W / 2 - 110, y - 40, W / 2 + 110, y - 37), fill=ROJO)
+    return con_sombra(c, 14)
+
+
+def subtitulo(texto):
+    c = capa()
+    d = ImageDraw.Draw(c)
+    f = fuente(GARAMOND, 54)
+    palabras, lineas, actual = texto.split(), [], ""
+    for p in palabras:
+        prueba = (actual + " " + p).strip()
+        if d.textlength(prueba, font=f) > 900 and actual:
+            lineas.append(actual)
+            actual = p
+        else:
+            actual = prueba
+    lineas.append(actual)
+    alto = 70
+    y = 1660 - alto * (len(lineas) - 1)
+    for linea in lineas:
+        d.text((W / 2, y), linea, font=f, fill=HUESO, anchor="ms")
+        y += alto
+    return con_sombra(c, 9, 300)
+
+
+def cabecera(num):
+    c = capa()
+    d = ImageDraw.Draw(c)
+    rotulo = "PRÓLOGO" if num == "00" else "EPÍLOGO" if num == "37" else f"CAPÍTULO {int(num)}"
+    espaciado(d, (W / 2, 140), rotulo, fuente(CINZEL, 30), HUESO, 9)
+    return con_sombra(c, 8, 250)
+
+
+def cierre():
+    c = capa()
+    d = ImageDraw.Draw(c)
+    f = fuente(CINZEL_B, 88)
+    d.text((W / 2, 800), "EL PRIMER HIJO", font=fuente(CINZEL, 58), fill=(207, 196, 171), anchor="ms")
+    d.text((W / 2, 910), "DE LA NOCHE", font=f, fill=HUESO, anchor="ms")
+    d.rectangle((W / 2 - 110, 965, W / 2 + 110, 968), fill=ROJO)
+    d.text((W / 2, 1050), "Memorias del primer padre", font=fuente(GARAMOND_I, 52), fill=(216, 205, 181), anchor="ms")
+    espaciado(d, (W / 2, 1210), "CESAR VELANDIA", fuente(CINZEL, 40), HUESO, 12)
+    d.text((W / 2, 1420), "Tapa blanda y Kindle", font=fuente(GARAMOND_I, 44), fill=SEPIA, anchor="ms")
+    espaciado(d, (W / 2, 1490), "YA DISPONIBLE EN AMAZON", fuente(CINZEL, 32), HUESO, 6)
+    return con_sombra(c, 12)
+
+
+def degradado_inferior():
+    """Oscurece el tercio inferior para los subtítulos, como el panel negro de la saga."""
+    g = Image.new("L", (1, H), 0)
+    for y in range(H):
+        t = max(0.0, (y - H * 0.62) / (H * 0.38))
+        g.putpixel((0, y), int(235 * min(1.0, t) ** 1.3))
+    negro = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+    negro.putalpha(g.resize((W, H)))
+    return negro
+
+
+def suave(t):
+    t = max(0.0, min(1.0, t))
+    return t * t * (3 - 2 * t)
+
+
+def opacidad(t, ini, fin, entra=0.35, sale=0.35):
+    if t < ini or t > fin + sale:
+        return 0.0
+    return min(suave((t - ini) / entra), 1.0 - suave((t - fin) / sale))
+
+
+def mezclar(base, lienzo, alfa):
+    if alfa <= 0.003:
+        return base
+    if alfa < 0.997:
+        lienzo = lienzo.copy()
+        lienzo.putalpha(lienzo.getchannel("A").point(lambda v: int(v * alfa)))
+    return Image.alpha_composite(base, lienzo)
+
+
+def preparar_imagen(ruta):
+    im = Image.open(ruta).convert("RGB")
+    if ruta.parent.name == "ilustraciones":  # quitar el marco de la lámina vectorial
+        m = round(im.width * 0.075)
+        im = im.crop((m, m, im.width - m, im.height - m))
+    # ventana 9:16 más grande que cabe en la imagen
+    if im.width / im.height > W / H:
+        w = round(im.height * W / H)
+        x = (im.width - w) // 2
+        im = im.crop((x, 0, x + w, im.height))
+    else:
+        h = round(im.width * H / W)
+        y = (im.height - h) // 2
+        im = im.crop((0, y, im.width, y + h))
+    return im.resize((round(W * 1.25), round(H * 1.25)), Image.LANCZOS)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("num")
+    ap.add_argument("--imagen")
+    ap.add_argument("--foco")
+    a = ap.parse_args()
+    num = f"{int(a.num):02d}"
+    ruta = Path(a.imagen) if a.imagen else RAIZ / "animacion" / "imagenes" / f"{num}.jpg"
+    if not ruta.exists():
+        ruta = RAIZ / "ilustraciones" / f"{num}.jpg"
+    foco = tuple(map(float, a.foco.split(","))) if a.foco else FOCOS.get(num, (0.5, 0.5))
+    voz = RAIZ / "animacion" / "voz" / f"{num}.mp3"
+    datos = json.loads((RAIZ / "animacion" / "voz" / f"{num}.json").read_text(encoding="utf-8"))
+    titulo = "Antes de despertar" if num == "00" else "Nota de quien escribió" if num == "37" else None
+    if titulo is None:
+        cap = next(p for p in sorted((RAIZ / "capitulos").glob(f"{num}-*.md")))
+        titulo = re.search(r"^## \d+\. (.+)$", cap.read_text(encoding="utf-8"), re.M).group(1)
+    dur_voz = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                    "-of", "csv=p=0", str(voz)], capture_output=True, text=True).stdout)
+    total = ENTRADA + dur_voz + CIERRE
+
+    fondo = preparar_imagen(ruta)
+    BW, BH = fondo.size
+    capas = {"titulo": titulo_capitulo(num, titulo), "cabecera": cabecera(num), "cierre": cierre()}
+    subs = [(ENTRADA + i, ENTRADA + f, subtitulo(t)) for i, f, t in datos["frases"]]
+    sombra = degradado_inferior()
+    velo = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+
+    salida = RAIZ / "animacion" / "salida"
+    salida.mkdir(parents=True, exist_ok=True)
+    mp4 = salida / f"{num}.mp4"
+    voz_ini = int(ENTRADA * 1000)
+    cmd = ["ffmpeg", "-y", "-loglevel", "error",
+           "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+           "-i", str(voz),
+           "-f", "lavfi", "-t", f"{total:.2f}", "-i", "anoisesrc=color=brown:amplitude=0.6:seed=5",
+           "-filter_complex",
+           f"[1:a]adelay={voz_ini}|{voz_ini},apad,atrim=0:{total:.2f}[v];"
+           f"[2:a]lowpass=f=260,volume=0.10,afade=t=in:d=2,afade=t=out:st={total - 2.5:.2f}:d=2.5[f];"
+           "[v][f]amix=inputs=2:duration=first:normalize=0,aresample=44100[a]",
+           "-map", "0:v", "-map", "[a]",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
+           "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(mp4)]
+    ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+
+    n = int(total * FPS)
+    for k in range(n):
+        t = k / FPS
+        p = suave(t / total)
+        z = 1.0 + 0.22 * p                     # acercamiento lento
+        vw, vh = BW / z, BH / z
+        cx = BW / 2 + (foco[0] - 0.5) * BW * 0.5 * p
+        cy = BH / 2 + (foco[1] - 0.5) * BH * 0.5 * p
+        cx = min(max(cx, vw / 2), BW - vw / 2)
+        cy = min(max(cy, vh / 2), BH - vh / 2)
+        cuadro = fondo.resize((W, H), Image.BILINEAR,
+                              box=(cx - vw / 2, cy - vh / 2, cx + vw / 2, cy + vh / 2)).convert("RGBA")
+        cuadro = Image.alpha_composite(cuadro, sombra)
+        # oscuro al principio (bajo el título) y al final (bajo el cierre)
+        oscuro = max(0.55 * (1 - suave((t - 1.8) / 1.6)),
+                     0.82 * suave((t - (ENTRADA + dur_voz + 0.4)) / 1.0))
+        cuadro = mezclar(cuadro, velo, oscuro)
+        cuadro = mezclar(cuadro, capas["titulo"], opacidad(t, 0.4, ENTRADA - 0.6, 0.8, 0.6))
+        cuadro = mezclar(cuadro, capas["cabecera"], opacidad(t, ENTRADA, ENTRADA + dur_voz, 0.8, 0.6) * 0.85)
+        for ini, fin, lienzo in subs:
+            cuadro = mezclar(cuadro, lienzo, opacidad(t, ini - 0.15, fin + 0.25, 0.25, 0.3))
+        cuadro = mezclar(cuadro, capas["cierre"], opacidad(t, ENTRADA + dur_voz + 0.9, total, 0.9, 0.1))
+        cuadro = mezclar(cuadro, velo, suave((t - (total - 0.6)) / 0.6))   # fundido final a negro
+        ff.stdin.write(cuadro.convert("RGB").tobytes())
+    ff.stdin.close()
+    ff.wait()
+    print(f"Listo: {mp4.relative_to(RAIZ)} ({total:.1f} s)")
+
+
+if __name__ == "__main__":
+    main()
