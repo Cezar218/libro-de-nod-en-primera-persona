@@ -16,6 +16,7 @@ versalitas espaciadas, cursiva EB Garamond, línea roja, fondo negro.
 import argparse
 import json
 import math
+import random
 import re
 import subprocess
 import textwrap
@@ -99,7 +100,9 @@ PINTADAS = {"01": {"foco": (0.47, 0.52), "fuego": (0.635, 0.645)},
             "15": {"foco": (0.5, 0.5), "niebla": (0.40, 0.62), "tinte": 75.44, "abismo": 76.6, "brillos": [
                 (0.4178, 0.1025, 0.09, (200, 215, 255), "late"),
                 (0.7556, 0.2675, 0.03, (255, 170, 80), "fuego"),
-                (0.5111, 0.5450, 0.025, (200, 40, 40), "late")]}}
+                (0.5111, 0.5450, 0.025, (200, 40, 40), "late")]},
+            "17": {"foco": (0.5, 0.35), "lluvia": True, "abismo": 48.36,
+                   "relampagos": [0.3, 11.0, 22.9, 34.7, 41.7]}}
 
 
 class Brillos:
@@ -179,6 +182,24 @@ class Humo:
             d.putalpha(d.getchannel("A").point(lambda v: int(v * alfa)))
             sx, sy = (px - x0) * esc, (py - y0) * esc
             cuadro.alpha_composite(d, (int(sx - d.width / 2), int(sy - d.height / 2)))
+
+
+class Lluvia:
+    """Trazos finos de lluvia oblicua que caen sobre toda la imagen."""
+
+    def __init__(self, n=420):
+        rnd = random.Random(17)
+        self.gotas = [(rnd.random(), rnd.random(), rnd.uniform(0.9, 1.4), rnd.uniform(30, 60), rnd.randint(40, 95))
+                      for _ in range(n)]
+
+    def dibujar(self, cuadro, t):
+        capa = Image.new("RGBA", cuadro.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(capa)
+        for x0, y0, v, largo, a in self.gotas:
+            y = ((y0 + t * v) % 1.0) * (H + 200) - 100
+            x = (x0 * (W + 300) - 150 + (y + 100) * 0.18) % (W + 300) - 150
+            d.line([(x, y), (x - largo * 0.18, y - largo)], fill=(205, 215, 230, a), width=2)
+        cuadro.alpha_composite(capa)
 
 
 class Petalos:
@@ -462,6 +483,7 @@ def main():
     rojo = pintada.get("rojo") if pintada else None
     tinte = Image.new("RGBA", (W, H), (150, 14, 10, 255))
     petalos = Petalos() if pintada and pintada.get("petalos") else None
+    lluvia = Lluvia() if pintada and pintada.get("lluvia") else None
     if pintada and "fuego" in pintada:
         fx, fy = pintada["fuego"]
         brasas = Brasas(fx * BW, fy * BH, BW)
@@ -471,6 +493,7 @@ def main():
     velo = Image.new("RGBA", (W, H), (0, 0, 0, 255))
     sangre = Image.new("RGBA", (W, H), (150, 10, 12, 255))
     fogonazo = Image.new("RGBA", (W, H), (255, 190, 110, 255))
+    relampago = Image.new("RGBA", (W, H), (225, 230, 255, 255))
 
     salida = RAIZ / "animacion" / "salida"
     salida.mkdir(parents=True, exist_ok=True)
@@ -507,6 +530,8 @@ def main():
             h.dibujar(cuadro, t, cx - vw / 2, cy - vh / 2, W / vw)
         if petalos:
             petalos.dibujar(cuadro, t)
+        if lluvia:
+            lluvia.dibujar(cuadro, t)
         if brillos:
             brillos.dibujar(cuadro, t, cx - vw / 2, cy - vh / 2, W / vw)
         if brasas:
@@ -518,6 +543,11 @@ def main():
             d = t - ENTRADA - destello
             if -0.1 < d < 1.6:
                 cuadro = mezclar(cuadro, fogonazo, 0.55 * max(0, min(1, (d + 0.1) / 0.15)) * math.exp(-max(0, d) * 2.6))
+        for r in (pintada.get("relampagos", []) if pintada else []):
+            d = t - ENTRADA - r  # relámpago: dos fogonazos blancos seguidos
+            if -0.05 < d < 1.2:
+                a = 0.42 * math.exp(-max(0, d) * 7) + 0.3 * math.exp(-max(0, d - 0.22) * 6) * (d > 0.22)
+                cuadro = mezclar(cuadro, relampago, a)
         tinte = pintada.get("tinte") if pintada else None
         if tinte is not None:  # la imagen se tiñe de rojo, como si algo se apretara
             d = t - ENTRADA - tinte
