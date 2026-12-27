@@ -41,9 +41,9 @@ Lo dicen los capítulos de *El primer hijo de la noche*:
 | Caín le debe algo y nunca dice qué. Ella quiere algo de él y él no dice qué. | cap. 36 |
 | Baba Yagá reapareció en los bosques rusos y se mueve hacia el sur, hacia la tumba de Caín. | SECUELA.md |
 
-## Decisiones que son tuyas
+## Decisiones del autor
 
-1. **Qué le debe Caín.** Mi propuesta: **una hija**. Lilith no puede tener hijos (está hecha de barro y de noche). La noche en que lo despertó, Caín le prometió que, cuando supiera sembrar su sangre, la primera semilla sería para los dos: una hija de ambos. Él aprendió a hacerlo (con los demonios, cap. 13) y la primera fue para él solo: Enoch. Baba Yagá fue el intento de Lilith de hacerse una hija sin él, y le salió una vieja que se ríe con risa de cuervo. Encaja con "¿qué me has dado tú?" y con que la deuda le quite el sueño.
+1. **Qué le debe Caín.** Decidido: **una hija**. Lilith no puede tener hijos (está hecha de barro y de noche). La noche en que lo despertó, Caín le prometió que, cuando supiera sembrar su sangre, la primera semilla sería para los dos: una hija de ambos. Él aprendió a hacerlo (con los demonios, cap. 13) y la primera fue para él solo: Enoch. Baba Yagá fue el intento de Lilith de hacerse una hija sin él, y le salió una vieja que se ríe con risa de cuervo. Encaja con "¿qué me has dado tú?" y con que la deuda le quite el sueño.
    Otras opciones: que volviera algún día, como ella nunca volvió con Adán; o que dijera su nombre delante del que está en lo alto.
 2. **Qué quiere ahora.** Si aceptas la hija: que Caín, al despertar en 2030, siembre por fin esa semilla. Y que la tercera noche de los Trece le sirva a ella y no a Iván.
 3. **Dónde termina.** Propongo que acabe en la víspera de 2030, con Lilith en camino hacia la tumba y Baba Yagá llegando por el norte, sin contar el encuentro, que queda para la secuela de Caín.
@@ -80,7 +80,7 @@ Fechas aproximadas en lo legendario; exactas en lo histórico.
 | 1970–1999 | Las mujeres la reclaman: una revista, un festival de música. Por primera vez la llaman con cariño. No sabe qué hacer con eso. | Revista *Lilith* (1976); Lilith Fair (1997–1999) |
 | 2020 | Siente subir el humo del trigo de los Trece. Empieza a tocar el sueño de los jóvenes de todas las casas: les lava los pies, como a Caín las manos. Olga sonríe. | caps. 34–36 |
 | 2025–2026 | Lee el libro de Caín mientras la enfermera de Cartagena lo escribe. Decide contestar. | epílogo de Caín |
-| Víspera de 2030 | Sale de la roca negra por primera vez en diez mil años y camina hacia el este del jardín, hacia la tumba. Por el norte baja la vieja del bosque de álamos. | — |
+| Víspera de 2030 | Deja la roca negra y camina hacia el este del jardín, hacia la tumba. Por el norte baja la vieja del bosque de álamos. | — |
 
 ## Índice provisional (unos 30 capítulos, como los otros libros)
 
