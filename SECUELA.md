@@ -2,6 +2,13 @@
 
 La segunda parte empieza cuando Caín despierta en 2030. Aquí se guarda lo que no cabe en la primera, para no alargarla con capítulos nuevos.
 
+## Personajes que participan (decisión del autor)
+
+- **Caín**, que despierta.
+- **Lilith**, que viene a cobrar la deuda. Se basa en las leyendas de dominio público, como en la primera parte.
+- **Set**, el tercer hijo de Adán y Eva según el Génesis, y su línea, «la otra red». Es el Set bíblico, no el dios egipcio.
+- **Vlad III de Valaquia**, para resolver si murió en 1476 o lo convirtieron. Es el personaje histórico, sin relación con la casa de Vladímir.
+
 ## Hilos abiertos en la primera parte
 
 - **La deuda con Lilith.** Caín nunca le pagó lo que le debía, y ella vendrá a cobrarla.
