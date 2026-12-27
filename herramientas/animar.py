@@ -31,6 +31,52 @@ ROJO = (196, 42, 37)
 ENTRADA = 3.0     # segundos de título antes de que empiece la voz
 CIERRE = 4.5      # segundos de cierre después de la voz
 FOCOS = {"01": (0.38, 0.62)}  # hacia dónde se acerca la cámara en cada lámina
+# en las imágenes de animacion/imagenes: foco de cámara y posición de la hoguera
+# (fracciones del ancho y el alto), para las brasas y el parpadeo del fuego
+PINTADAS = {"01": {"foco": (0.47, 0.52), "fuego": (0.635, 0.645)}}
+
+
+class Brasas:
+    """Chispas que suben de una hoguera y luz que parpadea, en coordenadas de la imagen."""
+
+    def __init__(self, x, y, ancho, n=90, semilla=7):
+        import random
+        r = random.Random(semilla)
+        self.x, self.y, self.ancho = x, y, ancho
+        self.p = [(r.uniform(0, 40), r.uniform(1.8, 3.8), r.uniform(-0.5, 0.5) * ancho * 0.05,
+                   r.uniform(0.09, 0.2) * ancho, r.uniform(0, 6.28), r.uniform(1.5, 3.2),
+                   r.choice([(255, 196, 92), (255, 150, 60), (255, 222, 150)])) for _ in range(n)]
+        g = Image.new("L", (400, 400), 0)
+        d = ImageDraw.Draw(g)
+        for k in range(200, 0, -4):
+            d.ellipse((200 - k, 200 - k, 200 + k, 200 + k), fill=int(255 * (1 - k / 200) ** 1.8))
+        self.halo = g
+
+    def dibujar(self, cuadro, t, x0, y0, esc):
+        import math
+        # luz del fuego que parpadea
+        f = 0.5 + 0.25 * math.sin(t * 9.1) + 0.15 * math.sin(t * 23.7 + 1) + 0.1 * math.sin(t * 4.3)
+        lado = int(self.ancho * 0.55 * esc)
+        halo = self.halo.resize((lado, lado)).point(lambda v: int(v * (0.10 + 0.16 * f)))
+        luz = Image.new("RGBA", (lado, lado), (255, 150, 60, 0))
+        luz.putalpha(halo)
+        cx, cy = (self.x - x0) * esc, (self.y - y0) * esc
+        cuadro.alpha_composite(luz, (int(cx - lado / 2), int(cy - lado / 2)))
+        capa = Image.new("RGBA", cuadro.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(capa)
+        for nace, vida, deriva, sube, fase, tam, color in self.p:
+            edad = (t - nace) % (vida + 1.2)
+            if edad > vida:
+                continue
+            u = edad / vida
+            px = self.x + deriva * u * 6 + math.sin(fase + edad * 2.4) * self.ancho * 0.012
+            py = self.y - sube * u * 2.2
+            sx, sy = (px - x0) * esc, (py - y0) * esc
+            a = int(255 * (1 - u) ** 1.4 * min(1, edad * 4))
+            rr = tam * esc ** 0.5 * (1 - 0.5 * u)
+            d.ellipse((sx - rr * 2.2, sy - rr * 2.2, sx + rr * 2.2, sy + rr * 2.2), fill=color + (a // 5,))
+            d.ellipse((sx - rr, sy - rr, sx + rr, sy + rr), fill=color + (a,))
+        cuadro.alpha_composite(capa)
 
 
 def fuente(nombre, tam):
@@ -169,7 +215,10 @@ def preparar_imagen(ruta):
         h = round(im.width * H / W)
         y = (im.height - h) // 2
         im = im.crop((0, y, im.width, y + h))
-    return im.resize((round(W * 1.25), round(H * 1.25)), Image.LANCZOS)
+    grande = im.resize((round(W * 1.25), round(H * 1.25)), Image.LANCZOS)
+    if im.width < grande.width:  # imagen pequeña: recuperar algo de nitidez al ampliar
+        grande = grande.filter(ImageFilter.UnsharpMask(radius=2, percent=70, threshold=2))
+    return grande
 
 
 def main():
@@ -182,7 +231,9 @@ def main():
     ruta = Path(a.imagen) if a.imagen else RAIZ / "animacion" / "imagenes" / f"{num}.jpg"
     if not ruta.exists():
         ruta = RAIZ / "ilustraciones" / f"{num}.jpg"
-    foco = tuple(map(float, a.foco.split(","))) if a.foco else FOCOS.get(num, (0.5, 0.5))
+    pintada = ruta.parent.name != "ilustraciones" and PINTADAS.get(num, {})
+    foco = tuple(map(float, a.foco.split(","))) if a.foco else \
+        (pintada or {}).get("foco") or FOCOS.get(num, (0.5, 0.5))
     voz = RAIZ / "animacion" / "voz" / f"{num}.mp3"
     datos = json.loads((RAIZ / "animacion" / "voz" / f"{num}.json").read_text(encoding="utf-8"))
     titulo = "Antes de despertar" if num == "00" else "Nota de quien escribió" if num == "37" else None
@@ -195,6 +246,10 @@ def main():
 
     fondo = preparar_imagen(ruta)
     BW, BH = fondo.size
+    brasas = None
+    if pintada and "fuego" in pintada:
+        fx, fy = pintada["fuego"]
+        brasas = Brasas(fx * BW, fy * BH, BW)
     capas = {"titulo": titulo_capitulo(num, titulo), "cabecera": cabecera(num), "cierre": cierre()}
     subs = [(ENTRADA + i, ENTRADA + f, subtitulo(t)) for i, f, t in datos["frases"]]
     sombra = degradado_inferior()
@@ -229,6 +284,8 @@ def main():
         cy = min(max(cy, vh / 2), BH - vh / 2)
         cuadro = fondo.resize((W, H), Image.BILINEAR,
                               box=(cx - vw / 2, cy - vh / 2, cx + vw / 2, cy + vh / 2)).convert("RGBA")
+        if brasas:
+            brasas.dibujar(cuadro, t, cx - vw / 2, cy - vh / 2, W / vw)
         cuadro = Image.alpha_composite(cuadro, sombra)
         # oscuro al principio (bajo el título) y al final (bajo el cierre)
         oscuro = max(0.55 * (1 - suave((t - 1.8) / 1.6)),
