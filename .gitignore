@@ -1,2 +1,4 @@
 salida/
 .env
+animacion/voz/*.mp3
+animacion/salida/
