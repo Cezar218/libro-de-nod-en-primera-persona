@@ -45,11 +45,9 @@ def main():
     im = Image.open(DIR / "cuatro.jpg").convert("RGB")
     im = im.resize((W, round(im.height * W / im.width)), Image.LANCZOS).crop((0, 0, W, H)).convert("RGBA")
     im = Image.alpha_composite(im, degradado(H * 0.70, H * 0.93, 245))          # suelo oscuro para el título
-    im = Image.alpha_composite(im, degradado(H * 0.90, H * 1.0, 170, True))     # un poco de sombra arriba
 
     texto = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(texto)
-    espaciado(d, W / 2, 150, "CESAR VELANDIA", fuente("Cinzel-normal-400.ttf", 54), HUESO, 16)
     d.text((W / 2, 2105), "EL PRIMER HIJO", font=fuente("Cinzel-normal-400.ttf", 92), fill=(214, 203, 178), anchor="ms")
     d.text((W / 2, 2250), "DE LA NOCHE", font=fuente("Cinzel-normal-600.ttf", 140), fill=HUESO, anchor="ms")
     d.rectangle((W / 2 - 150, 2300, W / 2 + 150, 2305), fill=ROJO)
