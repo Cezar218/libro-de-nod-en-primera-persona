@@ -50,7 +50,7 @@ Caín no lo sabe, pero va a despertar dentro de poco, y cuando abra los ojos ten
 
 Yo sí lo he decidido.
 
-Hace dos mil quinientos años le dije que lo esperaba. Le he esperado. Ahora tengo a los jóvenes de todas sus casas soñando conmigo, y a una de sus nietas, la de la serpiente, sonriendo en sueños en una cueva sobre el mar. A los jóvenes no les hago daño. Les lavo los pies. Es lo que hace una madre con un hijo que vuelve de lejos, y la mayoría de ellos no ha tenido nunca una madre que se lo hiciera. Caín se encargó de eso.
+Hace mil quinientos años le dije que lo esperaba. Le he esperado. Ahora tengo a los jóvenes de todas sus casas soñando conmigo, y a una de sus nietas, la de la serpiente, sonriendo en sueños en una cueva sobre el mar. A los jóvenes no les hago daño. Les lavo los pies. Es lo que hace una madre con un hijo que vuelve de lejos, y la mayoría de ellos no ha tenido nunca una madre que se lo hiciera. Caín se encargó de eso.
 
 Por eso escribo. No para que me perdonéis, que no me hace falta. Ni para que me entendáis, que no os lo pido. Escribo porque durante cuatro mil años han escrito de mí los que me tenían miedo, y una vez, al final, quiero que esté escrito como fue.
 

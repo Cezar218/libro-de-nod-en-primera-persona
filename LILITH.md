@@ -36,7 +36,7 @@ Lo dicen los capítulos de *El primer hijo de la noche*:
 | Le puso cadenas de voluntad porque iba demasiado deprisa. Él fingió obedecer, las rompió y huyó al norte. Se llevó su cuenco de barro. | cap. 10 |
 | Mandó ecos (cosas hechas con un pedazo de su voluntad) a buscarlo durante siglos. Uno lo encontró en la estepa: "Te di la noche. Te di el poder. Te di mi sangre. ¿Qué me has dado tú?" | cap. 11 |
 | Baba Yagá fue un encargo suyo: la vieja que ató a Caín con su sangre y le dio el poder de atar a Zillah. "No sé si era venganza. No sé si era una lección." Caín la dejó clavada con una estaca de álamo. | caps. 15–16 |
-| Hace dos mil quinientos años le habló por un hilo fino que viene del desierto: "No vengo a cobrar todavía. Leo los cuencos que escriben los hombres contra mí, y me río. Te espero." | cap. 24 |
+| Hace unos mil quinientos años, en la época de los cuencos, le habló por un hilo fino que viene del desierto: "No vengo a cobrar todavía. Leo los cuencos que escriben los hombres contra mí, y me río. Te espero." | cap. 24 |
 | Desde 2020 su hilo ya toca a los demás: Olga sonríe en sueños; los jóvenes de casi todas las casas sueñan con una mujer que les lava los pies. "Creo que ya no me espera. Creo que viene." | caps. 34, 36 |
 | Caín le debe algo y nunca dice qué. Ella quiere algo de él y él no dice qué. | cap. 36 |
 | Baba Yagá reapareció en los bosques rusos y se mueve hacia el sur, hacia la tumba de Caín. | SECUELA.md |
