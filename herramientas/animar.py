@@ -48,7 +48,11 @@ PINTADAS = {"01": {"foco": (0.47, 0.52), "fuego": (0.635, 0.645)},
             "07": {"foco": (0.52, 0.45), "abismo": 40.48, "brillos": [
                 (0.6667, 0.3318, 0.0045, (255, 40, 28), "late"),
                 (0.636, 0.335, 0.0030, (255, 40, 28), "late"),
-                (0.557, 0.578, 0.055, (255, 176, 90), "fuego")]}}
+                (0.557, 0.578, 0.055, (255, 176, 90), "fuego")]},
+            "08": {"foco": (0.5, 0.45), "fuego": (0.5, 0.42), "destello": 40.16, "abismo": 40.9, "brillos": [
+                (0.18, 0.17, 0.16, (255, 150, 60), "late"),
+                (0.82, 0.17, 0.16, (255, 150, 60), "late"),
+                (0.07, 0.62, 0.05, (255, 220, 160), "fuego")]}}
 
 
 class Brillos:
@@ -411,6 +415,7 @@ def main():
     subs = [(ENTRADA + fr[0], ENTRADA + fr[1], subtitulo(*fr[2:])) for fr in datos["frases"]]
     sombra = degradado_inferior()
     velo = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+    fogonazo = Image.new("RGBA", (W, H), (255, 190, 110, 255))
 
     salida = RAIZ / "animacion" / "salida"
     salida.mkdir(parents=True, exist_ok=True)
@@ -453,6 +458,11 @@ def main():
             brasas.dibujar(cuadro, t, cx - vw / 2, cy - vh / 2, W / vw)
         if apagar:  # la luz se va acabando mientras habla
             cuadro = mezclar(cuadro, velo, apagar * suave((t - ENTRADA) / dur_voz) ** 1.3)
+        destello = pintada.get("destello") if pintada else None
+        if destello is not None:  # un fogonazo de fuego en la maldición
+            d = t - ENTRADA - destello
+            if -0.1 < d < 1.6:
+                cuadro = mezclar(cuadro, fogonazo, 0.55 * max(0, min(1, (d + 0.1) / 0.15)) * math.exp(-max(0, d) * 2.6))
         abismo = pintada.get("abismo") if pintada else None
         if abismo is not None:  # al caer al abismo, todo se hunde en negro
             cuadro = mezclar(cuadro, velo, 0.95 * suave((t - ENTRADA - abismo) / 1.8))
