@@ -158,15 +158,17 @@ Me la leyó en voz alta. Muy bajito. Para que no se despertara la madre. Para qu
 
 Os voy a explicar lo que oí, porque vosotros oís una palabra y yo oí dos, y las dos al mismo tiempo, y todavía, mientras os lo cuento, las oigo las dos.
 
-La tarde roja, cuando el que está en lo alto bajó a mi campo y me preguntó dónde estaba mi hermano, yo le contesté con otra pregunta. Vuestros libros santos la tienen apuntada, palabra por palabra, desde hace tres mil años: *No sé. ¿Soy yo acaso el guarda de mi hermano?*
+Vuestros libros santos cuentan que, la tarde roja, el que está en lo alto bajó a mi campo y me preguntó dónde estaba mi hermano, y que yo le contesté con otra pregunta. La tienen apuntada, palabra por palabra, desde hace tres mil años: *No sé. ¿Soy yo acaso el guarda de mi hermano?*
 
-Lo dije con rabia. Con la sangre de Abel todavía en las manos. Fue la primera mentira que se dijo en el mundo, y la dije yo, y la dije con una pregunta para que no pareciera mentira.
+No fue así. Ya os lo conté en el primer libro. Nadie me preguntó nada. Mi padre me maldijo con una voz que no era del todo suya, mi madre se dio la vuelta sin mirarme, y yo, con las manos rojas hasta los codos, solo supe decir que tenía miedo.
 
-Diez mil años después, el hermano que nació en lugar del otro me contestaba.
+Pero esos libros no los escribí yo. Los escribieron los hijos de Set, que aprendieron la historia de boca de sus padres, que la aprendieron de Set, que la aprendió de los suyos, que no estaban allí. Y en algún punto de esa cadena alguien me puso en la boca aquella pregunta. La pregunta que, según la familia de la luz, hizo el primer asesino. La que se repite desde hace tres mil años en todas las iglesias para decir lo que es un hombre que no quiere responder de su hermano.
+
+Diez mil años después, el hermano que nació en lugar del otro me contestaba a la pregunta que su propia gente me había puesto en la boca.
 
 *Guarda.*
 
-Que sí. Que lo era. Que el guarda de mi hermano era yo, y siempre lo había sido, y que por eso me preguntaron, y que por eso mi pregunta era una mentira.
+Que sí. Que lo era. Que el guarda de mi hermano era yo, y siempre lo había sido, aunque no lo hubiera preguntado nunca.
 
 Eso fue lo primero que oí. Me cayó encima como la tierra del Ararat, con todo su peso.
 
