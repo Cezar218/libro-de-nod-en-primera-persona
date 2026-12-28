@@ -18,14 +18,14 @@ La segunda parte empieza cuando Caín despierta en 2030. Aquí se guarda lo que 
    - Set: su línea se apaga (la rama negra del árbol).
    - Vlad: su inmortalidad prestada necesita sostenerse.
    - La hija es la clave para que cada uno perdure, y por eso todos la necesitan.
-3. **Caín y Lilith se quedan juntos, pero nunca se dice.** Lo que empieza como alianza temporal se mantiene; el libro lo muestra con gestos, sin declararlo.
+3. **Caín y Lilith terminan juntos sin haberlo planeado.** Siempre se desconfían; la alianza es solo de conveniencia y ninguno busca otra cosa. Pero al final, sin que ninguno lo haya buscado, terminan juntos.
 
 ## Las dos alianzas (idea del autor)
 
 **Caín y Lilith, vampiro y bruja: una alianza temporal.**
 - Caín despierta débil y sus hijos lo sienten por los hilos de la sangre; Lilith sabe esconderlo de ellos con su magia.
 - A cambio, ella exige el pago de la deuda. No dice qué es hasta el final.
-- Se conocen desde las cadenas del capítulo 10 y ninguno se fía del otro. La alianza dura mientras se necesiten.
+- Se conocen desde las cadenas del capítulo 10 y ninguno se fía del otro. La alianza debía durar solo mientras se necesitaran, pero termina uniéndolos.
 - Caín pone la noche y la sangre; Lilith, la brujería, los sueños y la mujer de la roca negra que ya toca a los jóvenes de las casas.
 
 **Set y Vlad, dos inmortales sin sangre de Caín.**
