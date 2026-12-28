@@ -20,12 +20,32 @@ Caín y Lilith nunca se fían el uno del otro, y al final terminan juntos sin ha
 |---|---|---|
 | **Caín** | El primer padre de la noche, recién despierto | Que su linaje no se apague en un mundo lleno de ojos |
 | **Lilith** | La señora de la roca negra, la bruja | Una heredera que no dependa de nadie |
-| **Set** | El tercer hijo de Adán y Eva; no bebe sangre, vive por otra vía; centro de «la otra red» | Su línea se apaga (la rama negra del árbol) |
-| **Vlad III** | Inmortal de una tercera clase: ni de la noche ni mortal; la gente de Set se llevó su cuerpo en 1476 | Su vida es prestada por Set y necesita sostenerse |
+| **Set** | El tercer hijo de Adán y Eva; no bebe sangre, vive por otra vía; centro de «la otra red». Ha recorrido culturas y épocas sembrando su línea y su saber (ver abajo) | Su línea se apaga (la rama negra del árbol) |
+| **Vlad III** | Inmortal de una tercera clase: ni de la noche ni mortal; la gente de Set se llevó su cuerpo en 1476. Desde entonces ha vivido en otras cortes y otros siglos (ver abajo) | Su vida es prestada por Set y necesita sostenerse |
 | **Eresh** | La hija de Caín y Lilith (en sumerio, «reina, señora»). Tiene todos los poderes de su padre y de su madre, potenciados y sin ataduras: ninguna cadena, ningún hilo ni ninguna maldición la sujeta | Ser ella misma, sin pertenecer a ninguno |
 | **La enfermera de Cartagena** | La que transcribió el primer libro; de la línea de Set, con una gota de la sangre de Caín. Papel secundario en la casa de Set, pero neutral: no toma partido | Seguir siendo ella misma, entre los dos linajes |
 | **El hombre sin hilo** | El enviado de Set. Caín lo busca desde Kítezh (1238) sin saber a quién sirve | |
 | **Las casas** | Iván, Natasha, Dmitri, Tatiana y las demás, ante la tercera noche | |
+
+## Set y Vlad a través de las épocas
+
+Como Lilith, los dos han viajado e influido en culturas distintas. Se apoya en tradiciones y hechos reales; lo inventado es solo su mano detrás.
+
+**Set** (no bebe sangre: vive por la bendición, y su línea está en toda la humanidad, porque de él desciende Noé).
+- **Las dos columnas.** Según Flavio Josefo (*Antigüedades judías*, I, 2), los descendientes de Set grabaron su saber del cielo en dos columnas, una de ladrillo y otra de piedra, para que sobreviviera al agua y al fuego. Set las mandó levantar.
+- **El árbol de la cruz.** En la *Vida de Adán y Eva* y en la *Leyenda dorada* (siglo XIII), Set vuelve al paraíso a pedir el aceite de la misericordia y recibe unas semillas o una rama que planta en la tumba de Adán; de ese árbol saldría la madera de la cruz.
+- **Los setianos.** Los gnósticos de los siglos II a IV se llamaron hijos de Set. Sus textos (*Las tres estelas de Set*, *El segundo tratado del gran Set*) aparecieron en 1945 en Nag Hammadi, Egipto.
+- **Shith.** En el islam es un profeta; su tumba se venera en Nabi Shit, en el valle de la Becá, en el Líbano. Los mandeos, en Irak, lo llaman Shitil.
+- **Su manera de influir:** no manda ni bebe; guarda saber, funda linajes, deja escrito. Es lo contrario de Caín.
+
+**Vlad III** (inmortal desde 1476, por la gente de Set).
+- **La tumba vacía.** En las excavaciones de 1933 en el monasterio de Snagov, la tumba que la tradición le atribuía apareció vacía. Otra tradición lo sitúa en el monasterio de Comana.
+- **Nápoles.** Una teoría moderna afirma que vivió o está enterrado en Santa Maria la Nova, en Nápoles; en el libro, vivió allí con otro nombre.
+- **Viena, 1683.** Ve desde las murallas cómo se rompe el segundo asedio otomano.
+- **1877.** Rumanía se declara independiente del Imperio otomano: lo que él no logró en vida.
+- **1897.** Lee en Londres la novela que lo convierte en monstruo, y no se lo perdona a nadie. (Solo como hecho histórico; el libro no usa el personaje de la novela.)
+- **1976 y 1989.** El régimen de Ceaușescu celebra los 500 años de su muerte como héroe nacional; trece años después, ve caer ese régimen en Bucarest.
+- **Regla:** como dice la biblia del primer libro, los crímenes humanos no se atribuyen a los inmortales. Vlad mira, aconseja o se aparta; las guerras las hacen los hombres.
 
 ## Reglas
 
@@ -53,8 +73,8 @@ Lilith lleva diez mil años esperando junto al fuego. Esta noche siente que la t
 6. **La promesa** (L). Lilith cuenta, al lector y no a Caín, la noche de su despertar, cuando ella lo enseñaba en la roca negra: él le prometió una hija a cambio de abrirle los ojos a la noche. La promesa que rompió al huir.
 
 ### Libro segundo. La otra red
-7. **El hermano que nunca vi** (C). Caín siente por primera vez de verdad la red de Set y lo que en su centro «se ha dado la vuelta».
-8. **Snagov, 1476** (C). Lo que de verdad le pasó a Vlad: la cabeza que fue a Constantinopla, la tumba vacía, la gente de Set en la isla del lago.
+7. **El hermano que nunca vi** (C). Caín siente por primera vez de verdad la red de Set y lo que en su centro «se ha dado la vuelta». Descubre que, mientras él dormía, Set no dormía: su mano está en las dos columnas, en el árbol de la cruz, en los textos de Nag Hammadi y en la tumba del Líbano.
+8. **Snagov, 1476** (C). Lo que de verdad le pasó a Vlad: la cabeza que fue a Constantinopla, la tumba vacía de Snagov, la gente de Set en la isla del lago. Después, sus siglos: Nápoles, Viena en 1683, la Rumanía de 1877, el culto de 1976 y la revolución de 1989.
 9. **El príncipe que no se dejó atar** (C). Vlad en 2030. La alianza de los dos inmortales: Set le da la vida y Vlad le da la guerra.
 10. **La enfermera** (L). Lilith vigila Cartagena y descubre de qué línea viene de verdad la mujer que transcribió el primer libro, y que, aunque pertenece a la casa de Set, no sirve a nadie.
 11. **La palabra del papel doblado** (C). La palabra que la enfermera guardó en la funda del teléfono no era de Caín: era de Set. Ella la entrega sin tomar partido.
@@ -72,7 +92,7 @@ Lilith lleva diez mil años esperando junto al fuego. Esta noche siente que la t
 19. **El hombre sin hilo** (C). Caín encuentra por fin al hombre que busca desde Kítezh, en 1238, y descubre que es el enviado de Set.
 20. **Baba Yagá vuelve del norte** (L). La vieja del bosque llega al sur con lo que Lilith le encargó hace milenios.
 21. **La guerra que Set no sabe hacer** (C). Vlad mueve sus piezas contra las casas, a la manera de un príncipe del siglo XV en un mundo de satélites.
-22. **La rama negra** (C). Por qué se apaga la línea de Set, y por qué eso también amenaza a los humanos.
+22. **La rama negra** (C). Por qué se apaga la línea de Set después de tantos siglos de influencia, y por qué eso también amenaza a los humanos.
 23. **Casi una traición** (L). Lilith y Caín, a punto de venderse el uno al otro. No lo hacen, y ninguno sabe explicar por qué.
 
 ### Libro quinto. Eresh (2031)

@@ -23,6 +23,7 @@ La segunda parte empieza cuando Caín despierta en 2030. Aquí se guarda lo que 
 5. **La enfermera de Cartagena está ligada a Set** más que a Caín. Propuesta: su familia viene de la línea de Set y la gota de sangre de Caín es secundaria; el «hombre sin hilo» que se movió en un hospital de noche puede ser un enviado de Set que la vigila; y ella, enfermera, podría ser quien asista el nacimiento de la hija en 2031.
 6. **Narradores.** Caín narra por defecto, en primera persona, como en el primer libro. Lilith toma la voz cuando convenga (por ejemplo, lo que Caín no puede saber o no quiere contar: la deuda, la brujería, Eresh). Cada capítulo lo cuenta uno solo de los dos.
 7. **Título, promesa, poderes, tumba y enfermera.** Título: *La unión de los linajes*. Caín prometió la hija en su despertar. Eresh tiene todos los poderes de sus padres, potenciados y sin ataduras. El hombre sin hilo es el enviado de Set. La tumba de Caín está en el monte Ararat. La enfermera tiene un papel secundario en la casa de Set, pero es neutral.
+8. **Lilith, Set y Vlad viajaron por culturas y épocas** e influyeron en ellas mientras Caín dormía. Detalle en `BIBLIA-SECUELA.md`.
 
 ## Las dos alianzas (idea del autor)
 
