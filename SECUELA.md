@@ -20,6 +20,7 @@ La segunda parte empieza cuando Caín despierta en 2030. Aquí se guarda lo que 
    - La hija es la clave para que cada uno perdure, y por eso todos la necesitan.
 3. **Caín y Lilith terminan juntos sin haberlo planeado.** Siempre se desconfían; la alianza es solo de conveniencia y ninguno busca otra cosa. Pero al final, sin que ninguno lo haya buscado, terminan juntos.
 4. **La hija nace en 2030**, la noche de la tercera ofrenda. Su nombre debe mostrar poder e independencia (por decidir).
+5. **La enfermera de Cartagena está ligada a Set** más que a Caín. Propuesta: su familia viene de la línea de Set y la gota de sangre de Caín es secundaria; el «hombre sin hilo» que se movió en un hospital de noche puede ser un enviado de Set que la vigila; y ella, enfermera, podría ser quien asista el nacimiento de la hija en 2030.
 
 ## Las dos alianzas (idea del autor)
 
