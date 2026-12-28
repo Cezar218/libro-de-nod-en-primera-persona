@@ -113,3 +113,4 @@ La enfermera de Cartagena, otra vez con su propia voz, como en el primer libro: 
 - **El hombre sin hilo:** el enviado de Set.
 - **La tumba de Caín:** el monte Ararat.
 - **La enfermera:** papel secundario en la casa de Set, pero neutral. Narra el epílogo como testigo.
+- **El don de Baba Yagá:** guardó por encargo de Lilith «lo que desata» y se lo dio a Eresh antes de nacer. Ninguna sangre puede atarla, y puede soltar lo atado, incluida la sentencia *Guarda* que pesa sobre Caín.
