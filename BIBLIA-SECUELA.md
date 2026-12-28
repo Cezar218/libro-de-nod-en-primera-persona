@@ -35,6 +35,8 @@ Caín y Lilith nunca se fían el uno del otro, y al final terminan juntos sin ha
 - **Narradores.** Caín narra por defecto, en primera persona y con la voz de las memorias del primer libro. Lilith toma la voz en lo que Caín no puede saber o no quiere contar: la deuda, la brujería, el embarazo, lo que siente por él. Cada capítulo lo narra uno solo; los de Lilith llevan bajo el título la línea *Habla Lilith*.
 - **Extensión.** Unas 80.000 palabras: prólogo, 28 capítulos de 2.700 a 2.900 palabras y epílogo.
 
+Los capítulos escritos están en [`secuela/capitulos/`](secuela/capitulos/).
+
 ## Estructura (28 capítulos)
 
 C = narra Caín · L = narra Lilith
