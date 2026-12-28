@@ -19,6 +19,7 @@ La segunda parte empieza cuando Caín despierta en 2030. Aquí se guarda lo que 
    - Vlad: su inmortalidad prestada necesita sostenerse.
    - La hija es la clave para que cada uno perdure, y por eso todos la necesitan.
 3. **Caín y Lilith terminan juntos sin haberlo planeado.** Siempre se desconfían; la alianza es solo de conveniencia y ninguno busca otra cosa. Pero al final, sin que ninguno lo haya buscado, terminan juntos.
+4. **La hija nace en 2030**, la noche de la tercera ofrenda. Su nombre debe mostrar poder e independencia (por decidir).
 
 ## Las dos alianzas (idea del autor)
 
