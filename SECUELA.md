@@ -9,6 +9,17 @@ La segunda parte empieza cuando Caín despierta en 2030. Aquí se guarda lo que 
 - **Set**, el tercer hijo de Adán y Eva según el Génesis, y su línea, «la otra red». Es el Set bíblico, no el dios egipcio.
 - **Vlad III de Valaquia**, para resolver si murió en 1476 o lo convirtieron. Es el personaje histórico, sin relación con la casa de Vladímir.
 
+## Decisiones del autor
+
+1. **La deuda de Lilith es una hija prometida.** Caín le prometió una hija de los dos, que unirá su linaje de la noche y la brujería de Lilith. Será la criatura más poderosa que haya existido.
+2. **No hay villano.** Cada uno actúa por la necesidad de perdurar:
+   - Caín: la tierra se adelgaza, el mundo está lleno de ojos y su linaje se debilita.
+   - Lilith: quiere una heredera que no dependa de nadie.
+   - Set: su línea se apaga (la rama negra del árbol).
+   - Vlad: su inmortalidad prestada necesita sostenerse.
+   - La hija es la clave para que cada uno perdure, y por eso todos la necesitan.
+3. **Caín y Lilith se quedan juntos, pero nunca se dice.** Lo que empieza como alianza temporal se mantiene; el libro lo muestra con gestos, sin declararlo.
+
 ## Las dos alianzas (idea del autor)
 
 **Caín y Lilith, vampiro y bruja: una alianza temporal.**
