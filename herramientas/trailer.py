@@ -6,7 +6,7 @@ Necesita animacion/trailer/cain.mp3 y lilith.mp3 (las voces) y las imágenes de 
 escenas. Escribe animacion/salida/trailer-secuela.mp4.
 
 Cuatro escenas encadenadas con fundidos (Caín, Lilith, Set y Vlad), subtítulos al
-ritmo de la voz y una pantalla final «Segunda parte · Próximamente». Reutiliza las
+ritmo de la voz y una pantalla final «La unión de los linajes · Próximamente». Reutiliza las
 piezas de herramientas/animar.py para que tenga el mismo estilo que los capítulos.
 """
 import math
@@ -94,7 +94,7 @@ def cartel():
     d.text((W / 2, 800), "EL PRIMER HIJO", font=fuente(CINZEL, 58), fill=(207, 196, 171), anchor="ms")
     d.text((W / 2, 910), "DE LA NOCHE", font=fuente(CINZEL_B, 88), fill=HUESO, anchor="ms")
     d.rectangle((W / 2 - 110, 965, W / 2 + 110, 968), fill=ROJO)
-    espaciado(d, (W / 2, 1080), "SEGUNDA PARTE", fuente(CINZEL, 46), HUESO, 14)
+    espaciado(d, (W / 2, 1080), "LA UNIÓN DE LOS LINAJES", fuente(CINZEL, 42), HUESO, 8)
     espaciado(d, (W / 2, 1230), "CESAR VELANDIA", fuente(CINZEL, 36), SEPIA, 12)
     d.text((W / 2, 1420), "Próximamente", font=fuente(GARAMOND_I, 60), fill=HUESO, anchor="ms")
     return con_sombra(c, 12)
@@ -102,7 +102,7 @@ def cartel():
 
 def cabecera():
     c = capa()
-    espaciado(ImageDraw.Draw(c), (W / 2, 140), "SEGUNDA PARTE", fuente(CINZEL, 30), HUESO, 9)
+    espaciado(ImageDraw.Draw(c), (W / 2, 140), "LA UNIÓN DE LOS LINAJES", fuente(CINZEL, 28), HUESO, 7)
     return con_sombra(c, 8, 250)
 
 

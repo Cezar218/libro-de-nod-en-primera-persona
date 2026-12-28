@@ -51,7 +51,7 @@ def main():
     d.text((W / 2, 2105), "EL PRIMER HIJO", font=fuente("Cinzel-normal-400.ttf", 92), fill=(214, 203, 178), anchor="ms")
     d.text((W / 2, 2250), "DE LA NOCHE", font=fuente("Cinzel-normal-600.ttf", 140), fill=HUESO, anchor="ms")
     d.rectangle((W / 2 - 150, 2300, W / 2 + 150, 2305), fill=ROJO)
-    espaciado(d, W / 2, 2395, "SEGUNDA PARTE", fuente("Cinzel-normal-400.ttf", 60), HUESO, 20)
+    espaciado(d, W / 2, 2395, "LA UNIÓN DE LOS LINAJES", fuente("Cinzel-normal-400.ttf", 56), HUESO, 9)
     d.text((W / 2, 2480), "Memorias del primer padre", font=fuente("EBGaramond-italic-400.ttf", 62),
            fill=SEPIA, anchor="ms")
     sombra = Image.new("RGBA", (W, H), (0, 0, 0, 0))
