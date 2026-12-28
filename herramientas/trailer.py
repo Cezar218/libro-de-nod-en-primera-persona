@@ -95,8 +95,7 @@ def cartel():
     d.text((W / 2, 910), "DE LA NOCHE", font=fuente(CINZEL_B, 88), fill=HUESO, anchor="ms")
     d.rectangle((W / 2 - 110, 965, W / 2 + 110, 968), fill=ROJO)
     espaciado(d, (W / 2, 1080), "LA UNIÓN DE LOS LINAJES", fuente(CINZEL, 42), HUESO, 8)
-    espaciado(d, (W / 2, 1230), "CESAR VELANDIA", fuente(CINZEL, 36), SEPIA, 12)
-    d.text((W / 2, 1420), "Próximamente", font=fuente(GARAMOND_I, 60), fill=HUESO, anchor="ms")
+    d.text((W / 2, 1300), "Próximamente", font=fuente(GARAMOND_I, 60), fill=HUESO, anchor="ms")
     return con_sombra(c, 12)
 
 
