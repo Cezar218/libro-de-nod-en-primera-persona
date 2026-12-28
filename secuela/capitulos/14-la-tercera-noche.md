@@ -138,7 +138,7 @@ Lilith se movió entonces.
 
 No hacia mí. Hacia Vlad.
 
-Bajó por el borde del hueco, despacio, sin prisa, a la luz. A ella la luz no le hace nada; no es de mi sangre. Tenía la estaca en la mano. La desenvolvió del manto mientras andaba. Pasó junto a Tatiana. Pasó junto a Dmitri. Llegó al centro, entre la columna y el borde donde estaba Vlad, y se paró.
+Bajó por el borde del hueco, despacio, sin prisa, a la luz. A ella la luz le hace poco; le escuece la piel, nada más. No es de mi sangre. Tenía la estaca en la mano. La desenvolvió del manto mientras andaba. Pasó junto a Tatiana. Pasó junto a Dmitri. Llegó al centro, entre la columna y el borde donde estaba Vlad, y se paró.
 
 Y clavó la estaca en la tierra.
 
