@@ -124,7 +124,7 @@ Se quedó callada mucho rato. Luego se rio, bajito, tapándose la boca.
 
 El cuarto día, Vlad abrió la caja un poco más.
 
-Lo sentí por los hilos de todas las casas a la vez. En Moscú, en Viena, en Estambul, en El Cairo, en Kiev, en Buenos Aires. Vuestras pantallas se llenaron de fotos. No de caras todavía. De casas. Las casas de mis hijos, las de verdad, las que llevaban siglos escondidas detrás de nombres falsos y de empresas que no existían. Con sus direcciones. Con fotos tomadas desde el cielo, de noche, con máquinas que ven el calor y el frío. Casas donde no había calor. Donde vivía gente fría.
+Lo sentí por los hilos de todas las casas a la vez. En Moscú, en Viena, en Estambul, en El Cairo, en Varsovia, en Buenos Aires. Vuestras pantallas se llenaron de fotos. No de caras todavía. De casas. Las casas de mis hijos, las de verdad, las que llevaban siglos escondidas detrás de nombres falsos y de empresas que no existían. Con sus direcciones. Con fotos tomadas desde el cielo, de noche, con máquinas que ven el calor y el frío. Casas donde no había calor. Donde vivía gente fría.
 
 Una cuenta sin nombre, en vuestras redes, las colgó todas a la vez. Con una sola línea debajo, en muchas lenguas: *¿Quién vive aquí?*
 

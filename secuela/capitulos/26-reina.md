@@ -2,7 +2,7 @@
 
 A la tercera noche, mi sangre fue a buscarla.
 
-No la mandé yo. Os lo juro. Mi sangre va sola. Lleva diez mil años haciéndolo: cada vez que uno de los míos da a beber a alguien, cada vez que nace alguien de los nuestros, mi sangre lo sabe, y echa un hilo hacia él, como echa una planta una raíz hacia el agua. No lo decido. No lo puedo parar. Es lo que me puso dentro la vieja de los álamos con sus bayas y su hueso, por encargo de la madre de mi hija: que todo lo que nazca de mí ate y sea atado.
+No la mandé yo. Os lo juro. Mi sangre va sola. Lleva diez mil años haciéndolo: cada vez que uno de los míos da a beber a alguien, cada vez que nace alguien de los nuestros, mi sangre lo sabe, y echa un hilo hacia él, como echa una planta una raíz hacia el agua. No lo decido. No lo puedo parar. Es lo que me puso dentro la vieja de los álamos con sus bayas y su hueso, por encargo de la madre de mi hija: que todo lo que nazca de mí ate y sea atado. Eso me lo contó ella la segunda noche, sin que se lo preguntara, mientras le daba el pecho a la niña. Los dos encargos. El de atarme a mí y el de guardar para su hija lo que desata. No le contesté. Ya no importaba.
 
 A la tercera noche, sentado en el patio de la enfermera, con las manos todavía vendadas, mirando a Eresh dormir en el pecho de su madre, sentí que el hilo salía de mí hacia ella.
 
@@ -90,7 +90,7 @@ El viejo se quedó callado un momento.
 
 Iván vino la noche once.
 
-No a la casa. No se atrevió. Se quedó en la calle, delante de la reja, junto a la estaca de Natasha, que nadie había quitado y que ya tenía una hoja. Solo. Sin sus hombres. Sin el abrigo de pieles. Con un traje oscuro de los vuestros, como el de Vlad, y una caja pequeña de madera en las manos.
+No a la casa. No se atrevió. Se quedó en la calle, delante de la reja, junto a la estaca de Natasha, que nadie había quitado y que ya tenía una hoja. Solo. Sin sus hombres. Sin el abrigo de pieles. Con un traje oscuro de los vuestros, de los de oficina, y una caja pequeña de madera en las manos.
 
 Salí a verlo.
 

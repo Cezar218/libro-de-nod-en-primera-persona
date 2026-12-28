@@ -82,7 +82,7 @@ Iván bajó primero.
 
 Iván, que no va nunca a ningún sitio. Que vino a la ladera de las espigas y ahora venía aquí, a un barrio de calles de tierra de una ciudad del Caribe, a las cuatro de la madrugada, con la lluvia. Con su abrigo de pieles, que se le pegó al cuerpo en cuanto le cayó el agua encima, como el pelo de un perro mojado.
 
-Detrás de él, Natasha. Pequeña. Con las manos vendadas todavía. Tatiana, con su pañuelo negro, ya llorando. Dmitri, con el cuaderno metido en una bolsa de plástico para que no se mojara. Y más atrás, quedándose en la sombra, Olga, que sonreía incluso allí.
+Detrás de él, Natasha. Pequeña. Con las manos llenas todavía de las cicatrices de las lámparas. Tatiana, con su pañuelo negro, ya llorando. Dmitri, con el cuaderno metido en una bolsa de plástico para que no se mojara. Y más atrás, quedándose en la sombra, Olga, que sonreía incluso allí.
 
 Se pararon en la esquina. No se acercaron.
 
@@ -156,7 +156,7 @@ Os lo digo así porque así fue. Desde el fondo de la casa, desde el patio, por 
 
 Lilith gritaba.
 
-Me agarré a la reja con las dos manos. Natasha, a mi lado, me puso la mano vendada en el brazo. No me la quitó.
+Me agarré a la reja con las dos manos. Natasha, a mi lado, me puso la mano en el brazo, la de las cicatrices. No me la quitó.
 
 En la esquina, Tatiana se echó a rezar en voz alta. En la acera de enfrente, una de las vecinas se santiguó. Y arriba, en la ventana del cuarto de la niña, vi a la madre de la enfermera, la vieja, con su rosario de madera en la mano, moviendo los labios.
 
@@ -240,7 +240,7 @@ No azul. Gris. Las nubes seguían allí, muy bajas, muy negras, soltando agua. P
 
 Me empezó a escocer la piel de la cara. Las manos. La nuca.
 
-Natasha, a mi lado, respiraba deprisa. Le salía humo de las vendas.
+Natasha, a mi lado, respiraba deprisa. Le salía humo de las cicatrices de las manos.
 
 —Métete en el pasillo —le dije.
 
@@ -266,7 +266,7 @@ De lejos. Como dijo que lo haría.
 
 A las cinco y cuarenta y tres, el escozor se volvió quemazón.
 
-Sentí la piel de las manos levantarse, como la noche de las lámparas. Me miré. Me salía humo de los nudillos. A Natasha, de la cara. No se movió. Le cogí la mano vendada. Me la apretó.
+Sentí la piel de las manos levantarse, como la noche de las lámparas. Me miré. Me salía humo de los nudillos. A Natasha, de la cara. No se movió. Le cogí la mano. Me la apretó.
 
 Vlad se levantó del bordillo. Se quitó el abrigo rojo. Empapado, pesado, chorreando agua sucia. Cruzó los pasos que nos separaban, despacio, con la mano en el costado, y nos lo echó por encima. A los dos. Sobre la cabeza y los hombros, como se tapa a un niño con una manta.
 

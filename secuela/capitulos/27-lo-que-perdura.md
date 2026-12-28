@@ -52,7 +52,7 @@ Andamos un rato más.
 
 Set se paró en mitad de la acera. Me miró. Y se echó a reír.
 
-Os juro que no le había oído reírse nunca. Ni en el cauce, ni bajo la montaña. Se rio con toda la boca, enseñando los dientes de abajo, como se reía Abel. Tuvo que apoyarse en una pared.
+Os juro que no le había oído reírse así nunca. Bajo la montaña se rio una vez, de cansancio, sin ganas. Esta vez se rio con toda la boca, enseñando los dientes de abajo, como se reía Abel. Tuvo que apoyarse en una pared.
 
 —Te lo comiste —dijo.
 
