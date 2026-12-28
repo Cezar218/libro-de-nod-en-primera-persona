@@ -190,7 +190,7 @@ No en el coche blanco. A pie, por las lomas, como habría ido yo hace diez mil a
 
 Os confieso que tenía miedo.
 
-No de los hombres de gris, ni de Vlad, ni de mis hijos, ni de lo que me harían en la tercera noche. Tenía miedo de la ladera. De que no la reconociera. De que, después de diez mil años, fuera solo tierra, como dice Natasha que eran las otras tres, y de que yo me hubiera equivocado también, y de que todo lo que recuerdo, el arroyo, el claro, los almendros en flor, la cabrita que Abel llevaba en brazos, fuera algo que me inventé debajo de la piedra para no estar solo.
+No de los hombres de gris, ni de Vlad, ni de mis hijos, ni de lo que me harían en la tercera noche. Tenía miedo de la ladera. Volví a ella una sola vez, ya os lo conté, cuando murieron mis padres: encontré el altar con la losa partida y el valle lleno de mi trigo vuelto salvaje. Pero de aquello hacía también muchos miles de años. Tenía miedo de que no la reconociera. De que, después de tanto tiempo, fuera solo tierra, como dice Natasha que eran las otras tres, y de que yo me hubiera equivocado también, y de que todo lo que recuerdo, el arroyo, el claro, los almendros en flor, la cabrita que Abel llevaba en brazos, fuera algo que me inventé debajo de la piedra para no estar solo.
 
 Llegamos una hora antes del alba.
 
