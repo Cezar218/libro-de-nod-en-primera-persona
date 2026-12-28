@@ -90,7 +90,7 @@ Eso es el primer miedo. El segundo es peor.
 
 Ya hice una hija una vez.
 
-Os lo conté en el capítulo de mis viajes, y él os lo contó en el primer libro. La noche que huyó de mi casa, hace diez mil años, me quedó su sangre en la boca. Un poco. Lo suficiente. Y de aquella sangre y de mi barro hice una cosa, sola, en el huerto del fondo, junto a este mismo cuenco, porque estaba furiosa y sola y quería algo mío que fuera también de él.
+Os lo conté en el capítulo de mis viajes, y él os lo contó en el primer libro. La primera noche, cuando lo desperté, me quedó su sangre en la boca. Un poco. Lo suficiente. La guardé. Y cuando huyó de mi casa, de aquella sangre y de mi barro hice una cosa, sola, en el huerto del fondo, junto a este mismo cuenco, porque estaba furiosa y sola y quería algo mío que fuera también de él.
 
 Lo que salió no era una hija. Era un hambre con forma de vieja.
 
