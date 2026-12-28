@@ -48,7 +48,7 @@ Yo dije: que no me lo pediría. Que no le pediría nada que no fuera la hija.
 
 Yo dije: que tampoco me lo preguntara él a mí.
 
-Él dijo: que la hija sería de los dos, y no solo mía. Que no haría con ella lo que hice con la otra, la que salió de su sangre en mi boca y que mandé a los bosques del norte sin decirle nunca quién era su padre.
+Él dijo: que la hija sería de los dos, y no solo mía. Que no haría con ella lo que hice con la otra, la que salió de su sangre en mi boca y que dejé sola en un bosque de álamos sin decirle nunca quién era su padre.
 
 Me quedé callada. Eso no me lo esperaba. Tardé en contestar.
 
