@@ -106,6 +106,7 @@ Lilith lleva diez mil años esperando junto al fuego. Esta noche siente que la t
 La enfermera de Cartagena, otra vez con su propia voz, como en el primer libro: una testigo neutral, de la casa de Set pero sin bando.
 
 ## Decidido
+- **La maldición, elegida:** Eresh afloja la marca y la sentencia *Guarda*, pero Caín decide conservar la maldición como recordatorio, sin ataduras: «Ya no me ata. Pero me acuerda». Sigue sembrando mal y quemándose al sol, por elección.
 
 - **Título:** *La unión de los linajes*.
 - **La promesa:** Caín se la hizo a Lilith en su despertar, cuando ella lo enseñaba en la roca negra.
