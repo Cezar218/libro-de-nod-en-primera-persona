@@ -53,6 +53,10 @@ const TOPICS: readonly (readonly [RegExp, string])[] = [
   [/\blilith\b/i, '¡Has dicho mi nombre!'],
 ]
 
+const CALL = '¡Me has llamado! Ya estoy aquí.'
+// PCM WAV under 1 MiB: the only kind an app showing a cloud session plays.
+const CALL_CLIP = 'voz/saludo.wav'
+
 const HAIR = '#8f63d9'
 const EYES = '#d99a2b'
 const BLUSH = '#e0708f'
@@ -147,11 +151,13 @@ export const register: Register = on => {
 
   on('command.run', { command: 'lilith' }, async $ => {
     await update($, pet, p => ({
-      ...react(p, 'love', '¡Me has llamado! Ya estoy aquí.'),
+      ...react(p, 'love', CALL),
       isHidden: false,
     }))
+    // Not awaited, so her words show while she speaks; no sound is no failure.
+    void $.audio.play({ asset: CALL_CLIP }).catch(() => {})
 
-    return { text: 'Lilith: «¡Me has llamado! Ya estoy aquí.»' }
+    return { text: `Lilith: «${CALL}»` }
   })
 
   on('prompt.submit', async ($, e, next) => {

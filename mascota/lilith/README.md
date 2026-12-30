@@ -19,6 +19,8 @@ claude --plugin-dir ./mascota/lilith
 ## Usar
 
 - Botones **Mimos**, **Jugar** y **Esconder**.
-- `/lilith` la llama de vuelta si está escondida.
+- `/lilith` la llama de vuelta si está escondida y la hace saludar en voz alta (`voz/saludo.wav`).
+
+La voz suena en macOS y en las apps que admiten el sonido de una sesión en la nube, en Linux o en Windows. En una terminal de Linux o Windows solo se lee el texto. La grabación es la voz «Lilith» del audiolibro, hecha con ElevenLabs; reproducirla no gasta créditos.
 
 Las frases están al principio de `hooks/register.tsx`.
