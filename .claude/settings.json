@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "libro-de-nod": {
+      "source": {
+        "source": "github",
+        "repo": "Cezar218/libro-de-nod-en-primera-persona"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "lilith@libro-de-nod": true
+  }
+}
