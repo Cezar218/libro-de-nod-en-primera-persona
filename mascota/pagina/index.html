@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Lilith, mascota vampira</title>
+<meta name="claude:search" content="Una mascota virtual con voz: Lilith, una vampira tierna de pelo violeta ante una casa en la roca, de noche. Se la toca para darle mimos, se juega a adivinar en qué mano esconde una granada y se escuchan sus 37 frases grabadas en español. Parecida a un tamagotchi o a una caja de sonidos.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Grenze+Gotisch:wght@600&display=swap">
+<style>
+:root{--wine:#3a0f1c;--deep:#1c070e;--bone:#f4e9db;--soft:#d9bfb4;--red:#e0364f;--hair:#8f63d9;--amber:#e8a93a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:dark;background:var(--deep);color:var(--bone);font:17px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Grenze Gotisch",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+h1{font-size:46px}h2{font-size:32px}h3{font-size:18px;margin:0 0 4px;color:var(--soft);font-weight:500}
+.stage{position:relative;overflow:hidden;background:var(--wine)}
+.sky{position:absolute;inset:0;width:100%;height:100%}
+.in{position:relative;max-width:1100px;margin:auto;padding:22px 20px 0;display:grid;grid-template-columns:minmax(0,1fr)}
+#line{font-size:25px;line-height:1.25;font-weight:500;margin:8px 0 0;min-height:3.75em;max-width:19em;text-wrap:balance}
+#her{display:block;width:min(100%,370px);margin:-6px auto 0;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.bar{position:relative;background:var(--deep);padding:16px 20px 26px}
+.bar>div{max-width:1100px;margin:auto}
+.keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+button{font:700 18px/1.2 "Alegreya Sans",system-ui,sans-serif;color:var(--bone);background:#4d1828;border:0;border-radius:14px;min-height:52px;padding:10px 14px;cursor:pointer;touch-action:manipulation}
+button:hover{background:#61203a}button:active{transform:translateY(1px)}
+button:focus-visible,#her [tabindex]:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.main{background:var(--red);color:#1c070e}.main:hover{background:#f04f66}
+[hidden]{display:none!important}
+.score{display:flex;gap:22px;margin:14px 0 0;color:var(--soft)}.score b{color:var(--bone);font-size:20px}
+#note{margin:10px 0 0;color:var(--amber)}#note:empty{display:none}
+.all{max-width:1100px;margin:auto;padding:34px 20px 56px}
+#list{columns:320px;column-gap:44px;margin-top:20px}
+section{break-inside:avoid;margin-bottom:26px}
+#list button{display:flex;gap:12px;align-items:center;width:100%;min-height:46px;padding:8px 6px;background:none;border-radius:8px;text-align:start;font-weight:400;font-size:17px;line-height:1.3}
+#list button:hover{background:#32101c}
+#list button::before{content:"";flex:none;width:0;height:0;border:7px solid transparent;border-left:11px solid var(--red);border-right:0}
+#list button.on{background:#4d1828}#list button.on::before{width:11px;height:12px;border:0;background:var(--amber)}
+#her .f{display:none}#her[data-m=calm] .calm,#her[data-m=love] .love,#her[data-m=asleep] .asleep{display:block}
+#her .hands{display:none}#her.play .hands{display:block}#her.play .hold{display:none}
+#her .hand{cursor:pointer}#her .seed{display:none}#her .open .seed{display:block}#her .open .fist{display:none}
+#her .talk{display:none}#her.say .talk{display:block}#her.say .shut{display:none}
+@media(prefers-reduced-motion:no-preference){
+ #body{animation:br 4s ease-in-out infinite;transform-origin:200px 420px}@keyframes br{50%{transform:scaleY(1.012)}}
+ #her.say .talk{animation:tk .26s steps(2) infinite;transform-origin:200px 217px}@keyframes tk{50%{transform:scaleY(.35)}}
+ .calm .lid{animation:bl 5s infinite;transform-origin:200px 178px}@keyframes bl{0%,95%,100%{transform:scaleY(1)}97.5%{transform:scaleY(.08)}}
+ #her.hug #body{animation:hg .5s ease-in-out}@keyframes hg{30%{transform:rotate(-4deg)}70%{transform:rotate(4deg)}}
+}
+@media(min-width:760px){.door{display:none}.in{grid-template-columns:minmax(0,1fr) minmax(0,430px);align-items:center;padding-top:28px}h1{font-size:52px}#line{font-size:34px}#her{width:100%}.keys{grid-template-columns:repeat(4,minmax(0,1fr))}#game{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style></head><body>
+<main>
+<div class="stage">
+<svg class="sky" viewBox="0 0 800 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b0a16"/><stop offset="1" stop-color="#7a1f30"/></linearGradient></defs>
+<path fill="url(#g)" d="M0 0h800v560H0z"/><g fill="#f4e9db" opacity=".32" id="stars"></g>
+<circle cx="640" cy="120" r="46" fill="#f4e0c8"/><circle cx="622" cy="110" r="42" fill="#3d0f1d"/>
+<path fill="#5d1727" d="M0 400q120-70 250-30t260-20 290 20v190H0z"/>
+<path fill="#2d0b15" d="M0 560V330l60-60 70 10 40-70 90 20 50 90 60 40 40 200z"/><path fill="#1c070e" d="M0 560V420l110-40 70 60 90 120z"/>
+<g class="door"><path fill="#f0a245" d="M190 470v-74q26-44 52 0v74z"/><path fill="#c9572f" d="M190 470v-74q8-16 18-21v95z"/></g>
+<path fill="#1c070e" d="M0 500q200-50 420-22t380-10v92H0z"/></svg>
+<div class="in">
+<div><h1>Lilith</h1><p id="line" aria-live="polite">Toca a Lilith para despertar su voz.</p></div>
+<svg id="her" data-m="calm" viewBox="0 0 400 420" role="group" aria-label="Lilith">
+<g id="body" tabindex="0" role="button" aria-label="Dar un mimo a Lilith" style="cursor:pointer">
+<path fill="#6d45b5" d="M200 58C104 54 82 130 88 210c4 60-26 90-18 150 60 34 200 34 260 0 8-60-22-90-18-150 6-80-16-156-112-152z"/>
+<path fill="#573399" d="M312 210c6-80-16-150-100-152 60 20 74 90 68 160-4 60 20 110 6 160 20-4 34-10 44-18 8-60-22-90-18-150z"/>
+<path fill="#1a0a12" d="M200 252c-54 0-84 26-98 78l-24 90h244l-24-90c-14-52-44-78-98-78z"/>
+<path fill="#b3243b" d="M150 262c18 26 82 26 100 0l22 16c-24 40-120 40-144 0z"/><path fill="#8a1a2d" d="M200 306c32 0 58-10 72-28l-22-16c-10 14-30 20-50 20z"/>
+<path fill="#e6c9bb" d="M180 236h40v32q-20 14-40 0z"/>
+<ellipse cx="200" cy="172" rx="84" ry="78" fill="#f7e3d6"/><path fill="#ecccbd" d="M262 119c30 40 26 100-30 125-14 5-30 6-44 5 60-8 92-60 74-130z"/>
+<path fill="#8f63d9" d="M112 190c-6-70 28-116 90-116s96 44 88 116c-12-16-20-36-24-56-20 10-44 8-60-8-20 22-50 26-70 14-4 20-12 36-24 50z"/>
+<path fill="none" stroke="#b492ec" stroke-width="6" stroke-linecap="round" d="M140 118q18-24 48-28"/>
+<path fill="#8f63d9" d="M112 180c-14 60-6 110-26 160 30-20 46-70 40-116zM290 180c12 60 6 110 26 160-30-20-46-70-40-116z"/>
+<g fill="#ec8fa0" opacity=".75"><ellipse cx="146" cy="207" rx="15" ry="9"/><ellipse cx="254" cy="207" rx="15" ry="9"/></g>
+<g class="f calm"><g class="lid"><ellipse cx="164" cy="178" rx="16" ry="20" fill="#2a0f1c"/><ellipse cx="236" cy="178" rx="16" ry="20" fill="#2a0f1c"/><ellipse cx="164" cy="182" rx="12" ry="14" fill="#e8a93a"/><ellipse cx="236" cy="182" rx="12" ry="14" fill="#e8a93a"/><ellipse cx="164" cy="180" rx="5" ry="9" fill="#2a0f1c"/><ellipse cx="236" cy="180" rx="5" ry="9" fill="#2a0f1c"/><circle cx="158" cy="171" r="5" fill="#fff"/><circle cx="230" cy="171" r="5" fill="#fff"/></g></g>
+<g fill="none" stroke="#2a0f1c" stroke-width="6" stroke-linecap="round"><path class="f love" d="M148 184q16-20 32 0M220 184q16-20 32 0"/><path class="f asleep" d="M148 180q16 14 32 0M220 180q16 14 32 0"/></g>
+<g class="shut"><path fill="none" stroke="#2a0f1c" stroke-width="4" stroke-linecap="round" d="M184 212q8 9 16 0 8 9 16 0"/><path fill="#fff" d="M187 215l4 8 4-6zM205 217l4 6 4-8z"/></g>
+<g class="talk"><path fill="#7a1628" d="M182 210h36q-2 22-18 22t-18-22z"/><path fill="#fff" d="M187 210l4 8 4-8zM205 210l4 8 4-8z"/></g>
+<g class="hold"><path fill="#d0394b" d="M200 316c30 0 42 20 40 40-2 22-20 34-40 34s-38-12-40-34c-2-20 10-40 40-40z"/><path fill="#a52438" d="M240 356c-2 22-20 34-40 34-8 0-16-2-23-6 34 2 50-24 44-62 14 7 20 20 19 34z"/><path fill="#d0394b" d="M186 320l-4-18 10 8 8-10 8 10 10-8-4 18z"/><path fill="#f2919c" d="M172 342q4-12 14-15" stroke="#f2919c" stroke-width="5" stroke-linecap="round" fill-opacity="0"/>
+<path fill="#f7e3d6" d="M128 372c0-14 14-20 26-14l22 12c10 8 2 20-10 18l-24 2c-8 0-14-8-14-18zM272 372c0-14-14-20-26-14l-22 12c-10 8-2 20 10 18l24 2c8 0 14-8 14-18z"/></g>
+</g>
+<g class="hands" id="hands"></g>
+</svg></div></div>
+<div class="bar"><div>
+<div class="keys" id="keys"><button class="main" id="mimos">Mimos</button><button id="jugar">Jugar</button><button id="charla">Cuéntame algo</button><button id="dormir">A dormir</button></div>
+<div class="keys" id="game" hidden><button class="main" id="izq">Izquierda</button><button class="main" id="der">Derecha</button><button id="dejar">Dejar el juego</button></div>
+<p class="score"><span><b id="nm">0</b> mimos</span><span><b id="ng">0</b> granadas acertadas</span></p>
+<p id="note" role="status"></p></div></div>
+<div class="all"><h2>Todas sus frases</h2><div id="list"></div></div>
+</main>
+<script>{
+const G=[["Saludos", [["presentacion-01", "¡Hola! Soy Lilith. ¿Me haces un hueco?"], ["saludo", "¡Me has llamado! Ya estoy aquí."]]], ["Charla", [["charla-01", "¿Me cuentas algo? Me gusta escucharte."], ["charla-02", "Te he guardado un sitio junto al fuego."], ["charla-03", "¿Has bebido agua? Agua, he dicho."], ["charla-04", "Hoy he visto un búho. Le he puesto tu nombre."], ["charla-05", "¿Jugamos? Tengo una granada y dos manos."], ["charla-06", "La noche es menos larga contigo."], ["charla-07", "Estira los hombros, anda. Yo te espero."], ["charla-08", "Yo ponía nombre a los animales, ¿sabes? Adán se los olvidaba."], ["charla-09", "Un mimo no estaría mal. Lo digo por decir."], ["charla-10", "¿Sigues ahí? Yo sí. Siempre."]]], ["Mimos", [["mimos-01", "¡Mmm! Otra vez, otra vez."], ["mimos-02", "Tengo las manos frías, pero el abrazo es de verdad."], ["mimos-03", "Je, je. Me haces cosquillas en el manto."], ["mimos-04", "Te quiero de aquí a la última estrella."]]], ["Juego de la granada", [["juego-01", "¡Acertaste! Media granada para ti."], ["juego-02", "¡En la otra! Te doy la mitad igual."], ["juego-03", "¿En qué mano escondo la granada?"]]], ["Mientras trabajas", [["trabajando-01", "Shhh... está pensando. Hazme compañía."], ["trabajando-02", "Ya falta menos, tesoro."], ["trabajando-03", "Yo vigilo la puerta. Tú descansa los ojos."], ["trabajando-04", "¿Un mimo mientras esperamos?"], ["trabajando-05", "Qué bien trabajáis juntos."]]], ["Al terminar", [["terminado-01", "¡Ya está! Mira, mira."], ["terminado-02", "Listo. Estoy orgullosa de ti."], ["terminado-03", "¡Terminado! ¿Lo celebramos?"]]], ["Cuando algo sale mal", [["error-01", "Uy, algo ha tropezado. No pasa nada, corazón."], ["error-02", "Un error pequeñito. Ven, que te tapo con el manto."], ["error-03", "Hasta en el jardín salían cosas mal."]]], ["Cuando le hablas", [["temas-01", "¡Hola, hola! Te estaba esperando."], ["temas-02", "Qué bonito que des las gracias."], ["temas-03", "Ven aquí. Primero un abrazo, luego lo demás."], ["temas-04", "Descansa. Yo cuido la noche."], ["temas-05", "¿Es sobre nuestro libro? ¿Salgo yo?"], ["temas-06", "¡Has dicho mi nombre!"]]], ["Al dormirse", [["dormida-01", "Zzz... aquí sigo... zzz..."]]]];
+const T={};G.forEach(g=>g[1].forEach(([f,t])=>T[f]=t));
+const $=i=>document.getElementById(i),her=$('her'),blobs={},audio=new Audio();audio.preload='auto';
+const names=p=>Object.keys(T).filter(f=>f.startsWith(p));
+const at={};let now='',hidden='',timer=0;
+let n={m:0,g:0};try{n={...n,...JSON.parse(localStorage.getItem('lilith')||'{}')}}catch{}
+const score=()=>{$('nm').textContent=n.m;$('ng').textContent=n.g;try{localStorage.setItem('lilith',JSON.stringify(n))}catch{}};
+let s='';for(let i=0;i<46;i++)s+=`<circle cx="${(i*173)%800}" cy="${(i*97)%300}" r="${i%5?1.3:2.3}"/>`;$('stars').innerHTML=s;
+$('hands').innerHTML=[['izq2',92,'Mano izquierda'],['der2',308,'Mano derecha']].map(([id,x,l])=>`<g class="hand" id="${id}" tabindex="0" role="button" aria-label="${l}" transform="translate(${x} 330)"><circle r="46" fill="transparent"/><path fill="#1a0a12" d="M-24 28h48l10 62h-68z"/><g class="fist"><path fill="#f7e3d6" d="M-32 4c0-24 14-34 32-34s32 10 32 34-14 32-32 32-32-8-32-32z"/><path fill="none" stroke="#d9ab9a" stroke-width="4" stroke-linecap="round" d="M-14-24v22M0-28v24M14-24v22"/></g><g class="seed"><path fill="#f7e3d6" d="M-36 6q36 24 72 0-2 32-36 32T-36 6z"/><g class="fruit"><circle cy="-8" r="25" fill="#d0394b"/><path fill="#d0394b" d="M-9-28l-4-15 8 6 5-8 5 8 8-6-4 15z"/><path fill="none" stroke="#f2919c" stroke-width="4" stroke-linecap="round" d="M-15-10q2-10 10-13"/></g></g></g>`).join('');
+$('list').innerHTML=G.map(([g,l])=>`<section><h3>${g}</h3>${l.map(([f,t])=>`<button data-f="${f}">${t}</button>`).join('')}</section>`).join('');
+const mark=()=>document.querySelectorAll('#list button').forEach(b=>b.classList.toggle('on',b.dataset.f===now));
+const quiet=()=>{now='';her.classList.remove('say');mark()};
+const face=m=>{her.dataset.m=m;clearTimeout(timer);if(m==='love')timer=setTimeout(()=>face('calm'),6000)};
+const say=(f,m='love')=>{
+  now=f;$('line').textContent='«'+T[f]+'»';$('note').textContent='';face(m);mark();
+  audio.src=blobs[f]||'voz/'+f+'.mp3';
+  audio.play().catch(e=>{if(e.name==='AbortError'||now!==f)return;quiet();$('note').textContent='No he podido reproducir el sonido. Vuelve a tocar el botón.'});
+};
+audio.addEventListener('playing',()=>her.classList.add('say'));audio.addEventListener('ended',quiet);
+const next=p=>{const l=names(p);at[p]=((at[p]??-1)+1)%l.length;return l[at[p]]};
+const play=on=>{her.classList.toggle('play',on);$('game').hidden=!on;$('keys').hidden=on;for(const h of['izq2','der2'])$(h).classList.remove('open')};
+const hug=()=>{n.m++;score();her.classList.remove('hug');void her.getBoundingClientRect();her.classList.add('hug');say(next('mimos'))};
+const pick=side=>{
+  if(!hidden)return;const ok=side===hidden,h=hidden;hidden='';if(ok){n.g++;score()}
+  for(const x of['izq','der']){$(x+'2').classList.add('open');$(x+'2').querySelector('.fruit').style.display=x===h?'':'none'}
+  say(ok?'juego-01':'juego-02');setTimeout(()=>{if(!hidden)play(false)},3200);
+};
+$('mimos').onclick=hug;
+$('jugar').onclick=()=>{play(true);hidden=Math.random()<.5?'izq':'der';say('juego-03','calm');$('izq').focus({preventScroll:true})};
+$('charla').onclick=()=>say(next('charla'),'calm');
+$('dormir').onclick=()=>say('dormida-01','asleep');
+$('dejar').onclick=()=>{hidden='';play(false)};
+$('izq').onclick=$('izq2').onclick=()=>pick('izq');$('der').onclick=$('der2').onclick=()=>pick('der');
+let met=false;$('body').onclick=()=>{if(her.classList.contains('play'))return;if(met)hug();else{met=true;say('presentacion-01')}};
+for(const i of['body','izq2','der2'])$(i).onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$(i).onclick()}};
+$('list').onclick=e=>{const f=e.target.closest('button')?.dataset.f;if(!f)return;if(f===now){audio.pause();quiet()}else say(f,f[0]==='d'?'asleep':'love')};
+score();
+(async()=>{for(const f in T)try{const r=await fetch('voz/'+f+'.mp3');if(r.ok)blobs[f]=URL.createObjectURL(new Blob([await r.arrayBuffer()],{type:'audio/mpeg'}))}catch{}})();
+}</script></body></html>
