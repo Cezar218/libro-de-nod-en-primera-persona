@@ -12,6 +12,8 @@ export type Pet = {
   isWorking: boolean
   isPlaying: boolean
   isHidden: boolean
+  /** Her lines are only written. */
+  isMuted: boolean
   cuddles: number
   wins: number
 }

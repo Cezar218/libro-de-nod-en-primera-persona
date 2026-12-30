@@ -1,5 +1,5 @@
 import { atom, read, update } from 'claude-code'
-import type { Register } from 'claude-code'
+import type { EngineInterface, Register } from 'claude-code'
 
 import type { Mood, Pet } from '../types'
 
@@ -8,6 +8,8 @@ const TICK_MS = 2000
 const SPEAK = 7
 const REACT = 5
 const DOZE = 300
+// Unprompted chatter is heard only after 2 min without her voice.
+const CHATTER = 60
 
 const IDLE = [
   '¿Me cuentas algo? Me gusta escucharte.',
@@ -54,8 +56,34 @@ const TOPICS: readonly (readonly [RegExp, string])[] = [
 ]
 
 const CALL = '¡Me has llamado! Ya estoy aquí.'
-// PCM WAV under 1 MiB: the only kind an app showing a cloud session plays.
-const CALL_CLIP = 'voz/saludo.wav'
+const HELLO = '¡Hola! Soy Lilith. ¿Me haces un hueco?'
+const SLEEPY = 'Zzz... aquí sigo... zzz...'
+const RIGHT = '¡Acertaste! Media granada para ti.'
+const WRONG = '¡En la otra! Te doy la mitad igual.'
+const PLAY = '¿En qué mano escondo la granada?'
+
+const clipsOf = (name: string, lines: readonly string[]) =>
+  lines.map(
+    (line, i) => [line, `voz/${name}-${`${i + 1}`.padStart(2, '0')}.wav`] as const,
+  )
+
+/**
+ * Each line's recording, named by its list and its place in it: a line that is
+ * reworded or moved needs its file redone. PCM WAV under 1 MiB, the only kind
+ * an app showing a cloud session plays.
+ */
+const CLIPS: ReadonlyMap<string, string> = new Map([
+  [CALL, 'voz/saludo.wav'] as const,
+  ...clipsOf('charla', IDLE),
+  ...clipsOf('trabajando', WORKING),
+  ...clipsOf('terminado', DONE),
+  ...clipsOf('error', FAILED),
+  ...clipsOf('mimos', CUDDLES),
+  ...clipsOf('temas', TOPICS.map(([, line]) => line)),
+  ...clipsOf('presentacion', [HELLO]),
+  ...clipsOf('dormida', [SLEEPY]),
+  ...clipsOf('juego', [RIGHT, WRONG, PLAY]),
+])
 
 const HAIR = '#8f63d9'
 const EYES = '#d99a2b'
@@ -68,7 +96,7 @@ const pet = atom(
   { plugin: 'lilith', key: 'pet' } as const,
   {
     mood: 'love',
-    line: '¡Hola! Soy Lilith. ¿Me haces un hueco?',
+    line: HELLO,
     frame: 0,
     spokeAt: 0,
     touchedAt: 0,
@@ -76,10 +104,11 @@ const pet = atom(
     isWorking: false,
     isPlaying: false,
     isHidden: false,
+    isMuted: false,
     cuddles: 0,
     wins: 0,
   },
-  { shape: 'lilith-1' },
+  { shape: 'lilith-2' },
 )
 
 const pick = (lines: readonly string[], n: number) => lines[n % lines.length]!
@@ -102,7 +131,7 @@ const tick = (p: Pet): Pet => {
   const next = { ...p, frame: p.frame + 1 }
   if (p.mood === 'asleep' || p.isPlaying) return next
   if (!p.isWorking && next.frame - p.touchedAt >= DOZE)
-    return say(next, 'asleep', 'Zzz... aquí sigo... zzz...')
+    return say(next, 'asleep', SLEEPY)
   const quiet = next.frame - p.spokeAt
   if (quiet >= SPEAK)
     return say(next, 'calm', pick(p.isWorking ? WORKING : IDLE, p.said))
@@ -115,8 +144,8 @@ const guess = (p: Pet, isRight: boolean): Pet => ({
     p,
     'love',
     isRight
-      ? '¡Acertaste! Media granada para ti.'
-      : '¡En la otra! Te doy la mitad igual.',
+      ? RIGHT
+      : WRONG,
   ),
   isPlaying: false,
   wins: p.wins + (isRight ? 1 : 0),
@@ -138,31 +167,74 @@ const draw = ({ mood, frame, isPlaying }: Pet): Run[][] => {
   ]
 }
 
+let voice: AbortController | undefined
+let heardAt = 0
+
+const hush = () => {
+  voice?.abort()
+  voice = undefined
+}
+
+/**
+ * Says her current line aloud, never two at once: an answer to the person
+ * cuts the last one off, anything else waits its turn by staying written.
+ * Not awaited by its callers, and no sound is no failure.
+ */
+const speak = async ($: EngineInterface, p: Pet, isAnswer = false) => {
+  const asset = CLIPS.get(p.line)
+  if (!asset || p.isHidden || p.isMuted || (voice && !isAnswer)) return
+  hush()
+  const mine = new AbortController()
+  voice = mine
+  heardAt = p.frame
+  try {
+    await $.audio.play({ asset }, { signal: mine.signal })
+  } catch {
+    // Her words are on screen either way.
+  } finally {
+    if (voice === mine) voice = undefined
+  }
+}
+
+/** Applies what the person's press did to her, and says her answer. */
+const answer = async ($: EngineInterface, change: (p: Pet) => Pet) => {
+  void speak($, await update($, pet, change), true)
+}
+
 export const register: Register = on => {
   on('session.start', async ($, e, next) => {
     await $.command.register({
       name: 'lilith',
       description: 'Llama a Lilith, tu mascota vampira',
     })
-    $.clock.every(TICK_MS, () => update($, pet, tick))
+    const start = await read($, pet)
+    heardAt = start.frame
+    if (start.frame === 0) void speak($, start)
+    $.clock.every(TICK_MS, async () => {
+      const before = await read($, pet)
+      const p = await update($, pet, tick)
+      const isNew = p.spokeAt === p.frame && p.said !== before.said
+      if (isNew && (p.mood === 'asleep' || p.frame - heardAt >= CHATTER))
+        void speak($, p)
+    })
 
     return next(e)
   })
 
   on('command.run', { command: 'lilith' }, async $ => {
-    await update($, pet, p => ({
-      ...react(p, 'love', CALL),
+    const p = await update($, pet, q => ({
+      ...react(q, 'love', CALL),
       isHidden: false,
     }))
-    // Not awaited, so her words show while she speaks; no sound is no failure.
-    void $.audio.play({ asset: CALL_CLIP }).catch(() => {})
+    void speak($, p, true)
 
     return { text: `Lilith: «${CALL}»` }
   })
 
   on('prompt.submit', async ($, e, next) => {
     const topic = TOPICS.find(([pattern]) => pattern.test(e.text))
-    if (topic) await update($, pet, p => react(p, 'love', topic[1]))
+    if (topic)
+      void speak($, await update($, pet, p => react(p, 'love', topic[1])), true)
 
     return next(e)
   })
@@ -180,10 +252,11 @@ export const register: Register = on => {
 
   on('turn.complete', async ($, e, next) => {
     const done = await next(e)
-    await update($, pet, p => ({
-      ...react(p, 'love', pick(DONE, p.said)),
+    const p = await update($, pet, q => ({
+      ...react(q, 'love', pick(DONE, q.said)),
       isWorking: false,
     }))
+    if (!e.agentId && e.reason === 'answer') void speak($, p)
 
     return done
   })
@@ -191,7 +264,7 @@ export const register: Register = on => {
   on('tool.call', async ($, e, next) => {
     const ran = await next(e)
     if (ran.isError)
-      await update($, pet, p => react(p, 'worry', pick(FAILED, p.said)))
+      void speak($, await update($, pet, p => react(p, 'worry', pick(FAILED, p.said))))
 
     return ran
   })
@@ -201,8 +274,7 @@ export const register: Register = on => {
     if (p.isHidden || e.props.hasSurvey || e.props.isCollapsed) return next(e)
 
     const { Box, Text, Button } = $.ui.resolve(e)
-    const choose = () =>
-      update($, pet, q => guess(q, Math.random() < 0.5))
+    const choose = () => answer($, q => guess(q, Math.random() < 0.5))
 
     return (
       <Box flexDirection="column">
@@ -231,7 +303,7 @@ export const register: Register = on => {
             <Button
               key="mimos"
               onPress={() =>
-                update($, pet, q => ({
+                answer($, q => ({
                   ...react(q, 'love', pick(CUDDLES, q.cuddles)),
                   cuddles: q.cuddles + 1,
                 }))
@@ -242,8 +314,8 @@ export const register: Register = on => {
             <Button
               key="jugar"
               onPress={() =>
-                update($, pet, q => ({
-                  ...react(q, 'calm', '¿En qué mano escondo la granada?'),
+                answer($, q => ({
+                  ...react(q, 'calm', PLAY),
                   isPlaying: true,
                 }))
               }
@@ -251,8 +323,20 @@ export const register: Register = on => {
               Jugar
             </Button>
             <Button
+              key="voz"
+              onPress={() => {
+                hush()
+                return update($, pet, q => ({ ...q, isMuted: !q.isMuted }))
+              }}
+            >
+              {p.isMuted ? 'Con voz' : 'Silenciar'}
+            </Button>
+            <Button
               key="esconder"
-              onPress={() => update($, pet, q => ({ ...q, isHidden: true }))}
+              onPress={() => {
+                hush()
+                return update($, pet, q => ({ ...q, isHidden: true }))
+              }}
             >
               Esconder
             </Button>
