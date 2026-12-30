@@ -1,0 +1,103 @@
+EL PRIMER HIJO DE LA NOCHE - FICHA PARA SPOTIFY FOR AUTHORS
+Copia cada dato en su campo.
+
+=== DATOS ===
+
+Título:        El primer hijo de la noche
+Subtítulo:     Memorias del primer padre
+Serie:         La Marca de Caín
+Número:        1
+Autor:         Cesar Velandia
+Narrador:      Voz digital   (deja solo uno)
+Editorial:     Ediciones Nod
+Idioma:        Spanish
+Edición:       Unabridged (versión íntegra)
+Tipo:          Ficción
+Voz digital:   marca "This audiobook uses digital voice narration"
+
+Descripción:
+
+Antes de que existieran las ciudades, antes del Diluvio y de los reyes, un hombre mató a su hermano.
+
+Desde entonces duerme bajo la tierra. A través de la sangre ha visto caer Roma, arder las hogueras de Europa, hundirse Kítezh en su lago y brillar las noches blancas de San Petersburgo. Sus hijos, los upyr, gobiernan desde la sombra, atados a él por hilos que nadie ve.
+
+Ahora la tierra se vuelve delgada. Y Caín, el primer asesino, el padre de los monstruos, ha decidido contar su historia antes de despertar.
+
+El primer hijo de la noche son las memorias de quien fue hermano, desterrado, rey de barro y padre de una estirpe: una historia de culpa y de siglos, contada por el único que la vivió entera.
+
+=== CATEGORÍAS (BISAC, máximo 3; búscalas en inglés) ===
+
+1. FICTION / Fantasy / Historical
+2. FICTION / Occult & Supernatural
+3. FICTION / Fairy Tales, Folk Tales, Legends & Mythology
+
+=== PALABRAS CLAVE (añádelas de una en una) ===
+
+vampiros
+Caín y Abel
+Lilith
+upyr
+Baba Yagá
+folclore eslavo
+fantasía oscura
+memorias de un inmortal
+mitología bíblica
+
+=== DERECHOS, PRECIO Y FECHAS ===
+
+Copyright del texto:   2026 Cesar Velandia
+Copyright del audio:   2026 Cesar Velandia
+Territorios:           WORLD (si tienes los derechos en todo el mundo)
+Precio:                en dólares; Spotify orienta entre 15 y 25 USD para 6 a 10 horas
+                       (mira la duración total que te muestra Spotify)
+Precio bibliotecas:    igual que el normal, o hasta 2,5 veces más
+ISBN:                  solo uno propio del audiolibro; nunca el del impreso ni el del ebook
+Fechas:                la que elijas, la misma en los dos campos
+
+=== AUDIO: 41 ARCHIVOS ===
+
+AUDIO DE MUESTRA
+muestra.mp3
+
+PISTAS, EN ESTE ORDEN (archivo -> título)
+
+00-creditos-iniciales.mp3 -> Créditos iniciales
+01-prologo.mp3 -> Prólogo. Antes de despertar
+02-el-valle.mp3 -> 1. El valle al este del jardín
+03-la-primera-semilla.mp3 -> 2. La primera semilla
+04-el-humo-que-no-subia.mp3 -> 3. El humo que no subía
+05-la-tarde-roja.mp3 -> 4. La tarde roja
+06-el-destierro.mp3 -> 5. El destierro
+07-la-mujer-de-la-roca-negra.mp3 -> 6. La mujer de la roca negra
+08-la-casa-en-la-oscuridad.mp3 -> 7. La casa en la oscuridad
+09-el-fuego-y-el-sol.mp3 -> 8. El fuego y el sol
+10-el-segador.mp3 -> 9. El segador y el camino de estrellas
+11-las-cadenas-de-lilith.mp3 -> 10. Las cadenas de Lilith
+12-las-luces-del-valle.mp3 -> 11. Las luces del valle
+13-el-rey-de-barro.mp3 -> 12. El rey de barro
+14-la-flor-oscura.mp3 -> 13. La flor oscura
+15-zillah.mp3 -> 14. Zillah
+16-baba-yaga.mp3 -> 15. Baba Yagá
+17-la-estaca-de-alamo.mp3 -> 16. La estaca de álamo
+18-el-diluvio.mp3 -> 17. El Diluvio
+19-la-guerra-de-los-hijos.mp3 -> 18. La guerra de los hijos
+20-la-ciudad-de-columnas.mp3 -> 19. La ciudad de columnas
+21-las-trece-casas.mp3 -> 20. Las trece casas
+22-las-maldiciones-del-durmiente.mp3 -> 21. Las maldiciones del durmiente
+23-la-rosa-de-dmitri.mp3 -> 22. La rosa de Dmitri
+24-la-smuta.mp3 -> 23. La Smuta
+25-los-que-suenan.mp3 -> 24. Los que sueñan
+26-las-manos-del-imperio.mp3 -> 25. Las manos del Imperio
+27-hacia-el-norte.mp3 -> 26. Hacia el norte
+28-kitezh.mp3 -> 27. Kítezh
+29-la-peste.mp3 -> 28. La peste
+30-los-anos-de-la-hoguera.mp3 -> 29. Los años de la hoguera
+31-el-pacto-del-silencio.mp3 -> 30. El Pacto del Silencio
+32-mares-de-plata.mp3 -> 31. Mares de plata
+33-la-ciudad-de-los-zares.mp3 -> 32. La ciudad de los zares
+34-el-siglo-sin-noche.mp3 -> 33. El siglo sin noche
+35-tres-noches.mp3 -> 34. Tres noches
+36-la-tercera-ciudad.mp3 -> 35. La Tercera Ciudad
+37-la-tierra-se-vuelve-delgada.mp3 -> 36. La tierra se vuelve delgada
+38-epilogo.mp3 -> Epílogo. Nota de quien escribió
+39-creditos-finales.mp3 -> Créditos finales
