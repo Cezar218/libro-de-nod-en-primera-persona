@@ -4,12 +4,10 @@ import type { EngineInterface, Register } from 'claude-code'
 import type { Mood, Pet } from '../types'
 
 const TICK_MS = 2000
-// In ticks: a new line every 14 s, a reaction held 10 s, a doze after 10 min.
-const SPEAK = 7
+// In ticks: a new line every 34 s, a reaction held 10 s, a doze after 10 min.
+const SPEAK = 17
 const REACT = 5
 const DOZE = 300
-// Unprompted chatter is heard only after 2 min without her voice.
-const CHATTER = 60
 
 const IDLE = [
   '¿Me cuentas algo? Me gusta escucharte.',
@@ -168,7 +166,6 @@ const draw = ({ mood, frame, isPlaying }: Pet): Run[][] => {
 }
 
 let voice: AbortController | undefined
-let heardAt = 0
 
 const hush = () => {
   voice?.abort()
@@ -186,7 +183,6 @@ const speak = async ($: EngineInterface, p: Pet, isAnswer = false) => {
   hush()
   const mine = new AbortController()
   voice = mine
-  heardAt = p.frame
   try {
     await $.audio.play({ asset }, { signal: mine.signal })
   } catch {
@@ -208,14 +204,11 @@ export const register: Register = on => {
       description: 'Llama a Lilith, tu mascota vampira',
     })
     const start = await read($, pet)
-    heardAt = start.frame
     if (start.frame === 0) void speak($, start)
     $.clock.every(TICK_MS, async () => {
       const before = await read($, pet)
       const p = await update($, pet, tick)
-      const isNew = p.spokeAt === p.frame && p.said !== before.said
-      if (isNew && (p.mood === 'asleep' || p.frame - heardAt >= CHATTER))
-        void speak($, p)
+      if (p.spokeAt === p.frame && p.said !== before.said) void speak($, p)
     })
 
     return next(e)
