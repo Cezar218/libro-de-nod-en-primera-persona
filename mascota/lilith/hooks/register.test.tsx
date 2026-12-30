@@ -69,3 +69,44 @@ test('/lilith habla, y contesta aunque no haya sonido', async ($, on) => {
   expect((await call())?.text).toMatch(/Ya estoy aquí/)
   expect(played.length).toBe(2)
 })
+
+test('cada respuesta suena con su grabación, y silenciada no', async ($, on) => {
+  const played: string[] = []
+  on('audio.play', (_, e) => {
+    played.push(e.clip.asset ?? '')
+    return { value: undefined } as never
+  })
+  const ui = await $.ui.mount({ ...BAND, surface: 'desktop' })
+  await ui.press({ key: 'mimos' })
+  await ui.press({ key: 'jugar' })
+  await ui.press({ key: 'izquierda' })
+  expect(played.slice(0, 2)).toEqual(['voz/mimos-01.wav', 'voz/juego-03.wav'])
+  expect(played[2]).toMatch(/^voz\/juego-0[12]\.wav$/)
+  await ui.press({ key: 'voz' })
+  await ui.press({ key: 'mimos' })
+  expect(played.length).toBe(3)
+  await ui.press({ key: 'voz' })
+  await ui.press({ key: 'mimos' })
+  expect(played[3]).toBe('voz/mimos-03.wav')
+  await ui.unmount()
+})
+
+test('sola se la oye poco: saludo, charla cada dos minutos y al dormirse', async ($, on) => {
+  const clock = mock.clock(on)
+  const played: string[] = []
+  on('command.register', () => ({ value: { command: 'lilith' } }))
+  on('session.start', (_, e) => ({ cwd: e.cwd }))
+  on('audio.play', (_, e) => {
+    played.push(e.clip.asset ?? '')
+    return { value: undefined } as never
+  })
+  await $.session.start({ cwd: '/', surface: 'desktop', isInteractive: true })
+  await clock.advance(110_000)
+  expect(played).toEqual(['voz/presentacion-01.wav'])
+  await clock.advance(30_000)
+  expect(played.length).toBe(2)
+  expect(played[1]).toMatch(/^voz\/charla-/)
+  await clock.advance(600_000)
+  expect(played.at(-1)).toBe('voz/dormida-01.wav')
+  expect(played.length).toBeLessThan(8)
+})
