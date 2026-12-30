@@ -2,7 +2,18 @@
 
 37 ilustraciones a página completa: una portada interior y una por capítulo.
 
-## Cómo generarlas
+## Láminas vectoriales (ya incluidas)
+
+`ilustraciones/` ya contiene las 37 láminas dibujadas por código, en estilo grabado (tinta negra, hueso y rojo, siluetas, sin texto), a 1800 × 2700 píxeles y 300 ppp. Se generan con:
+
+```bash
+herramientas/laminas.sh          # las 37
+herramientas/laminas.sh 06 36    # solo algunas
+```
+
+Cada escena es una función `sNN` en `herramientas/ilustrar.py`. Requiere Python con Pillow y Node con Playwright. Para usar una imagen de IA en lugar de una lámina vectorial, basta con sobrescribir `ilustraciones/NN.jpg` (y no volver a ejecutar `laminas.sh` para ese número).
+
+## Cómo generarlas con IA
 
 1. En Adobe Firefly, elige formato **vertical 2:3** (1600 × 2400 píxeles o más, para impresión a 300 ppp en 6 × 9 pulgadas: 1800 × 2700 es lo ideal).
 2. Pega el texto de la ilustración y, al final, el estilo común.

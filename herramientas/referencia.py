@@ -11,8 +11,10 @@ doc = Document(base)
 
 for s in doc.sections:
     s.page_width, s.page_height = Inches(6), Inches(9)
-    # KDP, 301 a 500 páginas: margen interior mínimo 0,75"; exterior 0,5".
-    s.left_margin, s.right_margin = Inches(0.875), Inches(0.6)
+    # KDP, 151 a 300 páginas pide 0,5" de medianil; 301 a 500, 0,625". LibreOffice no
+    # respeta los márgenes en espejo al exportar a PDF, así que se usan márgenes iguales
+    # de 0,75" a cada lado: cumplen como medianil en páginas pares e impares.
+    s.left_margin, s.right_margin = Inches(0.75), Inches(0.75)
     s.top_margin, s.bottom_margin = Inches(0.75), Inches(0.75)
     s.header_distance = s.footer_distance = Inches(0.4)
 
@@ -36,6 +38,14 @@ def fuente(estilo, tam, negrita=None, cursiva=None):
     if negrita is not None: f.bold = negrita
     if cursiva is not None: f.italic = cursiva
     f.color.rgb = None
+
+# Fuente por defecto del documento (la usan saltos de página y textos sin estilo):
+# sin esto queda la del tema, Cambria, que LibreOffice cambia por Caladea.
+rf_def = doc.styles.element.find(qn("w:docDefaults")).find(qn("w:rPrDefault")).find(qn("w:rPr")).find(qn("w:rFonts"))
+for a in ("w:asciiTheme", "w:hAnsiTheme", "w:cstheme", "w:eastAsiaTheme"):
+    rf_def.attrib.pop(qn(a), None)
+for a in ("w:ascii", "w:hAnsi", "w:cs", "w:eastAsia"):
+    rf_def.set(qn(a), FUENTE)
 
 est = {e.name: e for e in doc.styles}
 for nombre in ("Normal", "Body Text", "First Paragraph", "Compact"):

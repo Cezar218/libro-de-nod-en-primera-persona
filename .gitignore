@@ -1,8 +1,15 @@
 salida/
 .env
+animacion/voz/*.mp3
+animacion/salida/
 audiolibro/crudo/
 audiolibro/final/
 audiolibro/muestras-de-voz/
 audiolibro/piezas/
 audiolibro/completo/
 audiolibro/paquetes/
+animacion/trailer/*.mp3
+__pycache__/
+Para-publicar/
+audiolibro/la-primera/piezas/
+audiolibro/la-primera/final/
