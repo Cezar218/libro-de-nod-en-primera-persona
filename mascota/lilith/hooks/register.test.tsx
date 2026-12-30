@@ -53,3 +53,19 @@ test('habla sola, consuela un error y se adormece', async ($, on) => {
   expect(await line()).toMatch(/Zzz/)
   await ui.unmount()
 })
+
+test('/lilith habla, y contesta aunque no haya sonido', async ($, on) => {
+  const played: unknown[] = []
+  let isBroken = false
+  on('audio.play', (_, e) => {
+    played.push(e.clip)
+    if (isBroken) throw new Error('sin sonido')
+    return { value: undefined } as never
+  })
+  const call = () => $.command.run({ command: 'lilith', args: '' } as never)
+  expect((await call())?.text).toMatch(/Ya estoy aquí/)
+  expect(played).toEqual([{ asset: 'voz/saludo.wav' }])
+  isBroken = true
+  expect((await call())?.text).toMatch(/Ya estoy aquí/)
+  expect(played.length).toBe(2)
+})

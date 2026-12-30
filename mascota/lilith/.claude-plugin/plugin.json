@@ -1,1 +1,1 @@
-{ "name": "lilith", "version": "0.2.0", "description": "Lilith, una mascota vampira tierna que conversa y juega contigo sobre el cuadro de texto", "types": "./types/index.d.ts" }
+{ "name": "lilith", "version": "0.3.0", "description": "Lilith, una mascota vampira tierna que conversa y juega contigo sobre el cuadro de texto", "types": "./types/index.d.ts" }
