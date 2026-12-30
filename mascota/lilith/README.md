@@ -21,7 +21,7 @@ claude --plugin-dir ./mascota/lilith
 - Botones **Mimos**, **Jugar**, **Silenciar** (o **Con voz**) y **Esconder**.
 - `/lilith` la llama de vuelta si está escondida y la hace saludar en voz alta.
 
-Todas sus frases están grabadas en `voz/`. Contesta en voz alta a los botones, a `/lilith` y a palabras como «hola» o «gracias», y también avisa cuando Claude termina o algo falla. Cuando habla sola se la oye como mucho cada dos minutos; el resto solo se lee. Escondida o silenciada no suena.
+Todas sus frases están grabadas en `voz/`. Contesta en voz alta a los botones, a `/lilith` y a palabras como «hola» o «gracias», y también avisa cuando Claude termina o algo falla. Cuando habla sola dice una frase cada 34 segundos, siempre en voz alta. Escondida o silenciada no suena.
 
 La voz suena en macOS y en las apps que admiten el sonido de una sesión en la nube, en Linux o en Windows. En una terminal de Linux o Windows solo se lee el texto. Las grabaciones son de la voz «Lilith» del audiolibro, hechas con ElevenLabs; reproducirlas no gasta créditos.
 
