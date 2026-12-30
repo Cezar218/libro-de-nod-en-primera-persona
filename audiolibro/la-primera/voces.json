@@ -1,0 +1,13 @@
+{
+  "_explicacion": "Audiolibro de La primera. Memorias de Lilith. Narra M (Lilith), que hace también de las demás mujeres; N hace de los hombres. Clave: número de pista; dentro, número de línea del .txt (desde 0). Lo que no aparece aquí lo dice M.",
+  "voces": {"M": "VpCRcc6B6BVqVzIGsnol", "N": "nc2rxj6fB8Lvkc8KCc7c"},
+  "02": {"78": "N", "82": "N", "88": "N", "92": "N"},
+  "03": {"10": "N", "14": "N", "74": "N", "80": "N", "86": "N"},
+  "10": {"14": "N", "22": "N"},
+  "11": {"6": "N"},
+  "18": {"146": "N"},
+  "19": {"28": "N", "70": "N", "76": "N", "80": "N"},
+  "26": {"72": "N", "94": "N", "100": "N", "104": "N", "114": "N", "118": "N", "122": "N", "126": "N", "134": "N"},
+  "27": {"116": "N", "124": "N", "130": "N", "144": "N", "156": "N", "174": "N"},
+  "28": {"96": "N"}
+}
