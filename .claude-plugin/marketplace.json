@@ -1,0 +1,5 @@
+{
+  "name": "libro-de-nod",
+  "owner": { "name": "Cezar218" },
+  "plugins": [{ "name": "lilith", "source": "./mascota/lilith" }]
+}
